@@ -1,0 +1,2589 @@
+{
+  "nav": {
+    "brand": "Squbix HMIS",
+    "dashboard": "Dashboard",
+    "signIn": "Sign In",
+    "partner": "Partner With Us",
+    "enterApp": "Enter App"
+  },
+  "common": {
+    "hospitalManagementSystem": "Hospital Management System",
+    "appName": "Squbix HMIS",
+    "back": "Back",
+    "yes": "Yes",
+    "no": "No",
+    "active": "Active",
+    "inactive": "Inactive",
+    "loading": "Loading...",
+    "search": "Search",
+    "refresh": "Refresh",
+    "save": "Save",
+    "actions": "Actions",
+    "close": "Close"
+  },
+  "hero": {
+    "readyBadge": "Ready for Clinical Operations",
+    "titlePrefix": "Next-Gen",
+    "titleSuffix": "AI Powered HMIS",
+    "description": "We are building a robust, FHIR-compliant HMIS prototype designed for the modern clinical environment. We invite forward-thinking healthcare institutes to partner with us in shaping the future of patient care.",
+    "ctaCollaborate": "Let's Collaborate",
+    "ctaDemo": "View Live Demo",
+    "brochure": "Brochure",
+    "status": {
+      "prototype": "Prototype Phase",
+      "secure": "Secure & Compliant",
+      "active": "Active Development"
+    },
+    "floating": {
+      "systemStatus": "System Status",
+      "prototypeValidated": "Prototype Validated",
+      "earlyAccess": "Early Access",
+      "openForPartners": "Open for Partners"
+    }
+  },
+  "features": {
+    "title_line1": "Building the Future of",
+    "title_line2": "Clinical Operations",
+    "description": "Squbix HMIS is engineered for performance, security, and scalability. While currently in prototype stage, our core modules are fully operational.",
+    "cards": {
+      "security": {
+        "title": "Enterprise Security",
+        "description": "Bank-grade encryption, role-based access control, and full regulatory compliance to keep patient data secure."
+      },
+      "multiFacility": {
+        "title": "Multi-Facility Support",
+        "description": "Seamlessly manage multiple hospital branches from a single dashboard with unified patient records and billing."
+      },
+      "documentation": {
+        "title": "Smart Documentation",
+        "description": "AI-powered clinical documentation and automated billing workflows to radically reduce administrative burden."
+      },
+      "analytics": {
+        "title": "Real-time Analytics",
+        "description": "Get instant insights into hospital performance, patient flow, and resource utilization with custom reporting."
+      },
+      "portal": {
+        "title": "Patient Portal",
+        "description": "Empower patients with self-scheduling, access to records, and secure communication channels directly from their device."
+      },
+      "fhir": {
+        "title": "FHIR R4 Compliant",
+        "description": "Built on modern interoperability standards to ensure seamless data exchange with other healthcare systems and devices."
+      }
+    }
+  },
+  "ai": {
+    "badge": "POWERED BY AI",
+    "title": "Intelligent Healthcare Assistance",
+    "description": "Squbix HMIS integrates cutting-edge AI to assist clinicians, reduce errors, and streamline patient interactions.",
+    "cards": {
+      "emr": {
+        "title": "Conversational EMR",
+        "description": "Dictate patient notes naturally. Our Voice-to-Text engine captures navigation and clinical data instantly."
+      },
+      "druvi": {
+        "title": "DruVI: DDI Checks",
+        "description": "Real-time Drug-Drug Interaction checks powered by AI to prevent adverse medication events."
+      },
+      "booking": {
+        "title": "Smart Appointment Booking",
+        "description": "MCP-based agentic booking system that understands patient intent and optimizes schedule utilization."
+      },
+      "dosage": {
+        "title": "Dosage Recommendations",
+        "description": "Intelligent dosage suggestions based on patient vitals, age, and history to ensure safe prescribing."
+      }
+    }
+  },
+  "contact": {
+    "title": "Join Our Early Adopter Program",
+    "description": "We are actively looking for healthcare institutes to pilot Squbix HMIS. Help us tailor the perfect solution for your needs and get exclusive early access benefits.",
+    "support": "Contact Support",
+    "website": "Visit Website",
+    "getInTouch": "Get in Touch",
+    "office": {
+      "title": "Visit Our Office",
+      "directions": "(Click for directions)"
+    },
+    "email": {
+      "title": "Email Us"
+    },
+    "web": {
+      "title": "Website"
+    }
+  },
+  "footer": {
+    "rights": "© {{year}} Squbix Digital. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "support": "Support"
+  },
+  "layout": {
+    "myProfile": "My Profile",
+    "logOut": "Log out",
+    "role": "Role",
+    "facility": "Facility",
+    "currentRole": "Current Role"
+  },
+  "auth": {
+    "welcomeBack": "Welcome back",
+    "signInPrompt": "Please enter your credentials to sign in",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "name@example.com",
+    "passwordLabel": "Password",
+    "forgotPassword": "Forgot password?",
+    "passwordPlaceholder": "Enter your password",
+    "signInButton": "Sign In",
+    "signingIn": "Signing in...",
+    "backToHome": "Back to Home",
+    "backToSignIn": "Back to Sign In",
+    "termsText": "By clicking continue, you agree to our",
+    "termsLink": "Terms and Conditions",
+    "privacyLink": "Privacy Policy",
+    "carousel": {
+      "slide1": {
+        "title": "Smart Pharmacy Management",
+        "description": "Streamline dispensing and billing with our advanced pharmacy operations platform."
+      },
+      "slide2": {
+        "title": "Intelligent Inventory",
+        "description": "Never run out of stock with automated low-stock alerts and predictive ordering."
+      },
+      "slide3": {
+        "title": "Expiry & Compliance",
+        "description": "Ensure patient safety with automated expiry tracking and regulatory compliance."
+      }
+    },
+    "resetPasswordTitle": "Reset Password",
+    "forgotPasswordTitle": "Forgot Password?",
+    "forgotPasswordDescription": "Enter your email address and we will send you an OTP to reset your password.",
+    "resetPasswordDescription": "Enter the OTP sent to your email and your new password.",
+    "backToEmail": "Back to Email",
+    "backToLogin": "Back to Login",
+    "enterOtp": "Enter OTP",
+    "otpPlaceholder": "6-digit code",
+    "newPassword": "New Password",
+    "min8Chars": "Min 8 characters",
+    "confirmPassword": "Confirm Password",
+    "reEnterPassword": "Re-enter password",
+    "sendOtp": "Send OTP",
+    "sendingOtp": "Sending OTP...",
+    "resettingPassword": "Resetting Password...",
+    "resendOtp": "Resend OTP",
+    "resendOtpIn": "Resend OTP in {{count}}s",
+    "messages": {
+        "otpSent": "OTP sent successfully to your email.",
+        "otpSentShort": "OTP sent successfully",
+        "passwordResetSuccess": "Password reset successfully",
+        "passwordResetRedirect": "Password reset successfully! Redirecting to login...",
+        "tooManyRequests": "Too many requests. Please try again later.",
+        "failedToSendOtp": "Failed to send OTP",
+        "otpLength": "OTP must be 6 digits",
+        "passwordLength": "Password must be at least 8 characters long",
+        "passwordMismatch": "Passwords do not match",
+        "failedToReset": "Failed to reset password",
+        "invalidResetLink": "Invalid or expired password reset link."
+    },
+    "recoveryCarousel": {
+        "slide1": { "title": "Account Recovery", "description": "Securely recover your access with our multi-factor authentication process." },
+        "slide2": { "title": "Security First", "description": "We protect your medical data with enterprise-grade security standards." },
+        "slide3": { "title": "Always Connected", "description": "Get back to what matters most - providing excellent patient care." }
+    }
+  },
+  "appointmentList": {
+    "title": "Appointments",
+    "subtitle": "Manage patient appointments and schedules",
+    "refresh": "Refresh",
+    "newAppointment": "New Appointment",
+    "searchLabel": "Search",
+    "searchPlaceholder": "Search patient, ID, mobile...",
+    "doctorLabel": "Doctor",
+    "allDoctors": "All Doctors",
+    "dateRangeLabel": "Date Range",
+    "fromDate": "From Date",
+    "toDate": "To Date",
+    "resetToToday": "Reset to Today",
+    "loading": "Loading appointments...",
+    "noAppointments": "No appointments found",
+    "noAppointmentsDesc": "Try adjusting your filters or date range",
+    "table": {
+      "dateTime": "Date & Time",
+      "patientDetails": "Patient Details",
+      "doctor": "Doctor",
+      "facility": "Facility",
+      "status": "Status",
+      "billStatus": "Bill Status",
+      "actions": "Actions"
+    },
+    "createBill": "Create Bill",
+    "actions": {
+      "checkIn": "Check In",
+      "cancelCheckIn": "Cancel Check In",
+      "collectVitals": "Collect Vitals",
+      "viewProfile": "View Patient Profile",
+      "cancelAppointment": "Cancel Appointment",
+      "reschedule": "Reschedule",
+      "viewBill": "View Bill",
+      "registerPatient": "Register Patient"
+    },
+    "pagination": {
+      "showingRecords": "Showing {{count}} Records of {{total}}"
+    },
+    "dialog": {
+      "cancelTitle": "Cancel Appointment?",
+      "confirmCancel": "Yes, Cancel Appointment",
+      "rescheduleTitle": "Reschedule Appointment",
+      "confirmReschedule": "Confirm Reschedule"
+    }
+  },
+  "patientRegistration": {
+    "generating": "Generating...",
+    "title": "Patient Registration",
+    "search": {
+      "placeholder": "Search Patient by ID, Name or Phone...",
+      "searching": "Searching...",
+      "loadingMore": "Loading more...",
+      "updatingResults": "Updating results...",
+      "notFound": "Patient not found",
+      "uhid": "UHID"
+    },
+    "actions": {
+      "bookAppointment": "Book Appointment",
+      "printCard": "Print Card",
+      "printDetails": "Print Details",
+      "billing": "Go to Billing",
+      "registerNew": "Register New Patient",
+      "edit": "Edit",
+      "update": "Update Patient",
+      "register": "Register Patient",
+      "cancel": "Cancel",
+      "processing": "Processing Photo...",
+      "updating": "Updating...",
+      "registering": "Registering...",
+      "new": "New",
+      "initializing": "Initializing Registration...",
+      "loadingDoctors": "Fetching Doctors List",
+      "loadingPayers": "Fetching Payer Information",
+      "loadingPatient": "Loading Patient Details",
+      "loadingPhoto": "Loading Patient Photo",
+      "downloadPDF": "Download PDF",
+      "generating": "Generating...",
+      "downloadCard": "Download Card"
+    },
+    "success": {
+      "updatedTitle": "Patient Details Updated",
+      "registeredTitle": "Registration Successful",
+      "updatedMessage": "details have been successfully updated",
+      "registeredMessage": "has been successfully registered"
+    },
+    "form": {
+      "personalInformation": "Personal Information",
+      "contactInformation": "Contact Information",
+      "addressInformation": "Address Information",
+      "otherInformation": "Other Information",
+      "insuranceInformation": "Insurance Information",
+      "emergencyContact": "Emergency Contact",
+      "familyInformation": "Family Information",
+      "documents": "Documents & Identity",
+      "uhid": "UHID",
+      "name": "Name",
+      "salutation": "Salutation",
+      "firstName": "First Name",
+      "middleName": "Middle Name",
+      "lastName": "Last Name",
+      "gender": "Gender",
+      "dob": "Date of Birth",
+      "pickDate": "Pick date of birth",
+      "age": "Age",
+      "maritalStatus": "Marital Status",
+      "bloodGroup": "Blood Group",
+      "phone": "Phone Number",
+      "email": "Email Address",
+      "address": "Address Line",
+      "enterCity": "Enter City",
+      "city": "City",
+      "state": "State",
+      "postalCode": "Postal Code",
+      "country": "Country",
+      "primaryDoctor": "Primary Doctor",
+      "referringDoctor": "Referring Doctor",
+      "payerType": "Payer Type",
+      "selectPayerType": "Select payer type",
+      "payer": "Payer / TPA",
+      "selectPayer": "Select payer",
+      "policyNumber": "Policy Number",
+      "groupNumber": "Group Number",
+      "expiryDate": "Expiry Date",
+      "contactName": "Contact Name",
+      "contactPhone": "Contact Phone",
+      "contactPersonName": "Contact Person Name",
+      "emergencyPhone": "Emergency Phone",
+      "pickExpiryDate": "Pick Expiry Date",
+      "searchProofType": "Search Proof Type first",
+      "selectID": "Select ID",
+      "chooseFiles": "Choose files",
+      "noFileChosen": "No file chosen",
+      "parentName": "Father/Mother Name",
+      "spouseName": "Spouse Name",
+      "identityProof": "Identity Proof",
+      "addIdentityProof": "Add Identity Proof",
+      "proofType": "Proof Type",
+      "idDocument": "ID Document",
+      "idNumber": "ID Number",
+      "upload": "Upload",
+      "verified": "Verified",
+      "fileAttachments": "File Attachments",
+      "uploadFiles": "Upload Files",
+      "dragDrop": "Drag & drop files here, or click to select",
+      "maxSize": "Max 5MB per file",
+      "select": "Select",
+      "selectGender": "Select gender",
+      "selectStatus": "Select status",
+      "selectBloodGroup": "Select blood group",
+      "selectDoctor": "Select doctor",
+      "searchDoctor": "Search doctor...",
+      "noDoctorFound": "No doctor found",
+      "compressing": "Compressing...",
+      "years": "Years",
+      "months": "Months",
+      "days": "Days"
+    },
+    "pdf": {
+      "title": "PATIENT REGISTRATION",
+      "subtitle": "Complete Registration Details"
+    },
+    "messages": {
+      "pdfSuccess": "Registration card downloaded successfully",
+      "pdfError": "Failed to generate PDF"
+    },
+    "labels": {
+      "registrationDate": "Registration Date"
+    },
+    "validation": {
+        "required": "Required",
+        "salutationRequired": "Salutation is required",
+        "firstNameRequired": "First name is required",
+        "lastNameRequired": "Last name is required",
+        "genderRequired": "Please select a gender",
+        "dobRequired": "Date of birth is required",
+        "dobFuture": "Date of birth cannot be in the future",
+        "ageNegative": "Age cannot be negative",
+        "phoneInvalid": "Valid phone number required",
+        "facilityRequired": "Facility is required",
+        "addressRequired": "Address is required",
+        "cityRequired": "City is required",
+        "stateRequired": "State is required",
+        "postalCodeRequired": "Postal code is required",
+        "countryRequired": "Country is required",
+        "proofTypeRequired": "Proof type is required",
+        "idDocumentRequired": "ID document is required",
+        "idNumberRequired": "ID number is required"
+    }
+  },
+  "appointment": {
+    "title": "Create New Appointment",
+    "description": "Schedule a new appointment for a patient",
+    "details": "Appointment Details",
+    "detailsDesc": "Fill in the required information to book a slot.",
+    "encounterType": "Encounter Type",
+    "mode": "Mode",
+    "payer": "Payer / Insurance",
+    "selectPayer": "Select Payer",
+    "patientInfo": "Patient Information",
+    "new": "New",
+    "existing": "Existing",
+    "searchPlaceholder": "Search patient by name, ID, or phone...",
+    "typeToSearch": "Type to search...",
+    "searching": "Searching...",
+    "noPatientsFound": "No patients found.",
+    "fullName": "Full Name",
+    "salutation": "Salutation",
+    "firstName": "First Name",
+    "middleName": "Middle Name",
+    "lastName": "Last Name",
+    "gender": "Gender",
+    "dob": "Date of Birth",
+    "age": "Age",
+    "phone": "Phone Number",
+    "selectGender": "Select gender",
+    "pickDate": "Pick date",
+    "department": "Department",
+    "filterDepartment": "Filter by Department",
+    "allDepartments": "All Departments",
+    "selectDoctor": "Select Doctor",
+    "searchDoctor": "Search doctor...",
+    "date": "Appointment Date",
+    "slots": "Available Slots",
+    "noSlots": "No slots available for this date.",
+    "selectDateMsg": "Please select a date to view available slots.",
+    "book": "Book Appointment",
+    "processing": "Processing...",
+    "success": "Appointment created successfully",
+    "error": "Failed to create appointment",
+    "selectDoctorError": "Please select a doctor",
+    "selectDateError": "Please select a date",
+    "selectSlotError": "Please select a time slot",
+    "selectPatientError": "Please select a patient",
+    "regular": "Regular",
+    "walkIn": "Walk-in",
+    "freeFollowUp": "Free Follow Up",
+    "paidFollowUp": "Paid Follow Up",
+    "followUp": "Follow Up",
+    "appointmentHistory": "Appointment History",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "noUpcomingApps": "No upcoming appointments.",
+    "noPastApps": "No past appointments.",
+    "selectPatientHistory": "Select an existing patient to view their appointment history.",
+    "slotBooked": "Slot is already booked. Please choose another slot.",
+    "appointmentExists": "An appointment for this patient already exists for the selected date.",
+    "timeSlot": "Time Slot",
+    "selectTimeSlot": "Select Time Slot",
+    "available": "Available",
+    "partiallyBooked": "Partially Booked",
+    "booked": "Booked",
+    "expiredBlocked": "Expired/Blocked",
+    "loadingSlots": "Loading slots...",
+    "noSlotsDate": "No available slots for this date.",
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "evening": "Evening",
+    "all": "All",
+    "noSlotsFilter": "No available slots for {{filter}} time.",
+    "selectTitle": "Select Title",
+    "view": {
+      "patientProfile": "Patient Profile",
+      "location": "Location",
+      "defaultOrganization": "Default Organization",
+      "providerInfo": "Provider Information"
+    },
+    "status": {
+      "NOSHOW": "No Show",
+      "CANCELLED": "Cancelled",
+      "BOOKED": "Booked",
+      "CHECKED_IN": "Checked In",
+      "CONFIRMED": "Confirmed",
+      "COMPLETED": "Completed",
+      "REGULAR": "Regular",
+      "FREE_FOLLOW_UP": "Free Follow Up",
+      "PAID_FOLLOW_UP": "Paid Follow Up",
+      "FOLLOW_UP": "Follow Up",
+      "WALK_IN": "Walk-In",
+      "APPOINTMENT": "Appointment"
+    },
+    "billStatus": {
+      "DRAFT": "Draft",
+      "PAID": "Paid"
+    }
+  },
+  "dashboard": {
+    "title": "Analytics Dashboard",
+    "level": "Level",
+    "updated": "Updated",
+    "justNow": "Just now",
+    "refresh": "Refresh",
+    "customize": "Customize",
+    "emptyState": {
+      "title": "Your dashboard is empty",
+      "description": "Start by adding some cards to visualize your facility data and patient metrics.",
+      "button": "Add First Card"
+    },
+    "error": {
+      "title": "Unable to load dashboard",
+      "defaultMessage": "Dashboard could not be found",
+      "toastFail": "Failed to load dashboard",
+      "tryAgain": "Try Again",
+      "configure": "Configure"
+    },
+    "cardTypes": {
+      "count": "Total Count",
+      "today": "Today",
+      "thisWeek": "This Week",
+      "thisMonth": "This Month",
+      "totalAppointments": "Total Appointments",
+      "tenantTotal": "Tenant Total",
+      "genderDistribution": "Gender Distribution",
+      "monthlyTrend": "Monthly Trend",
+      "weeklyTrend": "Weekly Trend",
+      "dailyTrend": "Daily Trend",
+      "recentRegistrations": "Recent Registrations",
+      "total-patients-by-facility": "Total Patients by Facility",
+      "total-appointments-scheduled": "Total Appointments Scheduled",
+      "appointments-scheduled-today": "Appointments Scheduled Today",
+      "appointments-scheduled-this-week": "Appointments Scheduled This Week",
+      "appointments-scheduled-this-month": "Appointments Scheduled This Month",
+      "patients-registered-today": "Patients Registered Today",
+      "patients-registered-this-week": "Patients Registered This Week",
+      "patients-registered-this-month": "Patients Registered This Month",
+      "recently-registered-patients": "Recently Registered Patients",
+      "total-male-vs-female-patients-registered-in-the-facility": "Gender Distribution (Facility)",
+      "this-week-vs-last-week-registrations": "Registrations: This Week vs Last Week",
+      "today-vs-yesterday-registrations": "Registrations: Today vs Yesterday",
+      "this-month-vs-last-month-registrations": "Registrations: This Month vs Last Month",
+      "checked-in-appointments-today": "Checked-in Appointments Today",
+      "cancelled-appointments-today": "Cancelled Appointments Today",
+      "today-vs-yesterday-appointments": "Appointments: Today vs Yesterday",
+      "this-month-vs-last-month-appointments": "Appointments: This Month vs Last Month",
+      "this-week-vs-last-week-appointments": "Appointments: This Week vs Last Week",
+      "total-male-vs-female-patients-by-tenant": "Gender Distribution (Tenant)",
+      "total-patients-in-tenant": "Total Patients in Tenant",
+      "total-patients-registered-in-the-tenant-this-month": "Tenant Registrations This Month",
+      "this-month-vs-previous-month-patients-in-the-tenant": "Tenant Registrations: This Month vs Previous"
+    },
+    "cardContent": {
+      "totalRegistered": "Total Registered",
+      "currentPeriod": "Current Period",
+      "previous": "previous",
+      "noData": "No data available",
+      "noRecentPatients": "No recent patients found",
+      "viewAll": "View All",
+      "patient": "Patient",
+      "gender": "Gender",
+      "age": "Age"
+    }
+  },
+  "visits": {
+    "title": "Patient Visit List",
+    "subtitle": "Patient appointments and consultations",
+    "stats": {
+      "total": "Total Visits",
+      "waiting": "Waiting",
+      "inProgress": "In Progress",
+      "completed": "Completed"
+    },
+    "search": {
+      "visitsTitle": "Patient Visits",
+      "searchResults": "Search Results",
+      "visitsFound": "{{count}} visits found",
+      "patientsFound": "Found {{count}} patient(s)",
+      "noSearch": "No search performed yet",
+      "placeholder": "Search visits...",
+      "from": "From",
+      "to": "To",
+      "pickDate": "Pick date",
+      "refresh": "Refresh List"
+    },
+    "table": {
+      "patientName": "Patient Name",
+      "tokenEncounter": "Token / Encounter",
+      "status": "Status",
+      "dateTime": "Date & Time",
+      "dob": "Date of Birth",
+      "gender": "Gender",
+      "phone": "Phone",
+      "loading": "Loading visits...",
+      "noVisitsMatch": "No visits found matching your search.",
+      "noVisitsDate": "No visits scheduled for this date range.",
+      "noPatientsMatch": "No patients found matching criteria.",
+      "loadingSearch": "Searching...",
+      "actions": "Actions"
+    },
+    "status": {
+      "draft": "Draft",
+      "signed": "Signed",
+      "checkedIn": "Checked In",
+      "inProgress": "In Progress",
+      "completed": "Completed",
+      "booked": "Booked",
+      "cancelled": "Cancelled"
+    },
+    "pagination": {
+      "showing": "Showing {{start}} to {{end}} of {{total}} patients",
+      "previous": "Previous",
+      "next": "Next"
+    }
+  },
+  "emr": {
+    "tabs": {
+      "overview": "Overview",
+      "prescriptions": "Prescriptions",
+      "history": "History",
+      "transcript": "Transcript",
+      "illustrations": "Illustrations",
+      "lab": "Lab",
+      "aiAssistant": "AI Assistant"
+    },
+    "actions": {
+      "save": "Save",
+      "print": "Print Prescription",
+      "back": "Back",
+      "edit": "Edit",
+      "aiAssistant": "AI Assistant",
+      "visitHistory": "Visit History",
+      "druviCheck": "DruVI Check"
+    },
+    "messages": {
+      "accessDenied": "Access Denied",
+      "noPermission": "You do not have permission to view this section",
+      "aiApplied": "AI Data Applied",
+      "aiAppliedDesc": "Medical information has been extracted and populated. Please review and save.",
+      "druviCertified": "DruVI Certified: Safe to prescribe",
+      "druviAlert": "DruVI Alert: {{count}} interaction(s) found",
+      "medicationsCopied": "Medications Copied",
+      "medicationsAdded": "medication(s) added to current prescription.",
+      "noData": "No data available for this visit.",
+      "permissionDenied": "Permission Denied",
+      "noPrescriptionPermission": "You do not have permission to modify prescriptions."
+    },
+    "sections": {
+      "summary": "Visit Summary",
+      "chiefComplaints": "Chief Complaints",
+      "diagnosis": "Diagnosis",
+      "allergies": "Allergies",
+      "instructions": "Instructions",
+      "services": "Lab Tests & Services",
+      "medications": "Medications"
+    },
+    "labels": {
+      "enterSummary": "Enter clinical summary...",
+      "noSummary": "No summary recorded.",
+      "complaint": "Complaint",
+      "duration": "Duration",
+      "durationType": "Duration Type",
+      "type": "Type",
+      "diagnosisName": "Diagnosis Name",
+      "icdCode": "ICD Code",
+      "allergen": "Allergen",
+      "reaction": "Reaction",
+      "severity": "Severity",
+      "severityLevels": {
+        "mild": "Mild",
+        "moderate": "Moderate",
+        "severe": "Severe"
+      },
+      "durationUnit": {
+        "days": "Days",
+        "weeks": "Weeks",
+        "months": "Months",
+        "years": "Years"
+      },
+      "serviceName": "Test/Service Name",
+      "instructionText": "Instructions for patient...",
+      "medicineName": "Medicine Name",
+      "dosage": "Dosage",
+      "frequency": "Frequency",
+      "unit": "Unit",
+      "amt": "Amt",
+      "dur": "Dur",
+      "patientDataUnavailable": "Patient Data Unavailable",
+      "patientNotFound": "Patient Not Found",
+      "unknownReaction": "Unknown reaction",
+      "asNeeded": "as needed"
+    },
+    "empty": {
+      "noComplaints": "No complaints recorded",
+      "noDiagnosis": "No diagnosis recorded",
+      "noAllergies": "No allergies recorded",
+      "noInstructions": "No instructions recorded",
+      "noServices": "No services ordered",
+      "noMedications": "No medications prescribed",
+      "noMedicationsAdd": "No medications added. Click \"Add Medication\" to prescribe.",
+      "noHistory": "No history found.",
+      "selectVisit": "Select a visit date to view details"
+    },
+    "buttons": {
+      "addComplaint": "Add Complaint",
+      "addDiagnosis": "Add Diagnosis",
+      "addAllergy": "Add Allergy",
+      "addInstruction": "Add Instruction",
+      "addService": "Add Service",
+      "addMedication": "Add Medication",
+      "downloadPrescription": "Download Prescription",
+      "unsign": "Unsign Record",
+      "edit": "Edit Record",
+      "cancel": "Cancel",
+      "draft": "Draft",
+      "sign": "Sign",
+      "recDosage": "Rec. Dosage",
+      "check": "DruVI Check",
+      "checking": "Checking...",
+      "reCheck": "Re-Check DruVI",
+      "report": "Report"
+    },
+    "history": {
+      "title": "Visit History",
+      "description": "Past patient visits and medical records.",
+      "sectionDescription": "Past records for {{section}}."
+    },
+    "illustrations": {
+      "title": "Medical Illustrations",
+      "empty": "No medical illustrations created yet.",
+      "createFirst": "Create your first illustration",
+      "new": "New Illustration",
+      "edit": "Edit",
+      "view": "View",
+      "deleteConfirm": "Are you sure you want to delete this illustration?",
+      "deleted": "Illustration deleted",
+      "saved": "Illustration saved",
+      "editorTitle": "Editor",
+      "namePlaceholder": "Illustration Name",
+      "saveChanges": "Save Changes",
+      "loading": "Loading Editor..."
+    },
+    "lab": {
+      "title": "Lab Documents",
+      "description": "Review uploaded visit-linked lab reports, annotate them, and open AI-assisted insights beside the document.",
+      "documents": {
+        "title": "Uploaded Documents",
+        "description": "Select a report to review inside the visit workspace."
+      },
+      "loading": "Loading lab documents...",
+      "error": "Unable to load lab documents for this visit.",
+      "empty": "No uploaded lab documents are linked to this visit yet.",
+      "layout": {
+        "viewer": "Viewer Focus",
+        "split": "Split View",
+        "insights": "Insights Focus"
+      },
+      "actions": {
+        "upload": "Upload Documents",
+        "importPatientApp": "Import Patient App Records",
+        "annotate": "Annotate",
+        "saveAnnotation": "Save Annotation",
+        "openPdf": "Open PDF",
+        "aiInsights": "AI Insights",
+        "applyToEmr": "Apply to EMR",
+        "saveInsights": "Save Insights"
+      },
+      "viewer": {
+        "title": "Document Viewer",
+        "description": "Open the uploaded report as PDF or image and review it with annotations.",
+        "nativePdfDescription": "PDF files use the browser's native viewer and annotation tools for now.",
+        "pdfAnnotationHint": "PDF annotations now stay inside the EMR viewer and autosave locally. You no longer need to replace the document just to preserve markups.",
+        "placeholderTitle": "Select a lab document to begin",
+        "placeholderDescription": "The viewer and AI insights stay empty until a document is selected from the list above.",
+        "unsupported": "Preview is not available for this file type."
+      },
+      "importModal": {
+        "title": "Import Patient App Records",
+        "description": "Select the patient-uploaded lab records you want to save into this EMR visit.",
+        "empty": "No patient app records are available to import.",
+        "selectedCount": "{{count}} selected",
+        "importSelected": "Save Selected to EMR"
+      },
+      "annotation": {
+        "loading": "Loading annotation canvas...",
+        "imageOnly": "PDF annotation currently uses the browser's native PDF viewer. Excalidraw annotation is available for image files.",
+        "modeActive": "Annotation mode active",
+        "enableHint": "Turn on Annotate to draw on the report.",
+        "tools": {
+          "pen": "Pen",
+          "highlight": "Highlight",
+          "erase": "Erase",
+          "clearAll": "Clear All"
+        }
+      },
+      "insights": {
+        "title": "AI Insights",
+        "description": "Structured extraction results and quick clinical review helpers for the selected document.",
+        "overview": "Overview",
+        "empty": "Run AI Insights to generate extraction results for this document.",
+        "signalMix": "System Signal Mix",
+        "distribution": "Status Distribution",
+        "breakdown": "Finding Breakdown",
+        "systems": "Systems Involved",
+        "filters": "Status Filters",
+        "findings": "Findings Table",
+        "collapseSection": "Collapse section",
+        "expandSection": "Expand section",
+        "clinicalSummary": "Clinical Summary",
+        "summaryHighlights": "Curated clinical highlights from the selected report.",
+        "priorityFinding": "Priority Finding",
+        "priorityFindings": "Priority Findings",
+        "observationsLabel": "Observations",
+        "clinicalNotesLabel": "Clinical Notes",
+        "deviation": {
+          "title": "Deviation from Normal Range",
+          "description": "Approximate SD-based view for numeric findings with explicit reference ranges. Click a result to jump to the table.",
+          "critical": "Critical",
+          "abnormal": "Abnormal",
+          "normalized": "Within range",
+          "outliers": "Outliers",
+          "empty": "No out-of-range numeric findings with explicit reference ranges are available for this report.",
+          "noCritical": "No critical deviations detected.",
+          "noAbnormal": "No abnormal deviations detected.",
+          "aboveRange": "above range",
+          "belowRange": "below range",
+          "sdAway": "{{value}} SD {{direction}}",
+          "clickToJump": "Jump to table",
+          "more": "more results"
+        },
+        "reportNotes": "Report Notes",
+        "moreNotes": "more notes",
+        "searchPlaceholder": "Search tests, system, organ, biomarker, or indication",
+        "allResults": "All results",
+        "allSystems": "All Systems",
+        "allOrgans": "All Organs",
+        "total": "Total Findings",
+        "abnormal": "Abnormal",
+        "diagnostic": "Qualitative",
+        "noReference": "No reference range",
+        "rangeCard": {
+          "placeholder": "Select a parameter to inspect its recorded value against the reference range.",
+          "recorded": "Recorded Value",
+          "status": "Status",
+          "reference": "Reference Range",
+          "system": "System",
+          "organ": "Target Organ",
+          "biomarker": "Biomarker Type",
+          "indication": "Clinical Indication",
+          "notes": "Linked Notes"
+        },
+        "table": {
+          "test": "Test",
+          "value": "Value",
+          "system": "System",
+          "organ": "Organ",
+          "reference": "Reference",
+          "status": "Status"
+        }
+      },
+      "messages": {
+        "annotationSaved": "Annotation saved locally.",
+        "uploadSuccess": "Lab documents uploaded and linked to this visit.",
+        "uploadFailed": "Unable to upload lab documents.",
+        "importSuccess": "{{count}} patient app lab record imported into EMR.",
+        "importFailed": "Unable to import patient app lab records.",
+        "importEmpty": "No patient app lab records were found for this patient.",
+        "importMissingContext": "Patient app lab records cannot be fetched because the registration or tenant context is missing.",
+        "importAlreadyExists": "This record has already been imported into EMR.",
+        "importSelectionRequired": "Select at least one patient app record to import.",
+        "savedInsights": "Saved Insights",
+        "unsavedInsights": "Unsaved Insights",
+        "extractingTitle": "Generating AI insights",
+        "extractingDescription": "We are parsing the report and structuring findings for review.",
+        "extractingStepOne": "Reading document",
+        "extractingStepTwo": "Classifying lab values",
+        "extractingStepThree": "Preparing review panel",
+        "insightsReady": "AI insights are ready.",
+        "insightsFailed": "Unable to generate AI insights for this document.",
+        "insightsSaved": "Insights saved to EMR.",
+        "insightsSaveFailed": "Unable to save insights to EMR.",
+        "pdfAnnotationsAutosaved": "PDF annotations are autosaved locally.",
+        "appliedToEmr": "Insights added to the current EMR summary."
+      }
+    },
+    "vitals": {
+      "aiAssistant": "AI Assistant",
+      "title": "Vitals",
+      "bloodPressure": "Blood Pressure",
+      "heartRate": "Heart Rate",
+      "temperature": "Temperature",
+      "respiratoryRate": "Respiratory Rate",
+      "spo2": "SpO2",
+      "height": "Height",
+      "weight": "Weight",
+      "bmi": "BMI",
+      "bmiAuto": "BMI (Auto)",
+      "sys": "Sys",
+      "dia": "Dia",
+      "noVitals": "No vitals recorded for this visit."
+    },
+    "druvi": {
+      "error": {
+        "medicationRequired": "At least one medication is required for DruVI Check",
+        "failed": "DruVI Check failed",
+        "requestFailed": "Failed to perform DruVI Check"
+      },
+      "success": {
+        "noInteractions": "No severe interactions found."
+      },
+      "alert": {
+        "severity": "Highest severity: {{severity}}. Check details."
+      },
+      "actions": {
+        "viewReport": "View Report"
+      }
+    },
+    "ai": {
+      "dosage": {
+        "available": "AI dosage suggestions available for {{count}} medication(s)",
+        "unavailable": "AI dosage suggestions unavailable",
+        "continueNormal": "You can continue prescribing normally",
+        "checking": "AI dosage checking...",
+        "fetching": "Fetching AI dosage recommendations...",
+        "noMeds": "No medications to check",
+        "noValidMeds": "No valid medications found to check",
+        "noRecommendations": "AI had no dosage recommendations",
+        "accepted": "Dosage suggestion accepted",
+        "acceptedDesc": "Please review and adjust as needed",
+        "manual": "Manual editing",
+        "manualDesc": "You can now edit {{name}} manually"
+      }
+    },
+    "extraActions": {
+      "saveError": "Cannot Save",
+      "saveErrorDesc": "Missing required visit information. Please navigate from the visit list.",
+      "signed": "Signed",
+      "signedDesc": "EMR data signed and locked.",
+      "draftSaved": "Saved as Draft",
+      "draftSavedDesc": "EMR data saved as draft.",
+      "saveFailed": "Save Failed",
+      "saveFailedDesc": "Failed to save EMR data. Please try again.",
+      "unsigned": "Unsigned",
+      "unsignedDesc": "Visit has been unsigned and is now in Draft.",
+      "unsignFailed": "Failed",
+      "unsignFailedDesc": "Could not unsign visit",
+      "copyAll": "Copy All",
+      "copyToCurrent": "Copy to Current Prescriptions",
+      "viewHistory": "View Section History",
+      "backSearch": "Back to Search",
+      "downloaded": "Prescription downloaded successfully",
+      "downloadFailed": "Failed to download prescription",
+      "missingData": "Unable to generate prescription - missing data"
+    }
+  },
+  "billing": {
+    "dashboard": {
+      "title": "Billing Management",
+      "description": "Manage invoices, payments, and patient billing queues",
+      "refresh": "Refresh",
+      "reset": "Reset",
+      "applyFilters": "Apply Filters",
+      "newBill": "New Bill",
+      "searchPlaceholder": "Search by {{type}}...",
+      "fromDate": "From Date",
+      "toDate": "To Date",
+      "pickDate": "Pick date",
+      "filters": "Filters",
+      "status": "Status",
+      "allStatuses": "All Statuses",
+      "paymentStatus": "Payment Status",
+      "allPayments": "All Payments",
+      "doctor": "Doctor",
+      "allDoctors": "All Doctors",
+      "searchType": {
+        "registrationId": "Registration ID",
+        "billNumber": "Bill Number",
+        "visitId": "Visit ID"
+      },
+      "table": {
+        "billNo": "Bill No",
+        "date": "Date",
+        "patientDetails": "Patient Details",
+        "amount": "Amount",
+        "status": "Status",
+        "payment": "Payment",
+        "loading": "Loading bills...",
+        "noBills": "No bills found matching your filters",
+        "reg": "Reg",
+        "vis": "Vis"
+      },
+      "newBillDialog": {
+        "title": "Create New Bill",
+        "description": "Search for a patient to create a new ad-hoc bill",
+        "searchPlaceholder": "Search by Patient Name, UHID, or Mobile Number...",
+        "searching": "Searching for patients...",
+        "noPatients": "No patients found matching \"{{query}}\"",
+        "updating": "Updating results...",
+        "createBill": "Create Bill",
+        "table": {
+          "uhid": "UHID",
+          "name": "Name",
+          "contact": "Contact",
+          "genderAge": "Gender/Age",
+          "lastVisit": "Last Visit",
+          "action": "Action"
+        }
+      }
+    },
+    "editable": {
+      "history": {
+        "title": "Past Invoices",
+        "loading": "Loading history...",
+        "noInvoices": "No past invoices found.",
+        "viewPrint": "View / Print",
+        "generatedBy": "Generated By"
+      },
+      "form": {
+        "patientDetails": "Patient Details",
+        "billDetails": "Bill Details",
+        "services": "Services and Items",
+        "addItem": "Add Item",
+        "subtotal": "Subtotal",
+        "discount": "Discount",
+        "tax": "Tax (GST)",
+        "total": "Total",
+        "notes": "Notes",
+        "saveDraft": "Save as Draft",
+        "generateBill": "Generate Bill",
+        "preview": "Preview Bill",
+        "collectPayment": "Collect Payment Now",
+        "paymentDetails": "Payment Details",
+        "paymentMethod": "Payment Method",
+        "amountToPay": "Amount to Pay",
+        "transactionId": "Transaction ID",
+        "referenceNumber": "Reference Number",
+        "standard": "Standard Items",
+        "custom": "Custom / Misc",
+        "selectService": "Select Service...",
+        "quantity": "Qty",
+        "price": "Price",
+        "itemName": "Item Name",
+        "gst": "GST %",
+        "manualData": "Manual Data",
+        "enterItemName": "Enter Item Name"
+      },
+      "messages": {
+        "itemAdded": "Item added successfully",
+        "itemRemoved": "Item removed from bill",
+        "draftSaved": "Draft saved successfully",
+        "billGenerated": "Bill generated successfully",
+        "paymentRecorded": "Payment recorded successfully",
+        "manualPriceWarning": "Some items require manual pricing. Please update them highlighted in red.",
+        "pricesResolved": "Prices resolved successfully",
+        "selectService": "Please select a service/item",
+        "enterName": "Please enter an item name",
+        "negativePrice": "Price cannot be negative",
+        "addItemsFirst": "Add items before previewing",
+        "invalidPrices": "Please enter valid prices for all manual items",
+        "noNewItems": "No new items to add."
+      },
+      "errors": {
+        "patientNotFound": "Patient details not found",
+        "goBackToDashboard": "Go Back to Billing Dashboard"
+      }
+    },
+    "status": {
+      "draft": "Draft",
+      "provisional": "Provisional",
+      "final": "Final",
+      "paid": "Paid",
+      "unpaid": "Unpaid",
+      "partial": "Partial",
+      "cancelled": "Cancelled",
+      "refunded": "Refunded"
+    },
+    "details": {
+      "loading": "Loading bill details...",
+      "viewHeader": {
+        "title": "Bill #{{billNumber}}",
+        "description": "View and manage bill details",
+        "back": "Back",
+        "edit": "Edit",
+        "preview": "Preview",
+        "downloadPdf": "Download PDF",
+        "generatingPdf": "Generating...",
+        "editDisabledPaid": "Cannot edit a paid bill",
+        "editTitle": "Edit Bill"
+      },
+      "invoice": {
+        "title": "INVOICE",
+        "billDate": "Bill Date",
+        "patientDetails": "Patient Details",
+        "doctorDetails": "Doctor Details",
+        "loadingPatient": "Loading patient details...",
+        "regId": "Reg ID",
+        "encounterNo": "Encounter No",
+        "ageGender": "Age/Gender",
+        "phone": "Phone",
+        "email": "Email",
+        "id": "ID",
+        "dept": "Dept",
+        "lineItems": "Line Items",
+        "service": "Service",
+        "qty": "Qty",
+        "unitPrice": "Unit Price",
+        "gst": "GST",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "discount": "Discount",
+        "totalGst": "Total GST",
+        "grandTotal": "Grand Total",
+        "paidAmount": "Paid Amount",
+        "balanceDue": "Balance Due",
+        "note": "Note",
+        "defaultFacility": "Medical Facility",
+        "footer": "Auto-generated bill for appointment"
+      },
+      "payment": {
+        "collectionTitle": "Payment Collection",
+        "collectionDesc": "Record a payment for this bill",
+        "dueAmount": "Due Amount",
+        "amountLabel": "Payment Amount",
+        "enterAmount": "Enter Amount",
+        "payFull": "Pay full balance",
+        "methodLabel": "Payment Method",
+        "selectMethod": "Select Method",
+        "methods": {
+          "cash": "Cash",
+          "card": "Credit/Debit Card",
+          "upi": "UPI",
+          "netBanking": "Net Banking",
+          "wallet": "Digital Wallet"
+        },
+        "transactionId": "Transaction ID",
+        "referenceNumber": "Reference Number",
+        "notesLabel": "Notes (Optional)",
+        "notesPlaceholder": "Add payment notes...",
+        "processing": "Processing...",
+        "recordButton": "Record Payment",
+        "errors": {
+          "selectMethod": "Please select a payment method",
+          "amountZero": "Payment amount must be greater than 0",
+          "recordSuccess": "Payment recorded successfully",
+          "recordFail": "Failed to record payment"
+        }
+      },
+      "metadata": {
+        "title": "Metadata",
+        "createdAt": "Created At",
+        "generatedBy": "Generated By",
+        "facilityId": "Facility ID"
+      },
+      "dialog": {
+        "previewTitle": "Invoice Preview",
+        "previewDesc": "Review the invoice before printing",
+        "close": "Close"
+      },
+      "errors": {
+          "billNotFound": "No bill data found.",
+          "goBack": "Go Back to Billing",
+          "pdfDownloadSuccess": "PDF downloaded successfully",
+          "pdfDownloadFail": "Failed to generate PDF",
+          "unknownDoctor": "Unknown Doctor"
+      }
+    }
+  },
+  "onboarding": {
+      "tenant": {
+        "title": "Select Tenant",
+        "subtitle": "Choose the tenant you want to access",
+        "id": "ID",
+        "employeeId": "Employee ID",
+        "continue": "Continue to Facility Selection"
+      },
+      "facility": {
+        "title": "Select Facility",
+        "subtitle": "Choose the facility you want to access",
+        "info": "Please select the facility location you are currently operating from.",
+        "tooltip": "Click to access {{name}} dashboard and records.",
+        "continue": "Continue to Dashboard"
+      },
+      "role": {
+        "title": "Select Your Role",
+        "subtitle": "Choose the role you want to use for this session",
+        "continue": "Continue to Dashboard",
+        "loading": "Loading..."
+      }
+    },
+    "navigation": {
+      "dashboard": {
+        "title": "Dashboard",
+        "description": "Default screen after login"
+      },
+      "patientRegistration": {
+        "title": "Patient Registration",
+        "description": "Register new patients or update existing records"
+      },
+      "visitList": {
+        "title": "Visit List",
+        "description": "Access and manage patient medical records"
+      },
+      "reportBuilder": {
+        "title": "Report Builder",
+        "description": "Create and manage multi-template prescription report layouts"
+      },
+      "appointments": {
+        "title": "Appointments",
+        "description": "Schedule and manage patient appointments"
+      },
+      "billing": {
+        "title": "Billing",
+        "description": "Manage patient billing and payments"
+      },
+      "auditLogs": {
+        "title": "Audit Logs",
+        "description": "View system audit logs"
+      },
+      "lms": {
+        "title": "LMS",
+        "description": "Lab Management System"
+      },
+      "settings": {
+        "title": "Settings",
+        "description": "System configuration"
+      },
+      "pharmacy": {
+        "title": "Pharmacy",
+        "description": "Manage inventory, suppliers and orders"
+      }
+    },
+    "dashboardConfig": {
+      "title": "Dashboard Configuration",
+      "subtitle": "Manage dashboards at different levels",
+      "view": "View Dashboard",
+      "edit": "Edit",
+      "create": "Create",
+      "reset": "Reset",
+      "save": "Save",
+      "saving": "Saving...",
+      "back": "Back",
+      "unsavedChanges": "Unsaved changes",
+      "priority": {
+        "title": "Dashboard Priority",
+        "description": "Dashboards are loaded in order of priority: User → Facility → Tenant. The first available dashboard will be displayed."
+      },
+      "types": {
+        "all": "All Types",
+        "metric": "Metric",
+        "chart": "Chart",
+        "table": "Table",
+        "list": "List",
+        "custom": "Custom"
+      },
+      "catalog": {
+        "title": "Card Catalog",
+        "search": "Search cards...",
+        "filter": "Filter by type",
+        "loading": "Loading cards...",
+        "noCards": "No cards found",
+        "add": "Add"
+      },
+      "list": {
+        "selected": "Selected Cards",
+        "noCards": "No cards selected yet.",
+        "clickToAdd": "Click on cards to add them.",
+        "remove": "Remove card"
+      },
+      "form": {
+        "key": "Key",
+        "value": "Value",
+        "enterKey": "Enter key",
+        "enterValue": "Enter value",
+        "preview": "Preview",
+        "previewChanges": "Preview Changes",
+        "required": "This field is required",
+        "pickDate": "Pick a date",
+        "select": "Select an option",
+        "fallback": "No input schema defined. Using simple key-value editor."
+      },
+      "modal": {
+        "resetTitle": "Reset Configuration",
+        "resetDesc": "Are you sure you want to reset? All unsaved changes will be lost.",
+        "confirm": "Confirm",
+        "cancel": "Cancel",
+        "backConfirm": "You have unsaved changes. Are you sure you want to go back?"
+      },
+      "messages": {
+        "loadError": "Failed to load dashboards",
+        "catalogError": "Failed to load card catalog",
+        "added": "Added {{name}}",
+        "removed": "Card removed",
+        "removedName": "Removed {{name}}",
+        "addFirst": "Add at least one card before saving",
+        "updateSuccess": "Dashboard updated successfully!",
+        "createSuccess": "Dashboard created successfully!",
+        "saveError": "Failed to save dashboard",
+        "resetSuccess": "Configuration reset"
+      },
+      "items": {
+        "user": {
+          "title": "User Dashboard",
+          "description": "Personal dashboard visible only to you"
+        },
+        "facility": {
+          "title": "Facility Dashboard",
+          "description": "Shared dashboard for your facility"
+        },
+        "tenant": {
+          "title": "Tenant Dashboard",
+          "description": "Organization-wide dashboard"
+        },
+        "cardsCount": "{{count}} cards",
+        "notConfigured": "Not configured",
+        "more": "+{{count}} more",
+        "updated": "Updated: {{date}}"
+      }
+    },
+    "settingsPage": {
+      "title": "More Settings",
+      "description": "Manage application settings and configurations",
+      "categories": {
+        "userAndSystem": "User & System Management",
+        "organization": "Organization Management",
+        "billing": "Billing Configuration"
+      },
+      "items": {
+        "dashboard": {
+          "title": "Configure Dashboard",
+          "description": "Dashboard Configuration"
+        },
+        "users": {
+          "title": "User Management",
+          "description": "Create, edit, and manage user accounts"
+        },
+        "roles": {
+          "title": "Role Management",
+          "description": "Define roles and module access controls"
+        },
+        "facilities": {
+          "title": "Facility Management",
+          "description": "Create, edit, and manage facilities"
+        },
+        "tenant": {
+          "title": "Tenant Configuration",
+          "description": "View and manage tenant settings"
+        },
+        "departments": {
+          "title": "Department Management",
+          "description": "Manage clinical and diagnostic departments"
+        },
+        "employees": {
+          "title": "Employee Management",
+          "description": "Manage employee records and onboarding"
+        },
+        "tariffs": {
+          "title": "Tariff Management",
+          "description": "Manage service prices and tariffs"
+        },
+        "payers": {
+          "title": "Payer Management",
+          "description": "Manage insurance payers and corporate accounts"
+        },
+        "serviceOrders": {
+          "title": "Service Order",
+          "description": "Manage and track service orders and requests"
+        },
+        "diagnosis": {
+          "title": "Diagnosis Management",
+          "description": "Manage diagnosis master data"
+        },
+        "auditLogs": {
+          "title": "Audit Logs",
+          "description": "View system audit logs"
+        }
+      }
+    },
+    "diagnosisManagement": {
+        "title": "Diagnosis Management",
+        "description": "Manage diagnosis master data and ICD codes",
+        "cardTitleList": "Diagnosis List",
+        "addDiagnosis": "Add Diagnosis",
+        "addFirst": "Add First Diagnosis",
+        "noDiagnoses": "No diagnoses found",
+        "table": {
+            "icdCode": "ICD Code",
+            "diagnosisName": "Diagnosis Name",
+            "actions": "Actions"
+        },
+        "form": {
+            "icdCode": "ICD Code",
+            "diagnosisName": "Diagnosis Name",
+            "icdCodePlaceholder": "Enter ICD code...",
+            "diagnosisNamePlaceholder": "Enter diagnosis name..."
+        },
+        "dialog": {
+            "addTitle": "Add Diagnosis",
+            "editTitle": "Edit Diagnosis",
+            "add": "Add Diagnosis",
+            "update": "Update Diagnosis",
+            "cancel": "Cancel"
+        },
+        "validation": {
+            "icdCodeRequired": "ICD Code is required",
+            "diagnosisNameRequired": "Diagnosis Name is required"
+        },
+        "success": {
+            "add": "Diagnosis added successfully",
+            "update": "Diagnosis updated successfully",
+            "delete": "Diagnosis deleted successfully"
+        },
+        "error": {
+            "fetchFailed": "Failed to fetch diagnoses",
+            "addFailed": "Failed to add diagnosis",
+            "updateFailed": "Failed to update diagnosis",
+            "deleteFailed": "Failed to delete diagnosis"
+        },
+        "deleteModal": {
+            "title": "Delete Diagnosis",
+            "description": "Are you sure you want to delete diagnosis \"{{name}}\"?",
+            "warning": "This action cannot be undone.",
+            "confirm": "Delete"
+        }
+    },
+    "userManagement": {
+      "title": "User Management",
+      "description": "Manage users, roles, and permissions",
+      "create": "Create User",
+      "allUsers": "All Users",
+      "viewAndManage": "View and manage all users in the system",
+      "searchPlaceholder": "Search by name or email...",
+      "filterStatus": "Filter by status",
+      "filter": {
+        "all": "All Users",
+        "active": "Active Only",
+        "inactive": "Inactive Only"
+      },
+      "table": {
+        "name": "Name",
+        "email": "Email",
+        "employeeId": "Employee ID",
+        "roles": "Roles",
+        "facilities": "Facilities",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "status": {
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "messages": {
+        "noUsers": "No users found",
+        "adjustSearch": "Try adjusting your search",
+        "createFirst": "Create your first user to get started",
+        "deleteSuccess": "User deleted successfully",
+        "deleteError": "Failed to delete user",
+        "statusSuccess": "User {{status}} successfully",
+        "statusError": "Failed to update user status",
+        "loadError": "Failed to load users",
+        "createSuccess": "User created successfully",
+        "updateSuccess": "User updated successfully",
+        "fillRequired": "Please fill in all required fields",
+        "assignRole": "Please assign at least one role",
+        "assignFacility": "Please assign at least one facility",
+        "noTenant": "No tenant information available. Please log in again.",
+        "emailInUse": "Email address is already in use",
+        "conflict": "Conflict error occurred",
+        "createError": "Failed to create user",
+        "updateError": "Failed to update user",
+        "noChanges": "No changes to update"
+      },
+      "deleteModal": {
+        "title": "Delete User",
+        "description": "Are you sure you want to delete {{name}}? This action cannot be undone.",
+        "confirm": "Delete",
+        "cancel": "Cancel"
+      },
+      "form": {
+        "createTitle": "Create New User",
+        "createDescription": "Add a new user to the system",
+        "editTitle": "Edit user details",
+        "viewTitle": "View and manage user details",
+        "userInformation": "User Information",
+        "fillDetails": "Fill in the details below to create a new user account",
+        "externalUser": "External User",
+        "internalUser": "Internal User",
+        "externalUserDesc": "User is external to the organization",
+        "internalUserDesc": "User is an internal employee",
+        "employee": "Employee",
+        "employeePlaceholder": "Select employee...",
+        "employeeId": "Employee ID",
+        "employeeIdOptional": "Employee ID (Optional)",
+        "firstName": "First Name",
+        "middleName": "Middle Name",
+        "lastName": "Last Name",
+        "email": "Email",
+        "password": "Password",
+        "phone": "Phone Number",
+        "mobile": "Mobile",
+        "roles": "Roles",
+        "selectRoles": "Select roles",
+        "facilities": "Facilities",
+        "selectFacilities": "Select facilities",
+        "facilitiesHint": "Facilities auto-populated from employee record. You can add or remove as needed.",
+        "active": "Active",
+        "cancel": "Cancel",
+        "save": "Save Changes",
+        "edit": "Edit User",
+        "delete": "Delete User",
+        "personalInfo": "Personal Information",
+        "tenantInfo": "Tenant Information",
+        "tenantName": "Tenant Name",
+        "tenantRoles": "Tenant Roles",
+        "tenantFacilities": "Tenant Facilities",
+        "noRoles": "No roles assigned",
+        "noFacilities": "No facilities assigned",
+        "backToUsers": "Back to Users",
+        "userNotFound": "User not found",
+        "assignFacilities": "Assign Facilities",
+        "assignRoles": "Assign Roles",
+        "selectedFacilities": "Selected Facilities:",
+        "selectedRoles": "Selected Roles:",
+        "loadingEmployees": "Loading employees...",
+        "loadingMore": "Loading more...",
+        "noEmployees": "No employees found."
+      }
+    },
+    "roleManagement": {
+      "title": "Role Management",
+      "description": "Manage roles and permissions",
+      "create": "Create Role",
+      "edit": "Edit Role",
+      "delete": "Delete Role",
+      "roleName": "Role Name",
+      "permissions": "Permissions",
+      "moduleName": "Module Name",
+      "read": "Read",
+      "write": "Write",
+      "scope": "Scope",
+      "dataMasking": "Data Masking",
+      "visible": "Data Visible",
+      "masked": "Data Masked",
+      "messages": {
+        "roleNameRequired": "Role name is required",
+        "permissionRequired": "At least one permission must be granted",
+        "createSuccess": "Role created successfully",
+        "updateSuccess": "Role updated successfully",
+        "deleteSuccess": "Role deleted successfully",
+        "loadError": "Failed to load roles",
+        "createError": "Failed to create role",
+        "updateError": "Failed to update role",
+        "deleteError": "Failed to delete role",
+        "existsError": "Role already exists"
+      },
+      "deleteModal": {
+        "title": "Delete Role",
+        "description": "Are you sure you want to delete this role?"
+      },
+      "roleSwitcher": {
+        "selectRole": "Select Role",
+        "switchRole": "Switch Role"
+      },
+      "modules": {
+        "visitList": "Visit List",
+        "emrForm": "EMR Form"
+      },
+      "sections": {
+        "vitals": "Vitals",
+        "chiefComplaint": "Chief Complaint",
+        "diagnosis": "Diagnosis",
+        "history": "History",
+        "prescriptions": "Prescriptions",
+        "services": "Services",
+        "instructions": "Instructions",
+        "transcript": "Transcript",
+        "illustrations": "Medical Illustrations (Drawings)"
+      }
+    },
+    "tenantConfiguration": {
+      "title": "Tenant Configuration",
+      "description": "Manage your tenant settings",
+      "deleteTooltip": "To delete your tenant, please contact Squbix Digital support team.",
+      "viewTerms": "View Terms & Conditions",
+      "branding": {
+        "title": "Tenant Branding",
+        "description": "Upload a logo to personalize the platform",
+        "logoLabel": "Tenant logo",
+        "tenantImageLabel": "Tenant Image",
+        "logoHelp": "PNG, JPG or WebP up to 2MB",
+        "upload": "Upload Logo",
+        "uploading": "Uploading...",
+        "logoNote": "Logo changes take effect immediately across dashboards and documents."
+      },
+      "basicInfo": {
+        "title": "Basic Information",
+        "description": "Core tenant details and contact information",
+        "tenantName": "Tenant Name",
+        "email": "Email",
+        "phone": "Phone",
+        "addressLine": "Address Line",
+        "city": "City",
+        "state": "State",
+        "country": "Country",
+        "pinCode": "Pin Code",
+        "placeholders": {
+            "tenantName": "Enter tenant name",
+            "email": "admin@example.com",
+            "phone": "e.g. +911234567890",
+            "addressLine": "Street address",
+            "city": "City",
+            "state": "State",
+            "country": "Country",
+            "pinCode": "Pin Code"
+        },
+        "helpers": {
+            "phone": "Use country code for international numbers"
+        }
+      },
+      "facilityProperties": {
+        "title": "Facility Properties",
+        "description": "Configure facility-specific settings",
+        "bedCount": "Bed Count",
+        "noOfFacilities": "Number of Facilities",
+        "emergencyServices": "Emergency Services",
+        "placeholders": {
+            "bedCount": "e.g. 120",
+            "noOfFacilities": "e.g. 4"
+        },
+        "descriptions": {
+            "bedCount": "Total number of operational beds",
+            "noOfFacilities": "Include satellite centers if applicable",
+            "emergencyServices": "Enable 24/7 emergency availability"
+        }
+      },
+      "technicalConfig": {
+        "title": "Technical Configuration",
+        "description": "Database and storage settings",
+        "schema": "Tenant Schema",
+        "bucket": "Tenant Bucket",
+        "descriptions": {
+            "schema": "Database schema identifier",
+            "bucket": "Used for file uploads & assets"
+        }
+      },
+      "tenantSettings": {
+        "title": "Tenant Settings",
+        "description": "Configure tenant behavior and status",
+        "multiFacility": "Multi-Facility Support",
+        "activeStatus": "Active Status",
+        "descriptions": {
+            "multiFacility": "Allow multiple facilities under this tenant",
+            "activeStatus": "Tenant is currently active and accessible"
+        }
+      },
+      "actions": {
+        "reviewNote": "Review your changes carefully before saving. Technical configuration remains locked.",
+        "reset": "Reset",
+        "save": "Save Changes",
+        "saving": "Saving..."
+      },
+      "validation": {
+        "digitsOnly": "Use digits only",
+        "nameRequired": "Tenant name is required",
+        "emailRequired": "Valid email is required",
+        "phoneInvalid": "Enter a valid phone number (10-15 digits)",
+        "addressLineRequired": "Address line is required",
+        "cityRequired": "City is required",
+        "stateRequired": "State is required",
+        "countryRequired": "Country is required",
+        "pinCodeRequired": "Pin code is required",
+        "schemaRequired": "Tenant schema is required",
+        "bucketRequired": "Tenant bucket is required"
+      },
+      "messages": {
+        "noTenant": "No tenant selected",
+        "loadError": "Failed to load tenant configuration",
+        "validImage": "Please select a valid image file",
+        "sizeLimit": "Logo must be under 2MB",
+        "uploadSuccess": "Tenant logo updated successfully",
+        "uploadError": "Failed to upload tenant logo",
+        "updateSuccess": "Tenant configuration updated successfully",
+        "updateError": "Failed to update tenant configuration"
+      },
+      "sequence": {
+        "title": "Sequence Configuration",
+        "description": "View and manage system sequences",
+        "openButton": "Sequence Configuration",
+        "configure": "Configure Sequences",
+        "table": {
+          "id": "Module / ID",
+          "prefix": "Prefix",
+          "suffix": "Suffix",
+          "padding": "Padding",
+          "resetType": "Reset Type",
+          "createdAt": "Created At",
+          "actions": "Actions"
+        },
+        "loading": "Loading sequences...",
+        "noSequences": "No sequences found",
+        "fetchError": "Failed to load sequences",
+        "deleteConfirmTitle": "Delete Sequence",
+        "deleteConfirmDesc": "Are you sure you want to delete sequence \"{{id}}\"? This action cannot be undone.",
+        "deleteSuccess": "Sequence deleted successfully",
+        "deleteError": "Failed to delete sequence",
+        "edit": {
+            "title": "Edit Sequence",
+            "description": "Modify sequence configuration",
+            "resetType": "Reset Type",
+            "padding": "Padding",
+            "prefix": "Prefix",
+            "suffix": "Suffix",
+            "success": "Sequence updated successfully",
+            "error": "Failed to update sequence",
+            "save": "Save Changes",
+            "cancel": "Cancel"
+        },
+        "create": {
+            "title": "Create New Sequence",
+            "description": "Configure a new sequence for a module.",
+            "button": "Create New Sequence",
+            "module": "Module",
+            "sectionWide": "Section Wide",
+            "facilityId": "Facility ID",
+            "submit": "Create",
+            "success": "Sequence created successfully",
+            "error": "Failed to create sequence"
+        }
+      }
+    },
+    "facilityManagement": {
+      "title": "Facility Management",
+      "description": "Manage healthcare facilities",
+      "create": "Create Facility",
+      "allFacilities": {
+        "title": "All Facilities",
+        "description": "View and manage all facilities in the system",
+        "notFound": "No facilities found"
+      },
+      "columns": {
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "address": "Address",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "dialog": {
+        "createTitle": "Create New Facility",
+        "editTitle": "Edit Facility",
+        "createDescription": "Add a new facility to the system",
+        "editDescription": "Update facility information",
+        "facilityImage": "Facility Image",
+        "uploadHelp": "Upload a photo for this facility",
+        "upload": "Upload",
+        "uploading": "Uploading...",
+        "facilityName": "Facility Name",
+        "email": "Email",
+        "phone": "Phone",
+        "addressLine": "Address Line",
+        "city": "City",
+        "state": "State",
+        "country": "Country",
+        "pinCode": "Pin Code",
+        "bedCount": "Bed Count",
+        "emergencyAvailable": "Emergency services available",
+        "active": "Active",
+        "cancel": "Cancel",
+        "createAction": "Create",
+        "updateAction": "Update",
+        "creating": "Creating...",
+        "updating": "Updating...",
+        "placeholders": {
+            "name": "Apollo Hospital",
+            "email": "facility@hospital.com",
+            "phone": "7787041944",
+            "address": "Street Address",
+            "city": "City",
+            "state": "State",
+            "country": "Country",
+            "pinCode": "Pin Code",
+            "bedCount": "100"
+        }
+      },
+      "deleteModal": {
+        "title": "Delete Facility",
+        "description": "Are you sure you want to delete",
+        "warning": "This action cannot be undone. All data associated with this facility will be permanently removed.",
+        "confirm": "Delete",
+        "deleting": "Deleting..."
+      },
+      "messages": {
+        "fetchError": "Failed to fetch facilities",
+        "imageError": "Please select a valid image file",
+        "sizeError": "Logo must be under 2MB",
+        "uploadSuccess": "Image uploaded successfully",
+        "uploadError": "Failed to upload facility image",
+        "statusSuccess": "Facility status updated successfully",
+        "statusError": "Failed to update facility status",
+        "deleteSuccess": "Facility deleted successfully",
+        "deleteError": "Failed to delete facility",
+        "requiredFields": "Please fill in all required fields",
+        "createSuccess": "Facility created successfully",
+        "createError": "Failed to create facility",
+        "noChanges": "No changes detected",
+        "updateSuccess": "Facility updated successfully",
+        "updateError": "Failed to update facility"
+      }
+    },
+    "departmentManagement": {
+      "title": "Department Management",
+      "descriptionCreate": "Setup your initial departments list",
+      "descriptionManage": "Manage clinical and diagnostic departments",
+      "pendingCreation": "Pending creation...",
+      "stats": {
+        "total": "Total Departments",
+        "clinical": "Clinical",
+        "diagnostic": "Diagnostic"
+      },
+      "cardTitleCreate": "Create Departments",
+      "cardTitleList": "Department List",
+      "addDepartment": "Add Department",
+      "createConfiguration": "Create Configuration",
+      "addFirst": "Add Your First Department",
+      "noDepartments": "No departments found",
+      "table": {
+        "type": "Type",
+        "image": "Image",
+        "name": "Name",
+        "sub": "Sub",
+        "actions": "Actions"
+      },
+      "types": {
+        "clinical": "Clinical",
+        "diagnostic": "Diagnostic"
+      },
+      "form": {
+        "typeLabel": "Type *",
+        "nameLabel": "Name *",
+        "subLabel": "Sub (Optional)",
+        "imageLabel": "Department Image",
+        "imageHelp": "Upload an image to represent this department (max 2MB).",
+        "upload": "Upload",
+        "uploading": "Uploading...",
+        "namePlaceholder": "e.g., Cardiology",
+        "subPlaceholder": "e.g., CT, MRI",
+        "selectType": "Select type"
+      },
+      "dialog": {
+        "editTitle": "Edit Department",
+        "addTitle": "Add Department",
+        "cancel": "Cancel",
+        "update": "Update",
+        "add": "Add"
+      },
+      "validation": {
+        "typeRequired": "Type is required",
+        "nameRequired": "Name is required",
+        "duplicate": "This department combination (Type + Name + Sub) already exists"
+      },
+      "error": {
+        "configMissing": "Configuration ID missing. Please refresh.",
+        "idMissing": "Department ID missing.",
+        "deleteIdMissing": "Cannot delete: Missing ID info.",
+        "emptyConfig": "Please add at least one department before creating configuration",
+        "createFailed": "Failed to create departments",
+        "deleteFailed": "Failed to delete department",
+        "duplicateFound": "Duplicate department found.",
+        "invalidData": "Invalid data.",
+        "fetchFailed": "Failed to fetch departments",
+        "invalidImageType": "Please select a valid image file",
+        "invalidImageSize": "Image must be under 2MB",
+        "uploadNoKey": "Upload succeeded but no image key was returned",
+        "imageUploadFailed": "Failed to upload department image"
+      },
+      "success": {
+        "create": "Departments configuration created successfully",
+        "update": "Department updated successfully",
+        "add": "Department added successfully",
+        "delete": "Department deleted successfully",
+        "imageUpload": "Department image uploaded successfully"
+      },
+      "deleteModal": {
+        "title": "Delete Department",
+        "description": "Are you sure you want to remove \"{{name}}\" from the list?",
+        "warningCreate": " This will remove it from the pending creation list.",
+        "warningDelete": " This action cannot be undone.",
+        "confirm": "Delete"
+      }
+    },
+    "employeeManagement": {
+      "title": "Employee Management",
+      "description": "Manage employee records, roles, and access",
+      "totalEmployees": "Employees ({{total}})",
+      "create": "Create Employee",
+      "searchPlaceholder": "Search by name, email, or employee ID...",
+      "loading": "Loading employees...",
+      "notFound": "No employees found. Click \"Create Employee\" to add one.",
+      "updating": "Updating...",
+      "noFacilities": "No facilities",
+      "table": {
+        "employeeId": "Employee ID",
+        "name": "Name",
+        "type": "Type",
+        "departments": "Departments",
+        "facilities": "Facilities",
+        "status": "Status",
+        "actions": "Actions",
+        "admin": "Admin",
+        "active": "Active",
+        "inactive": "Inactive",
+        "na": "N/A"
+      },
+      "pagination": {
+        "showing": "Showing {{count}} of {{total}} employees",
+        "previous": "Previous",
+        "next": "Next",
+        "pageInfo": "Page {{page}} of {{totalPages}}"
+      },
+      "deleteModal": {
+        "title": "Delete Employee",
+        "description": "Are you sure you want to delete {{name}}? This action cannot be undone.",
+        "warning": "Warning:",
+        "warningText": "This will also delete the linked user account associated with this employee.",
+        "confirmPrompt": "Please type the Employee ID {{id}} to confirm.",
+        "enterIdPlaceholder": "Enter Employee ID",
+        "confirm": "Delete Employee",
+        "deleting": "Deleting..."
+      },
+      "messages": {
+        "deleteSuccess": "Employee deleted successfully",
+        "deleteError": "Failed to delete employee",
+        "loadError": "Failed to load employees",
+        "clearDeptSuccess": "Departments cleared successfully",
+        "clearDeptError": "Failed to clear departments"
+      },
+      "actions": {
+        "clearDept": "Clear Departments"
+      },
+      "clearDeptModal": {
+        "title": "Clear Departments",
+        "description": "Are you sure you want to clear all departments for {{name}}? This is useful if departments were deleted but still assigned to the employee.",
+        "clearing": "Clearing...",
+        "confirm": "Clear Departments"
+      },
+      "common": {
+        "cancel": "Cancel"
+      },
+      "form": {
+        "createTitle": "Create New Employee",
+        "createDescription": "Add a new employee to the system",
+        "editTitle": "Edit Employee",
+        "editDescription": "Update employee information",
+        "personalInfo": "Personal Information",
+        "addressInfo": "Address Information",
+        "professionalDetails": "Professional Details",
+        "status": "Status",
+        "photo": {
+          "upload": "Upload",
+          "maxSize": "Max 500KB"
+        },
+        "employeeId": {
+          "label": "Employee ID (Optional)",
+          "placeholder": "Leave empty for auto-generation",
+          "description": "If left empty, an ID will be auto-generated"
+        },
+        "firstName": "First Name *",
+        "middleName": "Middle Name",
+        "lastName": "Last Name *",
+        "email": "Email *",
+        "phone": "Phone *",
+        "dob": "Date of Birth *",
+        "pickDob": "Pick date of birth",
+        "joiningDate": "Joining Date *",
+        "pickJoiningDate": "Pick joining date",
+        "address": "Address *",
+        "city": "City *",
+        "state": "State *",
+        "country": "Country *",
+        "pinCode": "Pin Code *",
+        "employeeType": {
+          "label": "Employee Type *",
+          "placeholder": "Select employee type"
+        },
+        "departments": {
+          "label": "Departments",
+          "placeholder": "Select departments",
+          "search": "Search departments...",
+          "notFound": "No department found.",
+          "selected": "{{count}} selected"
+        },
+        "qualification": {
+          "label": "Qualification *",
+          "placeholder": "Type qualifications (e.g., MBBS, MD)",
+          "description": "Enter qualifications separated by commas or spaces as preferred."
+        },
+        "experience": {
+          "label": "Experience *",
+          "years": "Years",
+          "months": "Months"
+        },
+        "activeStatus": {
+          "label": "Active Status",
+          "description": "Enable or disable employee access"
+        },
+        "assignedFacilities": {
+          "label": "Assigned Facilities",
+          "description": "Select the facilities this employee will have access to."
+        },
+        "buttons": {
+          "creating": "Creating...",
+          "create": "Create Employee",
+          "updating": "Updating...",
+          "update": "Update Employee"
+        },
+        "validation": {
+          "firstNameRequired": "First name is required",
+          "lastNameRequired": "Last name is required",
+          "emailInvalid": "Valid email is required",
+          "phoneInvalid": "Valid phone number required",
+          "qualificationRequired": "Qualification is required",
+          "joiningDateRequired": "Joining date is required",
+          "dobRequired": "Date of birth is required",
+          "addressRequired": "Address is required",
+          "countryRequired": "Country is required",
+          "cityRequired": "City is required",
+          "stateRequired": "State is required",
+          "pinCodeInvalid": "Valid pin code is required",
+          "experienceRequired": "Experience years is required",
+          "facilitiesRequired": "Select at least one facility",
+          "imageType": "Please upload an image file",
+          "imageSize": "Image size must be less than 500KB",
+          "facilitySelect": "No facility selected. Please select a facility first.",
+          "facilityDetails": "Facility details not found.",
+          "noChanges": "No changes detected",
+          "updateSuccess": "Employee updated successfully",
+          "createSuccess": "Employee created successfully",
+          "failUpdate": "Failed to update employee",
+          "failCreate": "Failed to create employee",
+          "imageProcessError": "Failed to process image"
+        }
+      }
+    },
+    "payerManagement": {
+      "enums": {
+        "PayerType": {
+          "SELF_PAY": "Self Pay",
+          "INSURANCE": "Insurance",
+          "TPA": "TPA",
+          "CORPORATE": "Corporate",
+          "GOVERNMENT": "Government",
+          "NGO": "NGO"
+        },
+        "PayerCategory": {
+          "PRIVATE": "Private",
+          "PUBLIC": "Public",
+          "GOVERNMENT": "Government",
+          "INTERNATIONAL": "International"
+        },
+        "ClaimSubmissionMode": {
+          "E-CLAIM": "E-Claim",
+          "MANUAL": "Manual",
+          "EDI": "EDI",
+          "API": "API"
+        },
+        "RemittanceMode": {
+          "NEFT": "NEFT",
+          "RTGS": "RTGS",
+          "CHEQUE": "Cheque",
+          "CASH": "Cash",
+          "UPI": "UPI",
+          "ONLINE": "Online"
+        }
+      },
+      "list": {
+        "title": "Payer Management",
+        "description": "Manage insurance payers and corporate accounts",
+        "createButton": "Create Payer",
+        "cardTitle": "Payers",
+        "foundCount": "{{count}} payer found",
+        "foundCount_plural": "{{count}} payers found",
+        "searchPlaceholder": "Search by name, code, type, or ID...",
+        "filterButton": "Filter",
+        "active": "Active",
+        "inactive": "Inactive",
+        "table": {
+          "default": "Default",
+          "payerId": "Payer ID",
+          "payerCode": "Payer Code",
+          "payerName": "Payer Name",
+          "type": "Type",
+          "category": "Category",
+          "contact": "Contact",
+          "created": "Created",
+          "status": "Status"
+        },
+        "noPayers": "No payers available.",
+        "noPayersFound": "No payers found matching your search.",
+        "messages": {
+          "defaultUpdated": "Default payer updated successfully",
+          "failedDefault": "Failed to set default payer",
+          "failedLoad": "Failed to load payers"
+        }
+      },
+      "create": {
+        "createTitle": "Create Payer",
+        "createDescription": "Add a new payer to the system",
+        "editTitle": "Edit Payer",
+        "viewTitle": "View Payer",
+        "editDescription": "Update payer information",
+        "viewDescription": "Viewing payer information",
+        "editButton": "Edit Payer",
+        "validation": {
+          "nameRequired": "Payer Name is required",
+          "codeRequired": "Payer Code is required",
+          "categoryInvalid": "Invalid Payer Category",
+          "submissionModeInvalid": "Invalid Claim Submission Mode",
+          "saveSuccess": "Payer created successfully",
+          "updateSuccess": "Payer updated successfully",
+          "fail": "Failed to save payer",
+          "loadDetailsFail": "Failed to load payer details",
+          "loadServicesFail": "Failed to load services",
+          "requiredFields": "Please fill all required fields",
+          "ruleUpdateSuccess": "Service rule updated successfully",
+          "ruleCreateSuccess": "Service rule created successfully",
+          "ruleActionFail": "Failed to {{action}} service rule"
+        },
+        "tabs": {
+          "overview": "Overview",
+          "serviceRules": "Service Rules"
+        },
+        "form": {
+          "payerName": "Payer Name",
+          "payerCode": "Payer Code",
+          "payerType": "Payer Type",
+          "category": "Category",
+          "operationalSettings": "Operational Settings",
+          "supportsCashless": "Supports Cashless",
+          "supportsReimbursement": "Supports Reimbursement",
+          "preauthRequired": "Pre-auth Required",
+          "financials": "Claims & Financials",
+          "claimMode": "Claim Submission Mode",
+          "ediId": "EDI Payer ID",
+          "paymentTerms": "Payment Terms (Days)",
+          "remittanceMode": "Remittance Mode",
+          "clearinghouse": "Clearinghouse Required",
+          "contactInfo": "Contact Information",
+          "contactPhone": "Contact Phone",
+          "contactEmail": "Contact Email",
+          "notes": "Notes",
+          "active": "Active Payer",
+          "inactiveNote": "Inactive payers cannot be selected for new registrations",
+          "upload": "Upload",
+          "readOnly": "Read-only"
+        }
+      },
+      "serviceRules": {
+        "title": "Service Rules Configuration",
+        "description": "Manage specific admissibility and payment rules for services",
+        "addButton": "Add Service Rule",
+        "addFirst": "Add First Rule",
+        "noRules": "No service rules defined",
+        "noRulesDesc": "Create rules to define specific coverage for services.",
+        "table": {
+          "code": "Service Code",
+          "admissibility": "Admissibility",
+          "coverage": "Coverage",
+          "preauth": "Pre-auth",
+          "effective": "Effective From",
+          "status": "Status",
+          "statusActive": "Active",
+          "statusInactive": "Inactive",
+          "preauthRequired": "Required",
+          "preauthNo": "No"
+        },
+        "validation": {
+          "required": "Please fill all required fields",
+          "updateSuccess": "Service rule updated successfully",
+          "createSuccess": "Service rule created successfully",
+          "fail": "Failed to update/create service rule"
+        }
+      }
+    },
+    "tariffManagement": {
+      "list": {
+        "title": "Tariff Management",
+        "description": "Manage service prices and tariffs",
+        "createButton": "Create Tariff",
+        "cardTitle": "Tariffs",
+        "cardDescription": "List of all available tariffs and services",
+        "cardDesc": "List of all available tariffs and services",
+        "searchPlaceholder": "Search tariffs...",
+        "filterButton": "Filter",
+        "table": {
+          "code": "Code",
+          "planName": "Plan Name",
+          "name": "Plan Name",
+          "type": "Type",
+          "effectiveFrom": "Effective From",
+          "effective": "Effective From",
+          "priority": "Priority",
+          "status": "Status",
+          "actions": "Actions"
+        },
+        "noTariffs": "No tariffs found",
+        "loadFail": "Failed to load tariffs"
+      },
+      "create": {
+        "createTitle": "Create Tariff",
+        "viewTitle": "View Tariff",
+        "editTitle": "Edit Tariff",
+        "manageDesc": "Manage tariff details for {{name}}",
+        "editPlan": "Edit Plan Info",
+        "cancelEdit": "Cancel Edit",
+        "updateOverview": "Update Overview",
+        "successUpdate": "Tariff updated successfully",
+        "successCreate": "Tariff created successfully",
+        "fail": "Failed to save Tariff",
+        "tabs": {
+          "overview": "Overview",
+          "rates": "Tariff Rates (Prices)",
+          "rules": "Tariff Rules (Policies)"
+        },
+        "form": {
+          "planName": "Plan Name",
+          "planCode": "Plan Code",
+          "payer": "Payer",
+          "planType": "Plan Type",
+          "priority": "Priority",
+          "roundingRule": "Rounding Rule",
+          "taxInclusive": "Tax Inclusive",
+          "effectiveFrom": "Effective From",
+          "effectiveTo": "Effective To",
+          "active": "Active",
+          "notes": "Notes",
+          "selectPayer": "Select Payer",
+          "pickDate": "Pick Date"
+        },
+        "rates": {
+          "title": "Tariff Rates (Prices)",
+          "description": "Configure prices for services.",
+          "addButton": "Add Price",
+          "noRates": "No rates found.",
+          "table": {
+            "services": "Services",
+            "price": "Price",
+            "rateType": "Rate Type",
+            "effective": "Effective"
+          },
+          "dialog": {
+            "editTitle": "Edit Price",
+            "addTitle": "Add Tariff Price",
+            "description": "Define pricing for services under this tariff.",
+            "serviceSelection": "Service Selection",
+            "filterType": "Filter Type",
+            "allTypes": "All Types",
+            "filterSubType": "Filter Sub-Type",
+            "allSubTypes": "All Sub-Types",
+            "searchService": "Search service...",
+            "rateType": "Rate Type",
+            "basePrice": "Base Price",
+            "gst": "GST %",
+            "effectiveFrom": "Effective From",
+            "notes": "Notes",
+            "saveButton": "Save Price"
+          },
+          "validation": {
+            "required": "Please ensure Service Code and Base Price are set",
+            "successUpdate": "Price/Rate updated",
+            "successCreate": "Price/Rate created"
+          }
+        },
+        "rules": {
+          "title": "Tariff Rules (Policies)",
+          "description": "Manage policy rules (Coverage, Deductibles, Rounding).",
+          "addButton": "Add Policy",
+          "noRules": "No policies found.",
+          "table": {
+            "ruleName": "Rule Name",
+            "type": "Type",
+            "modifier": "Modifier",
+            "priority": "Priority",
+            "effective": "Effective",
+            "status": "Status"
+          },
+          "dialog": {
+            "addTitle": "Add Policy",
+            "editTitle": "Edit Policy",
+            "description": "Configure financial limits and rules.",
+            "ruleName": "Rule Name",
+            "ruleType": "Rule Type",
+            "modifierType": "Modifier Type",
+            "value": "Value",
+            "priority": "Priority",
+            "cumulative": "Cumulative?",
+            "effectiveFrom": "Effective From",
+            "effectiveTo": "Effective To",
+            "notes": "Notes",
+            "saveButton": "Save Policy"
+          },
+          "validation": {
+            "successUpdate": "Policy/Rule updated",
+            "successCreate": "Policy/Rule created"
+          }
+        }
+      }
+    },
+    "serviceOrders": {
+    "enums": {
+        "ServiceType": {
+            "PHARMACY": "Pharmacy",
+            "LABORATORY": "Laboratory",
+            "RADIOLOGY": "Radiology",
+            "CONSULTATION": "Consultation",
+            "PROCEDURE": "Procedure",
+            "SURGERY": "Surgery",
+            "INPATIENT_SERVICES": "Inpatient Services",
+            "NURSING_SERVICES": "Nursing Services",
+            "OPERATION_THEATRE": "Operation Theatre",
+            "ICU_SERVICES": "ICU Services",
+            "EMERGENCY": "Emergency",
+            "AMBULANCE": "Ambulance",
+            "PHYSIOTHERAPY": "Physiotherapy",
+            "DIALYSIS": "Dialysis",
+            "IMMUNIZATION": "Immunization",
+            "PACKAGES": "Packages",
+            "TELEMEDICINE": "Telemedicine",
+            "DENTAL": "Dental",
+            "OPHTHALMOLOGY": "Ophthalmology",
+            "MEDICAL_DEVICES": "Medical Devices",
+            "CONSUMABLES": "Consumables"
+        },
+        "ServiceSubType": {
+            "DRUG": "Drug",
+            "INJECTION": "Injection",
+            "DRESSING": "Dressing",
+            "CATHETERIZATION": "Catheterization",
+            "IV_LINE": "IV Line",
+            "CONSUMABLE": "Consumable",
+            "BIOCHEMISTRY": "Biochemistry",
+            "HEMATOLOGY": "Hematology",
+            "MICROBIOLOGY": "Microbiology",
+            "SEROLOGY": "Serology",
+            "HISTOPATHOLOGY": "Histopathology",
+            "CLINICAL_PATHOLOGY": "Clinical Pathology",
+            "X_RAY": "X-Ray",
+            "CT_SCAN": "CT Scan",
+            "MRI": "MRI",
+            "ULTRASOUND": "Ultrasound",
+            "MAMMOGRAPHY": "Mammography",
+            "DOPPLER": "Doppler",
+            "NEW_CONSULTATION": "New Consultation",
+            "FOLLOW_UP_CONSULTATION": "Follow-up Consultation",
+            "TELECONSULTATION": "Teleconsultation",
+            "SPECIALIST_CONSULTATION": "Specialist Consultation",
+            "EMERGENCY_CONSULTATION": "Emergency Consultation",
+            "VIDEO_CONSULTATION": "Video Consultation",
+            "SECOND_OPINION": "Second Opinion",
+            "EYE_CONSULTATION": "Eye Consultation",
+            "MINOR_PROCEDURE": "Minor Procedure",
+            "MAJOR_PROCEDURE": "Major Procedure",
+            "DAY_CARE_PROCEDURE": "Day Care Procedure",
+            "ENDOSCOPY": "Endoscopy",
+            "EMERGENCY_PROCEDURE": "Emergency Procedure",
+            "CRITICAL_CARE_PROCEDURES": "Critical Care Procedures",
+            "GENERAL_SURGERY": "General Surgery",
+            "ORTHOPEDIC_SURGERY": "Orthopedic Surgery",
+            "CARDIAC_SURGERY": "Cardiac Surgery",
+            "NEURO_SURGERY": "Neuro Surgery",
+            "ENT_SURGERY": "ENT Surgery",
+            "GENERAL_WARD": "General Ward",
+            "SEMI_PRIVATE_ROOM": "Semi Private Room",
+            "PRIVATE_ROOM": "Private Room",
+            "ICU_BED": "ICU Bed",
+            "NICU_PICU_BED": "NICU/PICU Bed",
+            "OT_CHARGES": "OT Charges",
+            "ANESTHESIA_CHARGES": "Anesthesia Charges",
+            "EQUIPMENT_CHARGES": "Equipment Charges",
+            "VENTILATOR_CHARGES": "Ventilator Charges",
+            "MONITOR_CHARGES": "Monitor Charges",
+            "OBSERVATION_CHARGES": "Observation Charges",
+            "BASIC_LIFE_SUPPORT": "Basic Life Support",
+            "ADVANCED_LIFE_SUPPORT": "Advanced Life Support",
+            "PATIENT_TRANSFER": "Patient Transfer",
+            "PHYSIOTHERAPY_SESSION": "Physiotherapy Session",
+            "REHABILITATION_PROGRAM": "Rehabilitation Program",
+            "HEMODIALYSIS": "Hemodialysis",
+            "PERITONEAL_DIALYSIS": "Peritoneal Dialysis",
+            "CHILD_VACCINATION": "Child Vaccination",
+            "ADULT_VACCINATION": "Adult Vaccination",
+            "HEALTH_CHECK_PACKAGE": "Health Check Package",
+            "SURGICAL_PACKAGE": "Surgical Package",
+            "CLEANING_AND_SCALING": "Cleaning & Scaling",
+            "ROOT_CANAL": "Root Canal",
+            "EXTRACTION": "Extraction",
+            "IMPLANT": "Implant"
+        }
+    },
+    "title": "Service Orders",
+    "subtitle": "Manage and track service orders and requests",
+    "servicesList": "Services",
+    "addService": "Add Service",
+    "searchPlaceholder": "Search by service name, code, or description...",
+    "clearFilters": "Clear Filters",
+    "serviceType": "Service Type",
+    "allTypes": "All Types",
+    "serviceSubType": "Service Sub Type",
+    "allSubTypes": "All Sub Types",
+    "selectTypeFirst": "Select Service Type First",
+    "status": "Status",
+    "allStatus": "All Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "loading": "Loading services...",
+    "loadingOptions": "Loading...",
+    "noServices": "No services found.",
+    "adjustFilters": "Try adjusting your filters.",
+    "clickToAdd": "Click \"Add Service\" to create one.",
+    "statusUpdated": "Service status updated successfully.",
+    "table": {
+      "code": "Service Code",
+      "name": "Service Name",
+      "type": "Type",
+      "subType": "Sub Type",
+      "department": "Department",
+      "price": "Price",
+      "duration": "Duration",
+      "status": "Status",
+      "min": "min"
+    },
+    "showing": "Showing {{start}} to {{end}} of {{total}} services",
+    "pagination": {
+      "showing": "Showing {{start}} to {{end}} of {{total}} services"
+    },
+    "details": {
+        "loading": "Loading service details...",
+        "failedToLoad": "Failed to load service",
+        "loadErrorMsg": "There was a problem loading the service details. Please check your connection and try again.",
+        "backToServices": "Back to Services",
+        "tryAgain": "Try Again",
+        "notFound": "Service not found",
+        "notFoundMsg": "The service you're looking for doesn't exist.",
+        "serviceCode": "Service Code",
+        "editService": "Edit Service",
+        "tabs": {
+            "details": "Service Details",
+            "pricing": "Pricing & Billing",
+            "clinical": "Clinical Information"
+        },
+        "basicInfo": "Basic Information",
+        "serviceName": "Service Name",
+        "description": "Description",
+        "careSetting": "Care Setting",
+        "operationalDetails": "Operational Details",
+        "appointmentRequired": "Appointment Required",
+        "yes": "Yes",
+        "no": "No",
+        "codeSystem": "Code System",
+        "notSpecified": "Not specified",
+        "minutes": "minutes",
+        "pricingInfo": "Pricing Information",
+        "basePrice": "Base Price",
+        "currency": "Currency",
+        "chargeType": "Charge Type",
+        "unitOfMeasure": "Unit of Measure",
+        "taxCategory": "Tax Category",
+        "payerAdmissibility": "Payer Admissibility",
+        "pharmaceuticalInfo": "Pharmaceutical Information",
+        "doseForm": "Dose Form",
+        "strength": "Strength",
+        "routeOfAdmin": "Route of Administration",
+        "packSize": "Pack Size",
+        "systemInfo": "System Information",
+        "createdAt": "Created At",
+        "lastUpdated": "Last Updated",
+        "serviceId": "Service ID",
+        "deletedStatus": "Deleted Status",
+        "deleted": "Deleted",
+        "notDeleted": "Not Deleted"
+    }
+  },
+  "auditLogs": {
+    "title": "Audit Logs",
+    "description": "Track and monitor all system activities and security events.",
+    "refresh": "Refresh",
+    "summary": {
+      "totalActions": "Total Actions",
+      "recordedInSystem": "Recorded in system",
+      "sensitiveEvents": "Sensitive Events",
+      "requiresAttention": "Requires attention",
+      "keyActivities": "Key Activities",
+      "create": "Create",
+      "update": "Update",
+      "delete": "Delete"
+    },
+    "filters": {
+      "title": "Filters",
+      "action": "Action",
+      "allActions": "All Actions",
+      "module": "Module",
+      "allModules": "All Modules",
+      "userLabel": "User ID/Name",
+      "searchUserPlaceholder": "Search user...",
+      "sensitiveOnly": "Sensitive Only",
+      "all": "All",
+      "yes": "Yes",
+      "no": "No",
+      "apply": "Apply",
+      "clear": "Clear"
+    },
+    "table": {
+      "timestamp": "Timestamp",
+      "userRole": "User / Role",
+      "method": "Method",
+      "action": "Action",
+      "resourcePath": "Resource / Path",
+      "view": "View",
+      "loading": "Loading logs...",
+      "noLogsFound": "No logs found matching criteria."
+    },
+    "details": {
+      "title": "Audit Log Details",
+      "transactionId": "Transaction ID",
+      "timestamp": "Timestamp",
+      "userId": "User ID",
+      "roles": "Roles",
+      "facilityId": "Facility ID",
+      "method": "Method",
+      "action": "Action",
+      "module": "Module",
+      "ipAddress": "IP Address",
+      "apiPath": "API Path",
+      "userAgent": "User Agent",
+      "sensitiveFlag": "This was flagged as a sensitive operation.",
+      "changes": "Changes"
+    },
+    "pagination": {
+      "showing": "Showing {{start}} to {{end}} of {{total}} entries"
+    },
+    "actions": {
+        "create": "Create",
+        "update": "Update",
+        "delete": "Delete",
+        "read": "Read",
+        "login": "Login",
+        "logout": "Logout"
+    }
+  },
+  "pharmacy": {
+    "title": "Pharmacy Management",
+    "suppliers": {
+      "title": "Supplier Master",
+      "add": "Add Supplier",
+      "edit": "Edit Supplier",
+      "list": "Supplier List",
+      "searchPlaceholder": "Search suppliers...",
+      "fields": {
+        "name": "Supplier Name",
+        "supplierCode": "Supplier Code",
+        "contactPerson": "Contact Person",
+        "phone": "Phone",
+        "email": "Email",
+        "address": "Address",
+        "licenseNumber": "License Number",
+        "gstNumber": "GST Number",
+        "isActive": "Is Active"
+      }
+    },
+    "orders": {
+      "title": "Stock Orders (PO)",
+      "create": "Create Purchase Order",
+      "list": "Purchase Orders",
+      "searchPlaceholder": "Search orders...",
+      "fields": {
+        "orderId": "Order ID",
+        "supplier": "Supplier",
+        "status": "Status",
+        "orderDate": "Order Date",
+        "items": "Items",
+        "quantity": "Quantity"
+      }
+    },
+    "stockEntry": {
+      "title": "Stock Entry (Receiving)",
+      "create": "Create Stock Entry",
+      "list": "Stock Entries",
+      "verify": "Verify Stock Entry",
+      "fields": {
+        "invoiceNumber": "Invoice Number",
+        "invoiceDate": "Invoice Date",
+        "medicine": "Medicine",
+        "composition": "Composition",
+        "batch": "Batch Number",
+        "expiry": "Expiry Date",
+        "quantity": "Qty",
+        "price": "Price",
+        "mrp": "MRP"
+      }
+    },
+    "racks": {
+      "title": "Rack Management",
+      "add": "Add Rack",
+      "list": "Rack List",
+      "fields": {
+        "name": "Rack Name",
+        "description": "Description"
+      }
+    }
+  }
+}

@@ -1,0 +1,2479 @@
+{
+  "nav": {
+    "brand": "Squbix HMIS",
+    "dashboard": "डैशबोर्ड",
+    "signIn": "साइन इन करें",
+    "partner": "साझेदार बनें",
+    "enterApp": "ऐप खोलें"
+  },
+  "common": {
+    "hospitalManagementSystem": "अस्पताल प्रबंधन प्रणाली",
+    "appName": "Squbix HMIS",
+    "back": "वापस",
+    "yes": "हाँ",
+    "no": "नहीं",
+    "active": "सक्रिय",
+    "inactive": "निष्क्रिय",
+    "loading": "लोड हो रहा है...",
+    "search": "खोजें",
+    "refresh": "ताज़ा करें",
+    "save": "सहेजें",
+    "actions": "कार्रवाई",
+    "close": "बंद करें"
+  },
+  "hero": {
+    "readyBadge": "चिकित्सीय कार्यों के लिए तैयार",
+    "titlePrefix": "अगली पीढ़ी का",
+    "titleSuffix": "AI संचालित HMIS",
+    "description": "हम आधुनिक नैदानिक वातावरण के लिए डिज़ाइन किया गया एक मजबूत, FHIR-अनुपालन HMIS प्रोटोटाइप बना रहे हैं। हम रोगी देखभाल के भविष्य को आकार देने में हमारे साथ भागीदार बनने के लिए अग्रणी स्वास्थ्य सेवा संस्थानों को आमंत्रित करते हैं।",
+    "ctaCollaborate": "आइए सहयोग करें",
+    "ctaDemo": "लाइव डेमो देखें",
+    "brochure": "विवरणिका",
+    "status": {
+      "prototype": "प्रोटोटाइप चरण",
+      "secure": "सुरक्षित और अनुपालन",
+      "active": "सक्रिय विकास"
+    },
+    "floating": {
+      "systemStatus": "सिस्टम स्थिति",
+      "prototypeValidated": "प्रोटोटाइप मान्य",
+      "earlyAccess": "प्रारंभिक पहुंच",
+      "openForPartners": "भागीदारों के लिए खुला"
+    }
+  },
+  "features": {
+    "title_line1": "भविष्य का निर्माण",
+    "title_line2": "नैदानिक संचालन",
+    "description": "Squbix HMIS को प्रदर्शन, सुरक्षा और मापनीयता के लिए इंजीनियर किया गया है। जबकि वर्तमान में प्रोटोटाइप चरण में है, हमारे मुख्य मॉड्यूल पूरी तरह से चालू हैं।",
+    "cards": {
+      "security": {
+        "title": "उद्यम सुरक्षा",
+        "description": "रोगी डेटा को सुरक्षित रखने के लिए बैंक-ग्रेड एन्क्रिप्शन, भूमिका-आधारित पहुँच नियंत्रण और पूर्ण नियामक अनुपालन।"
+      },
+      "multiFacility": {
+        "title": "बहु-सुविधा सहायता",
+        "description": "एकीकृत रोगी रिकॉर्ड और बिलिंग के साथ एक ही डैशबोर्ड से कई अस्पताल शाखाओं को निर्बाध रूप से प्रबंधित करें।"
+      },
+      "documentation": {
+        "title": "स्मार्ट दस्तावेज़ीकरण",
+        "description": "प्रशासनिक बोझ को मौलिक रूप से कम करने के लिए AI-संचालित नैदानिक दस्तावेज़ीकरण और स्वचालित बिलिंग वर्कफ़्लो।"
+      },
+      "analytics": {
+        "title": "वास्तविक समय विश्लेषण",
+        "description": "कस्टम रिपोर्टिंग के साथ अस्पताल के प्रदर्शन, रोगी प्रवाह और संसाधन उपयोग में त्वरित जानकारी प्राप्त करें।"
+      },
+      "portal": {
+        "title": "रोगी पोर्टल",
+        "description": "रोगियों को स्वयं-शेड्यूलिंग, रिकॉर्ड तक पहुंच और सीधे उनके डिवाइस से सुरक्षित संचार चैनलों के साथ सशक्त बनाएं।"
+      },
+      "fhir": {
+        "title": "FHIR R4 अनुपालन",
+        "description": "अन्य स्वास्थ्य प्रणालियों और उपकरणों के साथ निर्बाध डेटा विनिमय सुनिश्चित करने के लिए आधुनिक इंटरऑपरेबिलिटी मानकों पर निर्मित।"
+      }
+    }
+  },
+  "ai": {
+    "badge": "AI द्वारा संचालित",
+    "title": "बुद्धिमान स्वास्थ्य सेवा सहायता",
+    "description": "Squbix HMIS चिकित्सकों की सहायता करने, त्रुटियों को कम करने और रोगी बातचीत को सुव्यवस्थित करने के लिए अत्याधुनिक AI को एकीकृत करता है।",
+    "cards": {
+      "emr": {
+        "title": "संवादी EMR",
+        "description": "रोगी के नोट्स स्वाभाविक रूप से बोलकर लिखें। हमारा वॉयस-टू-टेक्स्ट इंजन नेविगेशन और नैदानिक डेटा को तुरंत पकड़ लेता है।"
+      },
+      "druvi": {
+        "title": "DruVI: DDI जांच",
+        "description": "विपरीत दवा घटनाओं को रोकने के लिए AI द्वारा संचालित वास्तविक समय ड्रग-ड्रग इंटरैक्शन जांच।"
+      },
+      "booking": {
+        "title": "स्मार्ट अप्वाइंटमेंट बुकिंग",
+        "description": "MCP-आधारित एजेंटिक बुकिंग प्रणाली जो रोगी के इरादे को समझती है और शेड्यूल उपयोग को अनुकूलित करती है।"
+      },
+      "dosage": {
+        "title": "खुराक सिफारिशें",
+        "description": "सुरक्षित नुस्खे सुनिश्चित करने के लिए रोगी की नब्ज, उम्र और इतिहास के आधार पर बुद्धिमान खुराक सुझाव।"
+      }
+    }
+  },
+  "contact": {
+    "title": "हमारे अर्ली अडॉप्टर प्रोग्राम में शामिल हों",
+    "description": "हम Squbix HMIS को पायलट करने के लिए सक्रिय रूप से स्वास्थ्य सेवा संस्थानों की तलाश कर रहे हैं। अपनी आवश्यकताओं के लिए सही समाधान तैयार करने में हमारी मदद करें और विशेष अर्ली एक्सेस लाभ प्राप्त करें।",
+    "support": "समर्थन से संपर्क करें",
+    "website": "वेबसाइट पर जाएं",
+    "getInTouch": "संपर्क करें",
+    "office": {
+      "title": "हमारे कार्यालय पर आएं",
+      "directions": "(दिशा-निर्देशों के लिए क्लिक करें)"
+    },
+    "email": {
+      "title": "हमें ईमेल करें"
+    },
+    "web": {
+      "title": "वेबसाइट"
+    }
+  },
+  "footer": {
+    "rights": "© {{year}} Squbix Digital. सर्वाधिकार सुरक्षित।",
+    "privacy": "गोपनीयता नीति",
+    "terms": "सेवा की शर्तें",
+    "support": "समर्थन"
+  },
+  "layout": {
+    "myProfile": "मेरी प्रोफ़ाइल",
+    "logOut": "लॉग आउट",
+    "role": "भूमिका",
+    "facility": "सुविधा",
+    "currentRole": "वर्तमान भूमिका"
+  },
+  "auth": {
+    "welcomeBack": "वापसी पर स्वागत है",
+    "signInPrompt": "साइन इन करने के लिए कृपया अपने क्रेडेंशियल दर्ज करें",
+    "emailLabel": "ईमेल पता",
+    "emailPlaceholder": "name@example.com",
+    "passwordLabel": "पासवर्ड",
+    "forgotPassword": "पासवर्ड भूल गए?",
+    "passwordPlaceholder": "अपना पासवर्ड दर्ज करें",
+    "signInButton": "साइन इन करें",
+    "signingIn": "साइन इन हो रहा है...",
+    "backToHome": "होम पर वापस जाएं",
+    "backToSignIn": "साइन इन पर वापस जाएं",
+    "termsText": "जारी रखें पर क्लिक करके, आप हमारी",
+    "termsLink": "नियम और शर्तों",
+    "privacyLink": "गोपनीयता नीति",
+    "carousel": {
+      "slide1": {
+        "title": "उन्नत स्वास्थ्य सेवा प्रबंधन",
+        "description": "हमारे व्यापक और सहज एचएमआईएस प्लेटफॉर्म के साथ अस्पताल के संचालन को सुव्यवस्थित करें।"
+      },
+      "slide2": {
+        "title": "रोगी-केंद्रित देखभाल",
+        "description": "निर्बाध पंजीकरण, बिलिंग और रिकॉर्ड प्रबंधन के साथ रोगी अनुभव को बढ़ाएं।"
+      },
+      "slide3": {
+        "title": "सुरक्षित और अनुपालन",
+        "description": "एंटरप्राइज़-ग्रेड सुरक्षा यह सुनिश्चित करती है कि आपका मेडिकल डेटा सुरक्षित और अनुपालन में रहे।"
+      }
+    },
+    "resetPasswordTitle": "पासवर्ड रीसेट करें",
+    "forgotPasswordTitle": "पासवर्ड भूल गए?",
+    "forgotPasswordDescription": "अपना ईमेल पता दर्ज करें और हम आपको अपना पासवर्ड रीसेट करने के लिए एक ओटीपी भेजेंगे।",
+    "resetPasswordDescription": "अपने ईमेल पर भेजा गया ओटीपी और अपना नया पासवर्ड दर्ज करें।",
+    "backToEmail": "ईमेल पर वापस जाएं",
+    "backToLogin": "लॉगिन पर वापस जाएं",
+    "enterOtp": "ओटीपी दर्ज करें",
+    "otpPlaceholder": "6-अंकीय कोड",
+    "newPassword": "नया पासवर्ड",
+    "min8Chars": "न्यूनतम 8 वर्ण",
+    "confirmPassword": "पासवर्ड की पुष्टि करें",
+    "reEnterPassword": "पासवर्ड पुनः दर्ज करें",
+    "sendOtp": "ओटीपी भेजें",
+    "sendingOtp": "ओटीपी भेजा जा रहा है...",
+    "resettingPassword": "पासवर्ड रीसेट हो रहा है...",
+    "resendOtp": "ओटीपी पुनः भेजें",
+    "resendOtpIn": "{{count}} सेकंड में ओटीपी पुनः भेजें",
+    "messages": {
+        "otpSent": "ओटीपी आपके ईमेल पर सफलतापूर्वक भेजा गया।",
+        "otpSentShort": "ओटीपी सफलतापूर्वक भेजा गया",
+        "passwordResetSuccess": "पासवर्ड सफलतापूर्वक रीसेट किया गया",
+        "passwordResetRedirect": "पासवर्ड सफलतापूर्वक रीसेट किया गया! लॉगिन पर पुनर्निर्देशित किया जा रहा है...",
+        "tooManyRequests": "बहुत सारे अनुरोध। कृपया बाद में पुनः प्रयास करें।",
+        "failedToSendOtp": "ओटीपी भेजने में विफल",
+        "otpLength": "ओटीपी 6 अंकों का होना चाहिए",
+        "passwordLength": "पासवर्ड कम से कम 8 वर्ण का होना चाहिए",
+        "passwordMismatch": "पासवर्ड मेल नहीं खाते",
+        "failedToReset": "पासवर्ड रीसेट करने में विफल",
+        "invalidResetLink": "अमान्य या समाप्त पासवर्ड रीसेट लिंक"
+    },
+    "recoveryCarousel": {
+        "slide1": { "title": "खाता पुनर्प्राप्ति", "description": "हमारी बहु-कारक प्रमाणीकरण प्रक्रिया के साथ अपनी पहुंच सुरक्षित रूप से पुनर्प्राप्त करें।" },
+        "slide2": { "title": "सुरक्षा पहले", "description": "हम आपके मेडिकल डेटा को एंटरप्राइज़-ग्रेड सुरक्षा मानकों के साथ सुरक्षित रखते हैं।" },
+        "slide3": { "title": "हमेशा जुड़े रहें", "description": "उस काम पर वापस जाएं जो सबसे ज्यादा मायने रखता है - उत्कृष्ट रोगी देखभाल प्रदान करना।" }
+    }
+  },
+  "appointmentList": {
+    "title": "नियुक्तियाँ",
+    "subtitle": "रोगी नियुक्तियों और कार्यक्रम प्रबंधित करें",
+    "refresh": "ताज़ा करें",
+    "newAppointment": "नई नियुक्ति",
+    "searchLabel": "खोज",
+    "searchPlaceholder": "रोगी, आईडी, मोबाइल खोजें...",
+    "doctorLabel": "चिकित्सक",
+    "allDoctors": "सभी चिकित्सक",
+    "dateRangeLabel": "दिनांक सीमा",
+    "fromDate": "इस तारीख से",
+    "toDate": "इस तारीख तक",
+    "resetToToday": "आज पर रीसेट करें",
+    "loading": "नियुक्तियाँ लोड हो रही हैं...",
+    "noAppointments": "कोई नियुक्ति नहीं मिली",
+    "noAppointmentsDesc": "अपने फ़िल्टर या दिनांक सीमा को समायोजित करने का प्रयास करें",
+    "table": {
+      "dateTime": "दिनांक और समय",
+      "patientDetails": "रोगी विवरण",
+      "doctor": "चिकित्सक",
+      "facility": "सुविधा",
+      "status": "स्थिति",
+      "actions": "कार्रवाई"
+    },
+    "createBill": "बिल बनाएं",
+    "actions": {
+      "viewProfile": "रोगी प्रोफाइल देखें",
+      "cancelAppointment": "अपॉइंटमेंट रद्द करें",
+      "reschedule": "पुनर्निर्धारित करें",
+      "registerPatient": "रोगी पंजीकृत करें",
+      "checkIn": "चेक इन",
+      "cancelCheckIn": "चेक इन रद्द करें",
+      "collectVitals": "विटल्स एकत्र करें"
+    }
+  },
+  "patientRegistration": {
+    "generating": "उत्पन्न हो रहा है...",
+    "title": "रोगी पंजीकरण",
+    "search": {
+      "placeholder": "आईडी, नाम या फोन द्वारा रोगी को खोजें...",
+      "searching": "खोज रहा है...",
+      "loadingMore": "और लोड हो रहा है...",
+      "updatingResults": "परिणाम अपडेट हो रहे हैं...",
+      "notFound": "रोगी नहीं मिला",
+      "uhid": "UHID"
+    },
+    "actions": {
+      "bookAppointment": "नियुक्ति बुक करें",
+      "printCard": "कार्ड प्रिंट करें",
+      "printDetails": "विवरण प्रिंट करें",
+      "billing": "बिलिंग पर जाएं",
+      "registerNew": "नया रोगी पंजीकृत करें",
+      "edit": "संपादित करें",
+      "update": "रोगी अपडेट करें",
+      "register": "रोगी पंजीकृत करें",
+      "cancel": "रद्द करें",
+      "processing": "फोटो प्रोसेस हो रहा है...",
+      "updating": "अपडेट हो रहा है...",
+      "registering": "पंजीकरण हो रहा है...",
+      "new": "नया",
+      "initializing": "पंजीकरण शुरू हो रहा है...",
+      "loadingDoctors": "डॉक्टरों की सूची लाई जा रही है",
+      "loadingPayers": "भुगतानकर्ता की जानकारी लाई जा रही है",
+      "loadingPatient": "रोगी का विवरण लोड हो रहा है",
+      "loadingPhoto": "रोगी की फोटो लोड हो रही है",
+      "downloadPDF": "पीडीएफ डाउनलोड करें",
+      "generating": "उत्पन्न हो रहा है...",
+      "downloadCard": "कार्ड डाउनलोड करें"
+    },
+    "success": {
+      "updatedTitle": "रोगी विवरण अपडेट किया गया",
+      "registeredTitle": "पंजीकरण सफल",
+      "updatedMessage": "विवरण सफलतापूर्वक अपडेट कर दिए गए हैं",
+      "registeredMessage": "सफलतापूर्वक पंजीकृत कर दिया गया है"
+    },
+    "form": {
+      "personalInformation": "व्यक्तिगत जानकारी",
+      "contactInformation": "संपर्क जानकारी",
+      "addressInformation": "पता जानकारी",
+      "otherInformation": "अन्य जानकारी",
+      "insuranceInformation": "बीमा जानकारी",
+      "emergencyContact": "आपातकालीन संपर्क",
+      "familyInformation": "पारिवारिक जानकारी",
+      "documents": "दस्तावेज़ और पहचान",
+      "uhid": "UHID",
+      "name": "नाम",
+      "salutation": "अभिवादन",
+      "firstName": "पहला नाम",
+      "middleName": "मध्य नाम",
+      "lastName": "अंतिम नाम",
+      "gender": "लिंग",
+      "dob": "जन्म की तारीख",
+      "pickDate": "जन्म की तारीख चुनें",
+      "age": "आयु",
+      "maritalStatus": "वैवाहिक स्थिति",
+      "bloodGroup": "रक्त समूह",
+      "phone": "फ़ोन नंबर",
+      "email": "ईमेल पता",
+      "address": "पता पंक्ति",
+      "enterCity": "शहर दर्ज करें",
+      "city": "शहर",
+      "state": "राज्य",
+      "postalCode": "पिन कोड",
+      "country": "देश",
+      "primaryDoctor": "प्राथमिक चिकित्सक",
+      "referringDoctor": "रेफरिंग डॉक्टर",
+      "payerType": "भुगतानकर्ता प्रकार",
+      "selectPayerType": "भुगतानकर्ता प्रकार चुनें",
+      "payer": "भुगतानकर्ता / टीपीए",
+      "selectPayer": "भुगतानकर्ता चुनें",
+      "policyNumber": "पॉलिसी नंबर",
+      "groupNumber": "ग्रुप नंबर",
+      "expiryDate": "समाप्ति तिथि",
+      "pickExpiryDate": "समाप्ति तिथि चुनें",
+      "contactName": "संपर्क नाम",
+      "contactPersonName": "संपर्क व्यक्ति का नाम",
+      "searchProofType": "पहले प्रमाण प्रकार खोजें",
+      "selectID": "आईडी चुनें",
+      "contactPhone": "संपर्क फोन",
+      "emergencyPhone": "आपातकालीन फोन",
+      "parentName": "पिता/माता का नाम",
+      "spouseName": "पति/पत्नी का नाम",
+      "identityProof": "पहचान प्रमाण",
+      "addIdentityProof": "पहचान प्रमाण जोड़ें",
+      "proofType": "प्रमाण प्रकार",
+      "idDocument": "आईडी दस्तावेज़",
+      "idNumber": "आईडी नंबर",
+      "upload": "अपलोड करें",
+      "verified": "सत्यापित",
+      "fileAttachments": "फ़ाइल संलग्नक",
+      "uploadFiles": "फाइलें अपलोड करें",
+      "dragDrop": "फ़ाइलें यहाँ खींचें और छोड़ें, या चुनने के लिए क्लिक करें",
+      "maxSize": "अधिकतम 5MB प्रति फ़ाइल",
+      "select": "चुनें",
+      "selectGender": "लिंग चुनें",
+      "selectStatus": "स्थिति चुनें",
+      "selectBloodGroup": "रक्त समूह चुनें",
+      "selectDoctor": "डॉक्टर चुनें",
+      "chooseFiles": "फाइलें चुनें",
+      "searchDoctor": "डॉक्टर खोजें...",
+      "noDoctorFound": "कोई डॉक्टर नहीं मिला",
+      "compressing": "कम्प्रेस हो रहा है...",
+      "years": "वर्ष",
+      "months": "महीने",
+      "days": "दिन"
+    },
+    "pdf": {
+      "title": "रोगी पंजीकरण",
+      "subtitle": "पंजीकरण विवरण पूरा करें"
+    },
+    "messages": {
+      "pdfSuccess": "पंजीकरण कार्ड सफलतापूर्वक डाउनलोड किया गया",
+      "pdfError": "पीडीएफ उत्पन्न करने में विफल"
+    },
+    "labels": {
+      "registrationDate": "पंजीकरण तिथि"
+    },
+    "validation": {
+        "required": "आवश्यक",
+        "salutationRequired": "अभिवादन आवश्यक है",
+        "firstNameRequired": "पहला नाम आवश्यक है",
+        "lastNameRequired": "अंतिम नाम आवश्यक है",
+        "genderRequired": "कृपया लिंग चुनें",
+        "dobRequired": "जन्म तिथि आवश्यक है",
+        "dobFuture": "जन्म तिथि भविष्य में नहीं हो सकती",
+        "ageNegative": "आयु ऋणात्मक नहीं हो सकती",
+        "phoneInvalid": "मान्य फ़ोन नंबर आवश्यक है",
+        "facilityRequired": "सुविधा आवश्यक है",
+        "addressRequired": "पता आवश्यक है",
+        "cityRequired": "शहर आवश्यक है",
+        "stateRequired": "राज्य आवश्यक है",
+        "postalCodeRequired": "पिन कोड आवश्यक है",
+        "countryRequired": "देश आवश्यक है",
+        "proofTypeRequired": "प्रमाण प्रकार आवश्यक है",
+        "idDocumentRequired": "आईडी दस्तावेज़ आवश्यक है",
+        "idNumberRequired": "आईडी नंबर आवश्यक है"
+    }
+  },
+  "appointment": {
+    "title": "नई नियुक्ति बनाएं",
+    "description": "रोगी के लिए एक नई नियुक्ति निर्धारित करें",
+    "details": "नियुक्ति विवरण",
+    "detailsDesc": "स्लॉट बुक करने के लिए आवश्यक जानकारी भरें।",
+    "encounterType": "मुठभेड़ का प्रकार",
+    "mode": "मोड",
+    "payer": "भुगतानकर्ता / बीमा",
+    "selectPayer": "भुगतानकर्ता चुनें",
+    "patientInfo": "रोगी की जानकारी",
+    "new": "नया",
+    "existing": "मौजूदा",
+    "searchPlaceholder": "रोगी को नाम, आईडी या फोन से खोजें...",
+    "typeToSearch": "खोजने के लिए टाइप करें...",
+    "searching": "खोज रहा है...",
+    "noPatientsFound": "कोई रोगी नहीं मिला।",
+    "fullName": "पूरा नाम",
+    "salutation": "अभिवादन",
+    "firstName": "पहला नाम",
+    "middleName": "मध्य नाम",
+    "lastName": "उपनाम",
+    "gender": "लिंग",
+    "dob": "जन्म तिथि",
+    "age": "उम्र",
+    "phone": "फ़ोन नंबर",
+    "selectGender": "लिंग चुनें",
+    "pickDate": "तिथि चुनें",
+    "department": "विभाग",
+    "filterDepartment": "विभाग द्वारा फ़िल्टर करें",
+    "allDepartments": "सभी विभाग",
+    "selectDoctor": "डॉक्टर चुनें",
+    "searchDoctor": "डॉक्टर खोजें...",
+    "date": "नियुक्ति तिथि",
+    "slots": "उपलब्ध स्लॉट",
+    "noSlots": "इस तिथि के लिए कोई स्लॉट उपलब्ध नहीं है।",
+    "selectDateMsg": "उपलब्ध स्लॉट देखने के लिए कृपया एक तिथि चुनें।",
+    "book": "नियुक्ति बुक करें",
+    "processing": "प्रक्रिया चल रही है...",
+    "success": "नियुक्ति सफलतापूर्वक बनाई गई",
+    "error": "नियुक्ति बनाने में विफल",
+    "selectDoctorError": "कृपया एक डॉक्टर चुनें",
+    "selectDateError": "कृपया एक तिथि चुनें",
+    "selectSlotError": "कृपया एक समय स्लॉट चुनें",
+    "selectPatientError": "कृपया एक रोगी चुनें",
+    "regular": "नियमित",
+    "walkIn": "वॉक-इन",
+    "freeFollowUp": "मुफ्त फॉलो-अप",
+    "paidFollowUp": "सशुल्क फॉलो-अप",
+    "followUp": "फॉलो-अप",
+    "appointmentHistory": "नियुक्ति इतिहास",
+    "upcoming": "आगामी",
+    "past": "पिछले",
+    "noUpcomingApps": "कोई आगामी नियुक्ति नहीं।",
+    "noPastApps": "कोई पिछली नियुक्ति नहीं।",
+    "selectPatientHistory": "नियुक्ति इतिहास देखने के लिए एक मौजूदा रोगी चुनें।",
+    "slotBooked": "स्लॉट पहले से ही बुक है। कृपया कोई अन्य स्लॉट चुनें।",
+    "appointmentExists": "इस तिथि के लिए इस रोगी की नियुक्ति पहले से मौजूद है।",
+    "timeSlot": "समय स्लॉट",
+    "selectTimeSlot": "समय स्लॉट चुनें",
+    "available": "उपलब्ध",
+    "partiallyBooked": "आंशिक रूप से बुक",
+    "booked": "बुक किया हुआ",
+    "expiredBlocked": "समाप्त/अवरुद्ध",
+    "loadingSlots": "स्लॉट लोड हो रहे हैं...",
+    "noSlotsDate": "इस तिथि के लिए कोई स्लॉट उपलब्ध नहीं है।",
+    "morning": "सुबह",
+    "afternoon": "दोपहर",
+    "evening": "शाम",
+    "all": "सभी",
+    "noSlotsFilter": "{{filter}} के समय के लिए कोई स्लॉट उपलब्ध नहीं है।",
+    "selectTitle": "शीर्षक चुनें",
+    "status": {
+      "NOSHOW": "अनुपस्थित",
+      "CANCELLED": "रद्द",
+      "BOOKED": "बुक किया गया",
+      "CHECKED_IN": "चेक इन",
+      "CONFIRMED": "पुष्टि की गई",
+      "COMPLETED": "पूरा हुआ",
+      "REGULAR": "नियमित",
+      "FREE_FOLLOW_UP": "निःशुल्क फॉलो-अप",
+      "PAID_FOLLOW_UP": "सशुल्क फॉलो-अप",
+      "FOLLOW_UP": "फॉलो-अप",
+      "WALK_IN": "वॉक-इन",
+      "APPOINTMENT": "नियुक्ति"
+    },
+    "billStatus": {
+      "DRAFT": "ड्राफ्ट",
+      "PAID": "भुगतान किया"
+    }
+  },
+  "dashboard": {
+    "title": "एनालिटिक्स डैशबोर्ड",
+    "level": "स्तर",
+    "updated": "अद्यतन",
+    "justNow": "अभी",
+    "refresh": "ताज़ा करें",
+    "customize": "अनुकूलित करें",
+    "emptyState": {
+      "title": "आपका डैशबोर्ड खाली है",
+      "description": "अपने सुविधा डेटा और रोगी मेट्रिक्स की कल्पना करने के लिए कुछ कार्ड जोड़कर प्रारंभ करें।",
+      "button": "पहला कार्ड जोड़ें"
+    },
+    "error": {
+      "title": "डैशबोर्ड लोड करने में असमर्थ",
+      "defaultMessage": "डैशबोर्ड नहीं मिल सका",
+      "toastFail": "डैशबोर्ड लोड करने में विफल",
+      "tryAgain": "पुनः प्रयास करें",
+      "configure": "कॉन्फ़िगर करें"
+    },
+    "cardTypes": {
+      "count": "कुल गिनती",
+      "today": "आज",
+      "thisWeek": "इस सप्ताह",
+      "thisMonth": "इस महीने",
+      "totalAppointments": "कुल नियुक्तियाँ",
+      "tenantTotal": "टेनेंट कुल",
+      "genderDistribution": "लिंग वितरण",
+      "monthlyTrend": "मासिक रुझान",
+      "weeklyTrend": "साप्ताहिक रुझान",
+      "dailyTrend": "दैनिक रुझान",
+      "recentRegistrations": "हालिया पंजीकरण",
+      "total-patients-by-facility": "सुविधा के अनुसार कुल रोगी",
+      "total-appointments-scheduled": "कुल निर्धारित नियुक्तियाँ",
+      "appointments-scheduled-today": "आज निर्धारित नियुक्तियाँ",
+      "appointments-scheduled-this-week": "इस सप्ताह निर्धारित नियुक्तियाँ",
+      "appointments-scheduled-this-month": "इस महीने निर्धारित नियुक्तियाँ",
+      "patients-registered-today": "आज पंजीकृत रोगी",
+      "patients-registered-this-week": "इस सप्ताह पंजीकृत रोगी",
+      "patients-registered-this-month": "इस महीने पंजीकृत रोगी",
+      "recently-registered-patients": "हाल ही में पंजीकृत रोगी",
+      "total-male-vs-female-patients-registered-in-the-facility": "लिंग वितरण (सुविधा)",
+      "this-week-vs-last-week-registrations": "पंजीकरण: इस सप्ताह बनाम पिछले सप्ताह",
+      "today-vs-yesterday-registrations": "पंजीकरण: आज बनाम कल",
+      "this-month-vs-last-month-registrations": "पंजीकरण: इस महीने बनाम पिछले महीने",
+      "checked-in-appointments-today": "आज चेक-इन की गई नियुक्तियाँ",
+      "cancelled-appointments-today": "आज रद्द की गई नियुक्तियाँ",
+      "today-vs-yesterday-appointments": "नियुक्तियाँ: आज बनाम कल",
+      "this-month-vs-last-month-appointments": "नियुक्तियाँ: इस महीने बनाम पिछले महीने",
+      "this-week-vs-last-week-appointments": "नियुक्तियाँ: इस सप्ताह बनाम पिछले सप्ताह",
+      "total-male-vs-female-patients-by-tenant": "लिंग वितरण (टेनेंट)",
+      "total-patients-in-tenant": "टेनेंट में कुल रोगी",
+      "total-patients-registered-in-the-tenant-this-month": "इस महीने टेनेंट पंजीकरण",
+      "this-month-vs-previous-month-patients-in-the-tenant": "टेनेंट पंजीकरण: इस महीने बनाम पिछले महीने"
+    },
+    "cardContent": {
+      "totalRegistered": "कुल पंजीकृत",
+      "currentPeriod": "वर्तमान अवधि",
+      "previous": "पिछला",
+      "noData": "कोई डेटा उपलब्ध नहीं है",
+      "noRecentPatients": "कोई हालिया रोगी नहीं मिला",
+      "viewAll": "सभी देखें",
+      "patient": "रोगी",
+      "gender": "लिंग",
+      "age": "आयु"
+    }
+  },
+  "visits": {
+    "title": "रोगी यात्रा सूची",
+    "subtitle": "रोगी नियुक्तियां और परामर्श",
+    "stats": {
+      "total": "कुल यात्राएं",
+      "waiting": "प्रतीक्षारत",
+      "inProgress": "प्रगति पर",
+      "completed": "पूर्ण"
+    },
+    "search": {
+      "visitsTitle": "रोगी यात्राएं",
+      "searchResults": "खोज परिणाम",
+      "visitsFound": "{{count}} यात्राएं मिलीं",
+      "patientsFound": "{{count}} रोगी मिले",
+      "noSearch": "अभी तक कोई खोज नहीं की गई",
+      "placeholder": "यात्राएं खोजें...",
+      "from": "से",
+      "to": "तक",
+      "pickDate": "तारीख चुनें",
+      "refresh": "सूची ताज़ा करें"
+    },
+    "table": {
+      "patientName": "रोगी का नाम",
+      "tokenEncounter": "टोकन / एनकाउंटर",
+      "status": "स्थिति",
+      "dateTime": "दिनांक और समय",
+      "dob": "जन्म की तारीख",
+      "gender": "लिंग",
+      "phone": "फ़ोन",
+      "loading": "यात्राएं लोड हो रही हैं...",
+      "noVisitsMatch": "आपकी खोज से मेल खाने वाली कोई यात्रा नहीं मिली।",
+      "noVisitsDate": "इस तिथि सीमा के लिए कोई यात्रा निर्धारित नहीं है।",
+      "noPatientsMatch": "मानदंड से मेल खाने वाले कोई रोगी नहीं मिले।",
+      "loadingSearch": "खोज रहा है...",
+      "actions": "कार्रवाई"
+    },
+    "status": {
+      "draft": "ड्राफ्ट",
+      "signed": "हस्ताक्षरित",
+      "checkedIn": "चेक इन",
+      "inProgress": "प्रगति पर",
+      "completed": "पूर्ण",
+      "booked": "बुक किया हुआ",
+      "cancelled": "रद्द"
+    },
+    "pagination": {
+      "showing": "{{total}} रोगियों में से {{start}} से {{end}} दिखा रहा है",
+      "previous": "पिछला",
+      "next": "अगला"
+    }
+  },
+  "emr": {
+    "tabs": {
+      "overview": "अवलोकन",
+      "prescriptions": "नुस्खे",
+      "history": "इतिहास",
+      "transcript": "प्रतिलेख",
+      "illustrations": "चित्रण",
+      "lab": "लैब"
+    },
+    "actions": {
+      "save": "सहेजें",
+      "print": "नुस्खा प्रिंट करें",
+      "back": "वापस",
+      "edit": "संपादित करें",
+      "aiAssistant": "एआई सहायक",
+      "druviCheck": "DruVI चेक"
+    },
+    "messages": {
+      "accessDenied": "प्रवेश अस्वीकृत",
+      "noPermission": "आपको इस अनुभाग को देखने की अनुमति नहीं है",
+      "aiApplied": "एआई डेटा लागू",
+      "aiAppliedDesc": "चिकित्सा जानकारी निकाली गई है और भर दी गई है। कृपया समीक्षा करें और सहेजें।",
+      "druviCertified": "DruVI प्रमाणित: निर्धारित करने के लिए सुरक्षित",
+      "druviAlert": "DruVI चेतावनी: {{count}} इंटरैक्शन मिले"
+    },
+    "sections": {
+      "summary": "यात्रा का सारांश",
+      "chiefComplaints": "मुख्य शिकायतें",
+      "diagnosis": "निदान",
+      "allergies": "एलर्जी",
+      "instructions": "निर्देश",
+      "services": "लैब टेस्ट और सेवाएं",
+      "medications": "दवाइयां"
+    },
+    "labels": {
+      "enterSummary": "नैदानिक सारांश दर्ज करें...",
+      "noSummary": "कोई सारांश दर्ज नहीं किया गया।",
+      "complaint": "शिकायत",
+      "duration": "अवधि",
+      "durationType": "अवधि का प्रकार",
+      "type": "प्रकार",
+      "diagnosisName": "निदान का नाम",
+      "icdCode": "ICD कोड",
+      "allergen": "एलर्जन",
+      "reaction": "प्रतिक्रिया",
+      "severity": "गंभीरता",
+      "severityLevels": {
+        "mild": "हल्का",
+        "moderate": "मध्यम",
+        "severe": "गंभीर"
+      },
+      "durationUnit": {
+        "days": "दिन",
+        "weeks": "सप्ताह",
+        "months": "महीने",
+        "years": "साल"
+      },
+      "serviceName": "टेस्ट/सेवा का नाम",
+      "instructionText": "रोगी के लिए निर्देश...",
+      "medicineName": "दवा का नाम",
+      "dosage": "खुराक",
+      "frequency": "आवृत्ति",
+      "unit": "इकाई",
+      "amt": "मात्रा",
+      "dur": "अवधि",
+      "patientDataUnavailable": "रोगी डेटा अनुपलब्ध",
+      "patientNotFound": "रोगी नहीं मिला"
+    },
+    "empty": {
+      "noComplaints": "कोई शिकायत दर्ज नहीं की गई",
+      "noDiagnosis": "कोई निदान दर्ज नहीं किया गया",
+      "noAllergies": "कोई एलर्जी दर्ज नहीं की गई",
+      "noInstructions": "कोई निर्देश दर्ज नहीं किया गया",
+      "noServices": "कोई सेवा आदेश नहीं दिया गया",
+      "noMedications": "कोई दवा निर्धारित नहीं की गई",
+      "noMedicationsAdd": "कोई दवा नहीं जोड़ी गई। निर्धारित करने के लिए \"दवा जोड़ें\" पर क्लिक करें।",
+      "noHistory": "कोई इतिहास नहीं मिला।",
+      "selectVisit": "विवरण देखने के लिए यात्रा की तारीख चुनें"
+    },
+    "buttons": {
+      "addComplaint": "शिकायत जोड़ें",
+      "addDiagnosis": "निदान जोड़ें",
+      "addAllergy": "एलर्जी जोड़ें",
+      "addInstruction": "निर्देश जोड़ें",
+      "addService": "सेवा जोड़ें",
+      "addMedication": "दवा जोड़ें",
+      "downloadPrescription": "नुस्खा डाउनलोड करें",
+      "unsign": "रिकॉर्ड अनसाइन करें",
+      "edit": "रिकॉर्ड संपादित करें",
+      "cancel": "रद्द करें",
+      "draft": "ड्राफ्ट",
+      "sign": "साइन करें",
+      "recDosage": "अनुशंसित खुराक",
+      "check": "DruVI चेक",
+      "checking": "जाँच हो रही है...",
+      "reCheck": "DruVI पुन: जाँच",
+      "report": "रिपोर्ट"
+    },
+    "history": {
+      "title": "यात्रा इतिहास",
+      "description": "पिछले रोगी दौरे और चिकित्सा रिकॉर्ड।",
+      "sectionDescription": "{{section}} के लिए पिछले रिकॉर्ड।"
+    },
+    "vitals": {
+      "title": "बाइटल",
+      "bloodPressure": "रक्तचाप",
+      "heartRate": "हृदय गति",
+      "temperature": "तापमान",
+      "respiratoryRate": "श्वसन दर",
+      "spo2": "SpO2",
+      "height": "कद",
+      "weight": "वजन",
+      "bmi": "बीएमआई",
+      "bmiAuto": "बीएमआई (स्वतः)",
+      "sys": "Sys",
+      "dia": "Dia",
+      "noVitals": "No vitals recorded for this visit."
+    },
+    "illustrations": {
+      "title": "Medical Illustrations",
+      "empty": "No medical illustrations created yet.",
+      "createFirst": "Create your first illustration",
+      "new": "New Illustration",
+      "edit": "Edit",
+      "view": "View",
+      "deleteConfirm": "Are you sure you want to delete this illustration?",
+      "deleted": "Illustration deleted",
+      "saved": "Illustration saved",
+      "editorTitle": "Editor",
+      "namePlaceholder": "Illustration Name",
+      "saveChanges": "Save Changes",
+      "loading": "Loading Editor..."
+    },
+    "lab": {
+      "title": "Lab Documents",
+      "description": "Review uploaded visit-linked lab reports, annotate them, and open AI-assisted insights beside the document.",
+      "documents": {
+        "title": "Uploaded Documents",
+        "description": "Select a report to review inside the visit workspace."
+      },
+      "loading": "Loading lab documents...",
+      "error": "Unable to load lab documents for this visit.",
+      "empty": "No uploaded lab documents are linked to this visit yet.",
+      "layout": {
+        "viewer": "Viewer Focus",
+        "split": "Split View",
+        "insights": "Insights Focus"
+      },
+      "actions": {
+        "upload": "Upload Documents",
+        "importPatientApp": "Import Patient App Records",
+        "annotate": "Annotate",
+        "saveAnnotation": "Save Annotation",
+        "openPdf": "Open PDF",
+        "aiInsights": "AI Insights",
+        "applyToEmr": "Apply to EMR",
+        "saveInsights": "Save Insights"
+      },
+      "viewer": {
+        "title": "Document Viewer",
+        "description": "Open the uploaded report as PDF or image and review it with annotations.",
+        "nativePdfDescription": "PDF files use the browser's native viewer and annotation tools for now.",
+        "pdfAnnotationHint": "PDF annotations now stay inside the EMR viewer and autosave locally. You no longer need to replace the document just to preserve markups.",
+        "placeholderTitle": "Select a lab document to begin",
+        "placeholderDescription": "The viewer and AI insights stay empty until a document is selected from the list above.",
+        "unsupported": "Preview is not available for this file type."
+      },
+      "importModal": {
+        "title": "Import Patient App Records",
+        "description": "Select the patient-uploaded lab records you want to save into this EMR visit.",
+        "empty": "No patient app records are available to import.",
+        "selectedCount": "{{count}} selected",
+        "importSelected": "Save Selected to EMR"
+      },
+      "annotation": {
+        "loading": "Loading annotation canvas...",
+        "imageOnly": "PDF annotation currently uses the browser's native PDF viewer. Excalidraw annotation is available for image files.",
+        "modeActive": "Annotation mode active",
+        "enableHint": "Turn on Annotate to draw on the report.",
+        "tools": {
+          "pen": "Pen",
+          "highlight": "Highlight",
+          "erase": "Erase",
+          "clearAll": "Clear All"
+        }
+      },
+      "insights": {
+        "title": "AI Insights",
+        "description": "Structured extraction results and quick clinical review helpers for the selected document.",
+        "overview": "Overview",
+        "empty": "Run AI Insights to generate extraction results for this document.",
+        "signalMix": "System Signal Mix",
+        "distribution": "Status Distribution",
+        "breakdown": "Finding Breakdown",
+        "systems": "Systems Involved",
+        "filters": "Status Filters",
+        "findings": "Findings Table",
+        "collapseSection": "Collapse section",
+        "expandSection": "Expand section",
+        "clinicalSummary": "Clinical Summary",
+        "summaryHighlights": "Curated clinical highlights from the selected report.",
+        "priorityFinding": "Priority Finding",
+        "priorityFindings": "Priority Findings",
+        "observationsLabel": "Observations",
+        "clinicalNotesLabel": "Clinical Notes",
+        "deviation": {
+          "title": "Deviation from Normal Range",
+          "description": "Approximate SD-based view for numeric findings with explicit reference ranges. Click a result to jump to the table.",
+          "critical": "Critical",
+          "abnormal": "Abnormal",
+          "normalized": "Within range",
+          "outliers": "Outliers",
+          "empty": "No out-of-range numeric findings with explicit reference ranges are available for this report.",
+          "noCritical": "No critical deviations detected.",
+          "noAbnormal": "No abnormal deviations detected.",
+          "aboveRange": "above range",
+          "belowRange": "below range",
+          "sdAway": "{{value}} SD {{direction}}",
+          "clickToJump": "Jump to table",
+          "more": "more results"
+        },
+        "reportNotes": "Report Notes",
+        "moreNotes": "more notes",
+        "searchPlaceholder": "Search tests, system, organ, biomarker, or indication",
+        "allResults": "All results",
+        "allSystems": "All Systems",
+        "allOrgans": "All Organs",
+        "total": "Total Findings",
+        "abnormal": "Abnormal",
+        "diagnostic": "Qualitative",
+        "noReference": "No reference range",
+        "rangeCard": {
+          "placeholder": "Select a parameter to inspect its recorded value against the reference range.",
+          "recorded": "Recorded Value",
+          "status": "Status",
+          "reference": "Reference Range",
+          "system": "System",
+          "organ": "Target Organ",
+          "biomarker": "Biomarker Type",
+          "indication": "Clinical Indication",
+          "notes": "Linked Notes"
+        },
+        "table": {
+          "test": "Test",
+          "value": "Value",
+          "system": "System",
+          "organ": "Organ",
+          "reference": "Reference",
+          "status": "Status"
+        }
+      },
+      "messages": {
+        "annotationSaved": "Annotation saved locally.",
+        "uploadSuccess": "Lab documents uploaded and linked to this visit.",
+        "uploadFailed": "Unable to upload lab documents.",
+        "importSuccess": "{{count}} patient app lab record imported into EMR.",
+        "importFailed": "Unable to import patient app lab records.",
+        "importEmpty": "No patient app lab records were found for this patient.",
+        "importMissingContext": "Patient app lab records cannot be fetched because the registration or tenant context is missing.",
+        "importAlreadyExists": "This record has already been imported into EMR.",
+        "importSelectionRequired": "Select at least one patient app record to import.",
+        "savedInsights": "Saved Insights",
+        "unsavedInsights": "Unsaved Insights",
+        "extractingTitle": "Generating AI insights",
+        "extractingDescription": "We are parsing the report and structuring findings for review.",
+        "extractingStepOne": "Reading document",
+        "extractingStepTwo": "Classifying lab values",
+        "extractingStepThree": "Preparing review panel",
+        "insightsReady": "AI insights are ready.",
+        "insightsFailed": "Unable to generate AI insights for this document.",
+        "insightsSaved": "Insights saved to EMR.",
+        "insightsSaveFailed": "Unable to save insights to EMR.",
+        "pdfAnnotationsAutosaved": "PDF annotations are autosaved locally.",
+        "appliedToEmr": "Insights added to the current EMR summary."
+      }
+    },
+    "druvi": {
+      "error": {
+        "medicationRequired": "At least one medication is required for DruVI Check",
+        "failed": "DruVI Check failed",
+        "requestFailed": "Failed to perform DruVI Check"
+      },
+      "success": {
+        "noInteractions": "No severe interactions found."
+      },
+      "alert": {
+        "severity": "Highest severity: {{severity}}. Check details."
+      },
+      "actions": {
+        "viewReport": "View Report"
+      }
+    },
+    "ai": {
+      "dosage": {
+        "available": "AI dosage suggestions available for {{count}} medication(s)",
+        "unavailable": "AI dosage suggestions unavailable",
+        "continueNormal": "You can continue prescribing normally",
+        "checking": "AI dosage checking...",
+        "fetching": "Fetching AI dosage recommendations...",
+        "noMeds": "No medications to check",
+        "noValidMeds": "No valid medications found to check",
+        "noRecommendations": "AI had no dosage recommendations",
+        "accepted": "Dosage suggestion accepted",
+        "acceptedDesc": "Please review and adjust as needed",
+        "manual": "Manual editing",
+        "manualDesc": "You can now edit {{name}} manually"
+      }
+    },
+    "extraActions": {
+      "saveError": "Cannot Save",
+      "saveErrorDesc": "Missing required visit information. Please navigate from the visit list.",
+      "signed": "Signed",
+      "signedDesc": "EMR data signed and locked.",
+      "draftSaved": "Saved as Draft",
+      "draftSavedDesc": "EMR data saved as draft.",
+      "saveFailed": "Save Failed",
+      "saveFailedDesc": "Failed to save EMR data. Please try again.",
+      "unsigned": "Unsigned",
+      "unsignedDesc": "Visit has been unsigned and is now in Draft.",
+      "unsignFailed": "Failed",
+      "unsignFailedDesc": "Could not unsign visit",
+      "copyAll": "Copy All",
+      "copyToCurrent": "Copy to Current Prescriptions",
+      "viewHistory": "View Section History",
+      "backSearch": "Back to Search",
+      "downloaded": "Prescription downloaded successfully",
+      "downloadFailed": "Failed to download prescription",
+      "missingData": "Unable to generate prescription - missing data"
+    }
+  },
+  "billing": {
+    "dashboard": {
+      "title": "बिलिंग प्रबंधन",
+      "description": "इनवॉइस, भुगतान और रोगी बिलिंग कतारों को प्रबंधित करें",
+      "refresh": "ताज़ा करें",
+      "reset": "रीसेट",
+      "applyFilters": "फ़िल्टर लागू करें",
+      "newBill": "नया बिल",
+      "searchPlaceholder": "{{type}} द्वारा खोजें...",
+      "fromDate": "आरंभ तिथि",
+      "toDate": "अंतिम तिथि",
+      "pickDate": "तारीख चुनें",
+      "filters": "फ़िल्टर",
+      "status": "स्थिति",
+      "allStatuses": "सभी स्थितियाँ",
+      "paymentStatus": "भुगतान स्थिति",
+      "allPayments": "सभी भुगतान",
+      "doctor": "चिकित्सक",
+      "allDoctors": "सभी चिकित्सक",
+      "searchType": {
+        "registrationId": "पंजीकरण आईडी",
+        "billNumber": "बिल नंबर",
+        "visitId": "विज़िट आईडी"
+      },
+      "table": {
+        "billNo": "बिल नंबर",
+        "date": "तिथि",
+        "patientDetails": "रोगी विवरण",
+        "amount": "राशी",
+        "status": "स्थिति",
+        "payment": "भुगतान",
+        "loading": "बिल लोड हो रहे हैं...",
+        "noBills": "आपके फ़िल्टर से मेल खाने वाले कोई बिल नहीं मिले",
+        "reg": "पंजीकरण",
+        "vis": "विज़िट"
+      },
+      "newBillDialog": {
+        "title": "नया बिल बनाएँ",
+        "description": "नया बिल बनाने के लिए रोगी खोजें",
+        "searchPlaceholder": "रोगी का नाम, आईडी, या मोबाइल नंबर खोजें...",
+        "searching": "रोगी खोज रहा है...",
+        "noPatients": "\"{{query}}\" से मेल खाने वाले कोई रोगी नहीं मिले",
+        "updating": "परिणाम अपडेट हो रहे हैं...",
+        "createBill": "बिल बनाएँ",
+        "table": {
+          "uhid": "UHID",
+          "name": "नाम",
+          "contact": "संपर्क",
+          "genderAge": "लिंग/आयु",
+          "lastVisit": "अंतिम विज़िट",
+          "action": "कार्रवाई"
+        }
+      }
+    },
+    "editable": {
+      "history": {
+        "title": "पिछले इनवॉइस",
+        "loading": "इतिहास लोड हो रहा है...",
+        "noInvoices": "कोई पिछले इनवॉइस नहीं मिले।",
+        "viewPrint": "देखें / प्रिंट करें",
+        "generatedBy": "द्वारा निर्मित"
+      },
+      "form": {
+        "patientDetails": "रोगी विवरण",
+        "billDetails": "बिल विवरण",
+        "services": "सेवाएं और आइटम",
+        "addItem": "आइटम जोड़ें",
+        "subtotal": "टोटल",
+        "discount": "छूट",
+        "tax": "कर (GST)",
+        "total": "कुल",
+        "notes": "नोट्स",
+        "saveDraft": "ड्राफ्ट सहेजें",
+        "generateBill": "बिल जनरेट करें",
+        "preview": "पूर्वावलोकन",
+        "collectPayment": "अभी भुगतान लें",
+        "paymentDetails": "भुगतान विवरण",
+        "paymentMethod": "भुगतान विधि",
+        "amountToPay": "देय राशि",
+        "transactionId": "लेनदेन आईडी",
+        "referenceNumber": "संदर्भ संख्या",
+        "standard": "मानक आइटम",
+        "custom": "कस्टम / विविध",
+        "selectService": "सेवा चुनें...",
+        "quantity": "मात्रा",
+        "price": "कीमत",
+        "itemName": "आइटम का नाम",
+        "gst": "GST %",
+        "manualData": "मैनुअल डेटा",
+        "enterItemName": "आइटम का नाम दर्ज करें"
+      },
+      "messages": {
+        "itemAdded": "आइटम सफलतापूर्वक जोड़ा गया",
+        "itemRemoved": "बिल से आइटम हटाया गया",
+        "draftSaved": "ड्राफ्ट सुरक्षित किया गया",
+        "billGenerated": "बिल बनाया गया",
+        "paymentRecorded": "भुगतान दर्ज किया गया",
+        "manualPriceWarning": "कुछ वस्तुओं के लिए मैन्युअल मूल्य निर्धारण की आवश्यकता है। कृपया लाल रंग में हाइलाइट किए गए को अपडेट करें।",
+        "pricesResolved": "कीमतें हल हो गईं",
+        "selectService": "कृपया एक सेवा / वस्तु चुनें",
+        "enterName": "कृपया आइटम का नाम दर्ज करें",
+        "negativePrice": "कीमत नकारात्मक नहीं हो सकती",
+        "addItemsFirst": "पूर्वावलोकन से पहले आइटम जोड़ें",
+        "invalidPrices": "कृपया सभी मैनुअल आइटम के लिए मान्य कीमतें दर्ज करें",
+        "noNewItems": "जोड़ने के लिए कोई नई वस्तु नहीं है।"
+      },
+      "errors": {
+        "patientNotFound": "रोगी विवरण नहीं मिला",
+        "goBackToDashboard": "बिलिंग डैशबोर्ड पर वापस जाएं"
+      }
+    },
+    "status": {
+      "draft": "ड्राफ्ट",
+      "provisional": "अनंतिम",
+      "final": "अंतिम",
+      "paid": "भुगतान किया",
+      "unpaid": "बकाया",
+      "partial": "आंशिक",
+      "cancelled": "रद्द",
+      "refunded": "वापस किया गया"
+    },
+    "details": {
+      "loading": "बिल विवरण लोड हो रहा है...",
+      "viewHeader": {
+       "title": "बिल #{{billNumber}}",
+       "description": "बिल विवरण देखें और प्रबंधित करें",
+       "back": "वापस",
+       "edit": "संपादित करें",
+       "preview": "पूर्वावलोकन",
+       "downloadPdf": "पीडीएफ डाउनलोड करें",
+       "generatingPdf": "उत्पन्न हो रहा है...",
+       "editDisabledPaid": "भुगतान किए गए बिल को संपादित नहीं कर सकते",
+       "editTitle": "बिल संपादित करें"
+      },
+      "invoice": {
+       "title": "चालान",
+       "billDate": "बिल दिनांक",
+       "patientDetails": "रोगी विवरण",
+       "doctorDetails": "डॉक्टर विवरण",
+       "loadingPatient": "रोगी विवरण लोड हो रहा है...",
+       "regId": "पंजीकरण आईडी",
+       "encounterNo": "मुठभेड़ संख्या",
+       "ageGender": "आयु/लिंग",
+       "phone": "फ़ोन",
+       "email": "ईमेल",
+       "id": "आईडी",
+       "dept": "विभाग",
+       "lineItems": "लाइन आइटम",
+       "service": "सेवा",
+       "qty": "मात्रा",
+       "unitPrice": "इकाई मूल्य",
+       "gst": "जीएसटी",
+       "total": "कुल",
+       "subtotal": "उप-योग",
+       "discount": "छूट",
+       "totalGst": "कुल जीएसटी",
+       "grandTotal": "कुल योग",
+       "paidAmount": "भुगतान की गई राशि",
+       "balanceDue": "बकाया राशि",
+       "note": "नोट",
+       "defaultFacility": "चिकित्सा सुविधा"
+      },
+      "payment": {
+       "collectionTitle": "भुगतान संग्रह",
+       "collectionDesc": "इस बिल के लिए भुगतान रिकॉर्ड करें",
+       "dueAmount": "देय राशि",
+       "amountLabel": "भुगतान राशि",
+       "payFull": "पूरा बकाया भुगतान करें",
+       "methodLabel": "भुगतान विधि",
+       "selectMethod": "विधि चुनें",
+       "methods": {
+         "cash": "नकद",
+         "card": "क्रेडिट/डेबिट कार्ड",
+         "upi": "यूपीआई",
+         "netBanking": "नेट बैंकिंग",
+         "wallet": "डिजिटल वॉलेट"
+       },
+       "transactionId": "लेनदेन आईडी",
+       "referenceNumber": "संदर्भ संख्या",
+       "notesLabel": "नोट्स (वैकल्पिक)",
+       "notesPlaceholder": "भुगतान नोट्स जोड़ें...",
+       "processing": "प्रक्रिया चल रही है...",
+       "recordButton": "भुगतान रिकॉर्ड करें",
+       "errors": {
+         "selectMethod": "कृपया भुगतान विधि चुनें",
+         "amountZero": "भुगतान राशि 0 से अधिक होनी चाहिए",
+         "recordSuccess": "भुगतान सफलतापूर्वक रिकॉर्ड किया गया",
+         "recordFail": "भुगतान रिकॉर्ड करने में विफल"
+       }
+      },
+      "metadata": {
+       "title": "मेटाडेटा",
+       "createdAt": "बनाया गया",
+       "generatedBy": "द्वारा उत्पन्न",
+       "facilityId": "सुविधा आईडी"
+      },
+      "dialog": {
+       "previewTitle": "चालान पूर्वावलोकन",
+       "previewDesc": "प्रिंट करने से पहले चालान की समीक्षा करें",
+       "close": "बंद करें"
+      },
+      "errors": {
+         "billNotFound": "कोई बिल डेटा नहीं मिला।",
+         "goBack": "बिलिंग पर वापस जाएं",
+         "pdfDownloadSuccess": "पीडीएफ सफलतापूर्वक डाउनलोड किया गया",
+         "pdfDownloadFail": "पीडीएफ उत्पन्न करने में विफल",
+         "unknownDoctor": "अज्ञात डॉक्टर"
+      }
+    }
+  },
+  "onboarding": {
+      "tenant": {
+        "title": "किरायेदार चुनें",
+        "subtitle": "उस किरायेदार को चुनें जिसे आप एक्सेस करना चाहते हैं",
+        "id": "आईडी",
+        "employeeId": "कर्मचारी आईडी",
+        "continue": "सुविधा चयन के लिए जारी रखें"
+      },
+      "facility": {
+        "title": "सुविधा चुनें",
+        "subtitle": "उस सुविधा को चुनें जिसे आप एक्सेस करना चाहते हैं",
+        "info": "कृपया वह सुविधा स्थान चुनें जहाँ से आप वर्तमान में कार्य कर रहे हैं।",
+        "tooltip": "{{name}} डैशबोर्ड और रिकॉर्ड तक पहुंचने के लिए क्लिक करें।",
+        "continue": "डैशबोर्ड पर जारी रखें"
+      },
+      "role": {
+        "title": "अपनी भूमिका चुनें",
+        "subtitle": "इस सत्र के लिए आप जिस भूमिका का उपयोग करना चाहते हैं उसे चुनें",
+        "continue": "डैशबोर्ड पर जारी रखें",
+        "loading": "लोड हो रहा है..."
+      }
+    },
+    "navigation": {
+      "dashboard": {
+        "title": "डैशबोर्ड",
+        "description": "लॉगिन के बाद डिफ़ॉल्ट स्क्रीन"
+      },
+      "patientRegistration": {
+        "title": "रोगी पंजीकरण",
+        "description": "नए रोगियों को पंजीकृत करें या मौजूदा रिकॉर्ड अपडेट करें"
+      },
+      "visitList": {
+        "title": "विज़िट सूची",
+        "description": "रोगी के मेडिकल रिकॉर्ड तक पहुँचें और प्रबंधित करें"
+      },
+      "reportBuilder": {
+        "title": "रिपोर्ट बिल्डर",
+        "description": "कई प्रिस्क्रिप्शन रिपोर्ट टेम्पलेट बनाएं और प्रबंधित करें"
+      },
+      "appointments": {
+        "title": "अपॉइंटमेंट्स",
+        "description": "रोगी अपॉइंटमेंट्स को शेड्यूल और प्रबंधित करें"
+      },
+      "billing": {
+        "title": "बिलिंग",
+        "description": "रोगी बिलिंग और भुगतान प्रबंधित करें"
+      },
+      "auditLogs": {
+        "title": "ऑडिट लॉग्स",
+        "description": "सिस्टम ऑडिट और सुरक्षा लॉग्स"
+      },
+      "lms": {
+        "title": "एलएमएस (LMS)",
+        "description": "प्रयोगशाला प्रबंधन प्रणाली"
+      },
+      "settings": {
+        "title": "अधिक सेटिंग्स",
+        "description": "एप्लिकेशन सेटिंग्स प्रबंधित करें"
+      }
+    },
+    "dashboardConfig": {
+      "title": "डैशबोर्ड कॉन्फ़िगरेशन",
+      "subtitle": "विभिन्न स्तरों पर डैशबोर्ड प्रबंधित करें",
+      "view": "डैशबोर्ड देखें",
+      "edit": "संपादित करें",
+      "create": "बनाएं",
+      "reset": "रीसेट",
+      "save": "सहेजें",
+      "saving": "सहेजा जा रहा है...",
+      "back": "वापस",
+      "unsavedChanges": "असहेजे गए परिवर्तन",
+      "priority": {
+        "title": "डैशबोर्ड प्राथमिकता",
+        "description": "डैशबोर्ड प्राथमिकता के क्रम में लोड होते हैं: उपयोगकर्ता → सुविधा → किरायेदार। पहला उपलब्ध डैशबोर्ड प्रदरशित किया जाएगा।"
+      },
+      "types": {
+        "all": "सभी प्रकार",
+        "metric": "मेट्रिक",
+        "chart": "चार्ट",
+        "table": "तालिका",
+        "list": "सूची",
+        "custom": "कस्टम"
+      },
+      "catalog": {
+        "title": "कार्ड कैटलॉग",
+        "search": "कार्ड खोजें...",
+        "filter": "प्रकार द्वारा फ़िल्टर करें",
+        "loading": "कार्ड लोड हो रहे हैं...",
+        "noCards": "कोई कार्ड नहीं मिला",
+        "add": "जोड़ें"
+      },
+      "list": {
+        "selected": "चयनित कार्ड",
+        "noCards": "अभी तक कोई कार्ड नहीं चुना गया।",
+        "clickToAdd": "इन्हें जोड़ने के लिए कार्ड पर क्लिक करें।",
+        "remove": "कार्ड हटाएं"
+      },
+      "form": {
+        "key": "कुंजी",
+        "value": "मान",
+        "enterKey": "कुंजी दर्ज करें",
+        "enterValue": "मान दर्ज करें",
+        "preview": "पूर्वावलोकन",
+        "previewChanges": "परिवर्तनों का पूर्वावलोकन",
+        "required": "यह फ़ील्ड आवश्यक है",
+        "pickDate": "एक तारीख चुनें",
+        "select": "एक विकल्प चुनें",
+        "fallback": "कोई इनपुट स्कीमा परिभाषित नहीं है। सरल कुंजी-मान संपादक का उपयोग किया जा रहा है।"
+      },
+      "modal": {
+        "resetTitle": "कॉन्फ़िगरेशन रीसेट करें",
+        "resetDesc": "क्या आप वाकई रीसेट करना चाहते हैं? सभी असहेजे गए परिवर्तन खो जाएंगे।",
+        "confirm": "पुष्टि करें",
+        "cancel": "रद्द करें",
+        "backConfirm": "आपके पास असहेजे गए परिवर्तन हैं। क्या आप वाकई वापस जाना चाहते हैं?"
+      },
+      "messages": {
+        "loadError": "डैशबोर्ड लोड करने में विफल",
+        "catalogError": "कार्ड कैटलॉग लोड करने में विफल",
+        "added": "{{name}} जोड़ा गया",
+        "removed": "कार्ड हटा दिया गया",
+        "removedName": "{{name}} हटा दिया गया",
+        "addFirst": "सहेजने से पहले कम से कम एक कार्ड जोड़ें",
+        "updateSuccess": "डैशबोर्ड सफलतापूर्वक अपडेट किया गया!",
+        "createSuccess": "डैशबोर्ड सफलतापूर्वक बनाया गया!",
+        "saveError": "डैशबोर्ड सहेजने में विफल",
+        "resetSuccess": "कॉन्फ़िगरेशन रीसेट किया गया"
+      },
+      "items": {
+        "user": {
+          "title": "उपयोगकर्ता डैशबोर्ड",
+          "description": "व्यक्तिगत डैशबोर्ड केवल आपके लिए दृश्यमान"
+        },
+        "facility": {
+          "title": "सुविधा डैशबोर्ड",
+          "description": "आपकी सुविधा के लिए साझा डैशबोर्ड"
+        },
+        "tenant": {
+          "title": "किरायेदार डैशबोर्ड",
+          "description": "संगठन-व्यापी डैशबोर्ड"
+        },
+        "cardsCount": "{{count}} कार्ड",
+        "notConfigured": "कॉन्फ़िगर नहीं किया गया",
+        "more": "+{{count}} और",
+        "updated": "अपडेट किया गया: {{date}}"
+      }
+    },
+    "settingsPage": {
+      "title": "अधिक सेटिंग्स",
+      "description": "एप्लिकेशन सेटिंग्स और कॉन्फ़िगरेशन प्रबंधित करें",
+      "categories": {
+        "userAndSystem": "उपयोगकर्ता और प्रणाली प्रबंधन",
+        "organization": "संगठन प्रबंधन",
+        "billing": "बिलिंग कॉन्फ़िगरेशन"
+      },
+      "items": {
+        "dashboard": {
+          "title": "डैशबोर्ड कॉन्फ़िगरेशन",
+          "description": "डैशबोर्ड सेटिंग्स"
+        },
+        "users": {
+          "title": "उपयोगकर्ता प्रबंधन",
+          "description": "उपयोगकर्ता खाते बनाएं, संपादित करें और प्रबंधित करें"
+        },
+        "roles": {
+          "title": "भूमिका प्रबंधन",
+          "description": "भूमिकाएं और मॉड्यूल एक्सेस नियंत्रण परिभाषित करें"
+        },
+        "facilities": {
+          "title": "सुविधा प्रबंधन",
+          "description": "सुविधाएं बनाएं, संपादित करें और प्रबंधित करें"
+        },
+        "tenant": {
+          "title": "किरायेदार कॉन्फ़िगरेशन",
+          "description": "किरायेदार सेटिंग्स देखें और प्रबंधित करें"
+        },
+        "departments": {
+          "title": "विभाग प्रबंधन",
+          "description": "नैदानिक और डायग्नोस्टिक विभागों का प्रबंधन करें"
+        },
+        "employees": {
+          "title": "कर्मचारी प्रबंधन",
+          "description": "कर्मचारी रिकॉर्ड और ऑनबोर्डिंग प्रबंधित करें"
+        },
+        "tariffs": {
+          "title": "टैरिफ प्रबंधन",
+          "description": "सेवा की कीमतें और टैरिफ प्रबंधित करें"
+        },
+        "payers": {
+          "title": "भुगतानकर्ता प्रबंधन",
+          "description": "बीमा भुगतानकर्ताओं और कॉर्पोरेट खातों को प्रबंधित करें"
+        },
+        "serviceOrders": {
+          "title": "सेवा आदेश",
+          "description": "सेवा आदेश और अनुरोधों को प्रबंधित और ट्रैक करें"
+        },
+        "diagnosis": {
+          "title": "निदान प्रबंधन",
+          "description": "निदान मास्टर डेटा प्रबंधित करें"
+        },
+        "auditLogs": {
+          "title": "ऑडिट लॉग",
+          "description": "सिस्टम ऑडिट लॉग देखें"
+        }
+      }
+    },
+    "diagnosisManagement": {
+        "title": "निदान प्रबंधन",
+        "description": "निदान मास्टर डेटा और ICD कोड प्रबंधित करें",
+        "cardTitleList": "निदान सूची",
+        "addDiagnosis": "निदान जोड़ें",
+        "addFirst": "पहला निदान जोड़ें",
+        "noDiagnoses": "कोई निदान नहीं मिला",
+        "table": {
+            "icdCode": "ICD कोड",
+            "diagnosisName": "निदान का नाम",
+            "actions": "कार्रवाई"
+        },
+        "form": {
+            "icdCode": "ICD कोड",
+            "diagnosisName": "निदान का नाम",
+            "icdCodePlaceholder": "ICD कोड दर्ज करें...",
+            "diagnosisNamePlaceholder": "निदान का नाम दर्ज करें..."
+        },
+        "dialog": {
+            "addTitle": "निदान जोड़ें",
+            "editTitle": "निदान संपादित करें",
+            "add": "निदान जोड़ें",
+            "update": "निदान अपडेट करें",
+            "cancel": "रद्द करें"
+        },
+        "validation": {
+            "icdCodeRequired": "ICD कोड आवश्यक है",
+            "diagnosisNameRequired": "निदान का नाम आवश्यक है"
+        },
+        "success": {
+            "add": "निदान सफलतापूर्वक जोड़ा गया",
+            "update": "निदान सफलतापूर्वक अपडेट किया गया",
+            "delete": "निदान सफलतापूर्वक हटा दिया गया"
+        },
+        "error": {
+            "fetchFailed": "निदान प्राप्त करने में विफल",
+            "addFailed": "निदान जोड़ने में विफल",
+            "updateFailed": "निदान अपडेट करने में विफल",
+            "deleteFailed": "निदान हटाने में विफल"
+        },
+        "deleteModal": {
+            "title": "निदान हटाएं",
+            "description": "क्या आप वाकई निदान \"{{name}}\" को हटाना चाहते हैं?",
+            "warning": "यह क्रिया पूर्ववत नहीं की जा सकती।",
+            "confirm": "हटाएं"
+        }
+    },
+    "userManagement": {
+      "title": "उपयोगकर्ता प्रबंधन",
+      "description": "उपयोगकर्ताओं, भूमिकाओं और अनुमतियों का प्रबंधन करें",
+      "create": "उपयोगकर्ता बनाएं",
+      "allUsers": "सभी उपयोगकर्ता",
+      "viewAndManage": "सिस्टम में सभी उपयोगकर्ताओं को देखें और प्रबंधित करें",
+      "searchPlaceholder": "नाम या ईमेल द्वारा खोजें...",
+      "filterStatus": "स्थिति द्वारा फ़िल्टर करें",
+      "filter": {
+        "all": "सभी उपयोगकर्ता",
+        "active": "केवल सक्रिय",
+        "inactive": "केवल निष्क्रिय"
+      },
+      "table": {
+        "name": "नाम",
+        "email": "ईमेल",
+        "employeeId": "कर्मचारी आईडी",
+        "roles": "भूमिकाएं",
+        "facilities": "सुविधाएं",
+        "status": "स्थिति",
+        "actions": "क्रियाएं"
+      },
+      "status": {
+        "active": "सक्रिय",
+        "inactive": "निष्क्रिय"
+      },
+      "messages": {
+        "noUsers": "कोई उपयोगकर्ता नहीं मिला",
+        "adjustSearch": "अपनी खोज समायोजित करने का प्रयास करें",
+        "createFirst": "शुरू करने के लिए अपना पहला उपयोगकर्ता बनाएं",
+        "deleteSuccess": "उपयोगकर्ता सफलतापूर्वक हटा दिया गया",
+        "deleteError": "उपयोगकर्ता को हटाने में विफल",
+        "statusSuccess": "उपयोगकर्ता सफलतापूर्वक {{status}}",
+        "statusError": "उपयोगकर्ता स्थिति अपडेट करने में विफल",
+        "loadError": "उपयोगकर्ताओं को लोड करने में विफल",
+        "createSuccess": "उपयोगकर्ता सफलतापूर्वक बनाया गया",
+        "updateSuccess": "उपयोगकर्ता सफलतापूर्वक अपडेट किया गया",
+        "fillRequired": "कृपया सभी आवश्यक फ़ील्ड भरें",
+        "assignRole": "कृपया कम से कम एक भूमिका असाइन करें",
+        "assignFacility": "कृपया कम से कम एक सुविधा असाइन करें",
+        "noTenant": "कोई किरायेदार जानकारी उपलब्ध नहीं है। कृपया फिर से लॉगिन करें।",
+        "emailInUse": "ईमेल पता पहले से उपयोग में है",
+        "conflict": "संघर्ष त्रुटि हुई",
+        "createError": "उपयोगकर्ता बनाने में विफल",
+        "updateError": "उपयोगकर्ता को अपडेट करने में विफल",
+        "noChanges": "अपडेट करने के लिए कोई बदलाव नहीं"
+      },
+      "deleteModal": {
+        "title": "उपयोगकर्ता हटाएं",
+        "description": "क्या आप वाकई {{name}} को हटाना चाहते हैं? यह क्रिया पूर्ववत नहीं की जा सकती।",
+        "confirm": "हटाएं",
+        "cancel": "रद्द करें"
+      },
+      "form": {
+        "createTitle": "नया उपयोगकर्ता बनाएं",
+        "createDescription": "सिस्टम में एक नया उपयोगकर्ता जोड़ें",
+        "editTitle": "उपयोगकर्ता विवरण संपादित करें",
+        "viewTitle": "उपयोगकर्ता विवरण देखें और प्रबंधित करें",
+        "userInformation": "उपयोगकर्ता जानकारी",
+        "fillDetails": "एक नया उपयोगकर्ता खाता बनाने के लिए नीचे विवरण भरें",
+        "externalUser": "बाहरी उपयोगकर्ता",
+        "internalUser": "आंतरिक उपयोगकर्ता",
+        "externalUserDesc": "उपयोगकर्ता संगठन के बाहर का है",
+        "internalUserDesc": "उपयोगकर्ता एक आंतरिक कर्मचारी है",
+        "employee": "कर्मचारी",
+        "employeePlaceholder": "कर्मचारी चुनें...",
+        "employeeId": "कर्मचारी आईडी",
+        "employeeIdOptional": "कर्मचारी आईडी (वैकल्पिक)",
+        "firstName": "प्रथम नाम",
+        "middleName": "मध्य नाम",
+        "lastName": "अंतिम नाम",
+        "email": "ईमेल",
+        "password": "पासवर्ड",
+        "phone": "फ़ोन नंबर",
+        "mobile": "मोबाइल",
+        "roles": "भूमिकाएं",
+        "selectRoles": "भूमिकाएं चुनें",
+        "facilities": "सुविधाएं",
+        "selectFacilities": "सुविधाएं चुनें",
+        "facilitiesHint": "कर्मचारी रिकॉर्ड से सुविधाएं ऑटो-पॉपुलेट होती हैं। आप आवश्यकतानुसार जोड़ या हटा सकते हैं।",
+        "active": "सक्रिय",
+        "cancel": "रद्द करें",
+        "save": "परिवर्तन सहेजें",
+        "edit": "उपयोगकर्ता संपादित करें",
+        "delete": "उपयोगकर्ता हटाएं",
+        "personalInfo": "व्यक्तिगत जानकारी",
+        "tenantInfo": "किरायेदार जानकारी",
+        "tenantName": "किरायेदार का नाम",
+        "tenantRoles": "किरायेदार भूमिकाएं",
+        "tenantFacilities": "किरायेदार सुविधाएं",
+        "noRoles": "कोई भूमिका असाइन नहीं की गई",
+        "noFacilities": "कोई सुविधा असाइन नहीं की गई",
+        "backToUsers": "उपयोगकर्ताओं पर वापस जाएं",
+        "userNotFound": "उपयोगकर्ता नहीं मिला",
+        "assignFacilities": "सुविधाएं असाइन करें",
+        "assignRoles": "भूमिकाएं असाइन करें",
+        "selectedFacilities": "चयनित सुविधाएं:",
+        "selectedRoles": "चयनित भूमिकाएं:",
+        "loadingEmployees": "कर्मचारी लोड हो रहे हैं...",
+        "loadingMore": "और लोड हो रहा है...",
+        "noEmployees": "कोई कर्मचारी नहीं मिला।"
+      }
+    },
+    "roleManagement": {
+      "title": "भूमिका प्रबंधन",
+      "description": "भूमिकाएं और अनुमतियां प्रबंधित करें",
+      "create": "भूमिका बनाएं",
+      "edit": "भूमिका संपादित करें",
+      "delete": "भूमिका हटाएं",
+      "roleName": "भूमिका का नाम",
+      "permissions": "अनुमतियां",
+      "moduleName": "मॉड्यूल का नाम",
+      "read": "पढ़ें",
+      "write": "लिखें",
+      "scope": "स्कोप",
+      "dataMasking": "डेटा मास्किंग",
+      "visible": "डेटा दृश्यमान",
+      "masked": "डेटा मास्क किया गया",
+      "messages": {
+        "roleNameRequired": "भूमिका का नाम आवश्यक है",
+        "permissionRequired": "कम से कम एक अनुमति दी जानी चाहिए",
+        "createSuccess": "भूमिका सफलतापूर्वक बनाई गई",
+        "updateSuccess": "भूमिका सफलतापूर्वक अपडेट की गई",
+        "deleteSuccess": "भूमिका सफलतापूर्वक हटा दी गई",
+        "loadError": "भूमिकाएं लोड करने में विफल",
+        "createError": "भूमिका बनाने में विफल",
+        "updateError": "भूमिका अपडेट करने में विफल",
+        "deleteError": "भूमिका हटाने में विफल",
+        "existsError": "भूमिका पहले से मौजूद है"
+      },
+      "deleteModal": {
+        "title": "भूमिका हटाएं",
+        "description": "क्या आप वाकई इस भूमिका को हटाना चाहते हैं?"
+      },
+      "roleSwitcher": {
+        "selectRole": "भूमिका चुनें",
+        "switchRole": "भूमिका बदलें"
+      },
+      "modules": {
+        "visitList": "मुलाकात सूची",
+        "emrForm": "ईएमआर फॉर्म"
+      },
+      "sections": {
+        "vitals": "महत्वपूर्ण संकेत",
+        "chiefComplaint": "मुख्य शिकायत",
+        "diagnosis": "निदान",
+        "history": "इतिहास",
+        "prescriptions": "नुस्खे",
+        "services": "सेवाएं",
+        "instructions": "निर्देश",
+        "transcript": "प्रतिलेख",
+        "illustrations": "चिकित्सा चित्र"
+      }
+    },
+    "tenantConfiguration": {
+      "title": "किरायेदार विन्यास",
+      "description": "अपनी किरायेदार सेटिंग्स प्रबंधित करें",
+      "deleteTooltip": "अपने किरायेदार को हटाने के लिए, कृपया स्क्वबिक्स डिजिटल सहायता टीम से संपर्क करें।",
+      "viewTerms": "नियम और शर्तें देखें",
+      "branding": {
+        "title": "किरायेदार ब्रैंडिंग",
+        "description": "प्लेटफ़ॉर्म को वैयक्तिकृत करने के लिए एक लोगो अपलोड करें",
+        "logoLabel": "किरायेदार लोगो",
+        "tenantImageLabel": "किरायेदार छवि",
+        "logoHelp": "पीएनजी, जेपीजी या वेबपी 2एमबी तक",
+        "upload": "लोगो अपलोड करें",
+        "uploading": "अपलोड हो रहा है...",
+        "logoNote": "लोगो परिवर्तन तुरंत डैशबोर्ड और दस्तावेज़ों पर प्रभावी होते हैं।"
+      },
+      "basicInfo": {
+        "title": "मूल जानकारी",
+        "description": "मुख्य किरायेदार विवरण और संपर्क जानकारी",
+        "tenantName": "किरायेदार का नाम",
+        "email": "ईमेल",
+        "phone": "फ़ोन",
+        "addressLine": "पता पंक्ति",
+        "city": "शहर",
+        "state": "राज्य",
+        "country": "देश",
+        "pinCode": "पिन कोड",
+        "placeholders": {
+            "tenantName": "किरायेदार का नाम दर्ज करें",
+            "email": "admin@example.com",
+            "phone": "उदाहरण +911234567890",
+            "addressLine": "सड़क का पता",
+            "city": "शहर",
+            "state": "राज्य",
+            "country": "देश",
+            "pinCode": "पिन कोड"
+        },
+        "helpers": {
+            "phone": "अंतर्राष्ट्रीय नंबरों के लिए देश कोड का उपयोग करें"
+        }
+      },
+      "facilityProperties": {
+        "title": "सुविधा गुण",
+        "description": "सुविधा-विशिष्ट सेटिंग्स कॉन्फ़िगर करें",
+        "bedCount": "बिस्तर संख्या",
+        "noOfFacilities": "सुविधाओं की संख्या",
+        "emergencyServices": "आपातकालीन सेवाएं",
+        "placeholders": {
+            "bedCount": "उदाहरण 120",
+            "noOfFacilities": "उदाहरण 4"
+        },
+        "descriptions": {
+            "bedCount": "संचालन बिस्तरों की कुल संख्या",
+            "noOfFacilities": "यदि लागू हो तो उपग्रह केंद्र शामिल करें",
+            "emergencyServices": "24/7 आपातकालीन उपलब्धता सक्षम करें"
+        }
+      },
+      "technicalConfig": {
+        "title": "तकनीकी विन्यास",
+        "description": "डेटाबेस और स्टोरेज सेटिंग्स",
+        "schema": "किरायेदार स्कीमा",
+        "bucket": "किरायेदार बाल्टी",
+        "descriptions": {
+            "schema": "डेटाबेस स्कीमा पहचानकर्ता",
+            "bucket": "फ़ाइल अपलोड और संपत्ति के लिए उपयोग किया जाता है"
+        }
+      },
+      "tenantSettings": {
+        "title": "किरायेदार सेटिंग्स",
+        "description": "किरायेदार व्यवहार और स्थिति कॉन्फ़िगर करें",
+        "multiFacility": "बहु-सुविधा सहायता",
+        "activeStatus": "सक्रिय स्थिति",
+        "descriptions": {
+            "multiFacility": "इस किरायेदार के तहत कई सुविधाओं की अनुमति दें",
+            "activeStatus": "किरायेदार वर्तमान में सक्रिय और सुलभ है"
+        }
+      },
+      "actions": {
+        "reviewNote": "सहेजने से पहले अपने परिवर्तनों की सावधानीपूर्वक समीक्षा करें। तकनीकी विन्यास लॉक रहता है।",
+        "reset": "रीसेट",
+        "save": "परिवर्तन सहेजें",
+        "saving": "सहेजा जा रहा है..."
+      },
+      "validation": {
+        "digitsOnly": "केवल अंकों का उपयोग करें",
+        "nameRequired": "किरायेदार का नाम आवश्यक है",
+        "emailRequired": "वैध ईमेल आवश्यक है",
+        "phoneInvalid": "एक वैध फ़ोन नंबर दर्ज करें (10-15 अंक)",
+        "addressLineRequired": "पता पंक्ति आवश्यक है",
+        "cityRequired": "शहर आवश्यक है",
+        "stateRequired": "राज्य आवश्यक है",
+        "countryRequired": "देश आवश्यक है",
+        "pinCodeRequired": "पिन कोड आवश्यक है",
+        "schemaRequired": "किरायेदार स्कीमा आवश्यक है",
+        "bucketRequired": "किरायेदार बाल्टी आवश्यक है"
+      },
+      "messages": {
+        "noTenant": "कोई किरायेदार नहीं चुना गया",
+        "loadError": "किरायेदार विन्यास लोड करने में विफल",
+        "validImage": "कृपया एक वैध छवि फ़ाइल चुनें",
+        "sizeLimit": "लोगो 2एमबी से कम होना चाहिए",
+        "uploadSuccess": "किरायेदार लोगो सफलतापूर्वक अद्यतन किया गया",
+        "uploadError": "किरायेदार लोगो अपलोड करने में विफल",
+        "updateSuccess": "किरायेदार विन्यास सफलतापूर्वक अद्यतन किया गया",
+        "updateError": "किरायेदार विन्यास अद्यतन करने में विफल"
+      },
+      "sequence": {
+        "title": "अनुक्रम विन्यास",
+        "description": "सिस्टम अनुक्रम देखें और प्रबंधित करें",
+        "openButton": "अनुक्रम विन्यास",
+        "configure": "अनुक्रम कॉन्फ़िगर करें",
+        "loading": "अनुक्रम लोड हो रहे हैं...",
+        "noSequences": "कोई अनुक्रम नहीं मिला",
+        "fetchError": "अनुक्रम लोड करने में विफल",
+        "deleteConfirmTitle": "अनुक्रम हटाएं",
+        "deleteConfirmDesc": "क्या आप वास्तव में अनुक्रम \"{{id}}\" को हटाना चाहते हैं? यह कार्रवाई पूर्ववत नहीं की जा सकती।",
+        "deleteSuccess": "अनुक्रम सफलतापूर्वक हटाया गया",
+        "deleteError": "अनुक्रम हटाने में विफल",
+        "table": {
+          "id": "मॉड्यूल / आईडी",
+          "prefix": "उपसर्ग (Prefix)",
+          "suffix": "प्रत्यय (Suffix)",
+          "padding": "पैडिंग",
+          "resetType": "रीसेट प्रकार",
+          "createdAt": "पर बनाया गया",
+          "actions": "कार्रवाई"
+        },
+        "create": {
+          "title": "नया अनुक्रम बनाएं",
+          "description": "एक मॉड्यूल के लिए नया अनुक्रम कॉन्फ़िगर करें।",
+          "button": "नया अनुक्रम बनाएं",
+          "module": "मॉड्यूल",
+          "sectionWide": "सेक्शन वाइड",
+          "facilityId": "सुविधा आईडी",
+          "submit": "बनाएं",
+          "success": "अनुक्रम सफलतापूर्वक बनाया गया",
+          "error": "अनुक्रम बनाने में विफल"
+        },
+        "edit": {
+          "title": "अनुक्रम संपादित करें",
+          "description": "अनुक्रम विन्यास संशोधित करें",
+          "resetType": "रीसेट प्रकार",
+          "padding": "पैडिंग",
+          "prefix": "उपसर्ग (Prefix)",
+          "suffix": "प्रत्यय (Suffix)",
+          "success": "अनुक्रम सफलतापूर्वक अद्यतन किया गया",
+          "error": "अनुक्रम अद्यतन करने में विफल",
+          "save": "परिवर्तन सहेजें",
+          "cancel": "रद्द करें"
+        }
+      }
+    },
+    "facilityManagement": {
+      "title": "सुविधा प्रबंधन",
+      "description": "स्वास्थ्य सुविधाओं का प्रबंधन करें",
+      "create": "सुविधा बनाएं",
+      "allFacilities": {
+        "title": "सभी सुविधाएं",
+        "description": "सिस्टम में सभी सुविधाओं को देखें और प्रबंधित करें",
+        "notFound": "कोई सुविधाएं नहीं मिलीं"
+      },
+      "columns": {
+        "name": "नाम",
+        "email": "ईमेल",
+        "phone": "फ़ोन",
+        "address": "पता",
+        "status": "स्थिति",
+        "actions": "कार्रवाई"
+      },
+      "dialog": {
+        "createTitle": "नई सुविधा बनाएं",
+        "editTitle": "सुविधा संपादित करें",
+        "createDescription": "सिस्टम में एक नई सुविधा जोड़ें",
+        "editDescription": "सुविधा जानकारी अपडेट करें",
+        "facilityImage": "सुविधा छवि",
+        "uploadHelp": "इस सुविधा के लिए एक फोटो अपलोड करें",
+        "upload": "अपलोड",
+        "uploading": "अपलोड हो रहा है...",
+        "facilityName": "सुविधा का नाम",
+        "email": "ईमेल",
+        "phone": "फ़ोन",
+        "addressLine": "पता पंक्ति",
+        "city": "शहर",
+        "state": "राज्य",
+        "country": "देश",
+        "pinCode": "पिन कोड",
+        "bedCount": "बिस्तर संख्या",
+        "emergencyAvailable": "आपातकालीन सेवाएं उपलब्ध",
+        "active": "सक्रिय",
+        "cancel": "रद्द करें",
+        "createAction": "बनाएं",
+        "updateAction": "अद्यतन करें",
+        "creating": "बनाया जा रहा है...",
+        "updating": "अद्यतन किया जा रहा है...",
+        "placeholders": {
+            "name": "अपोलो अस्पताल",
+            "email": "facility@hospital.com",
+            "phone": "7787041944",
+            "address": "सड़क का पता",
+            "city": "शहर",
+            "state": "राज्य",
+            "country": "देश",
+            "pinCode": "पिन कोड",
+            "bedCount": "100"
+        }
+      },
+      "deleteModal": {
+        "title": "सुविधा हटाएं",
+        "description": "क्या आप वाकई हटाना चाहते हैं",
+        "warning": "यह कार्रवाई पूर्ववत नहीं की जा सकती। इस सुविधा से जुड़े सभी डेटा को स्थायी रूप से हटा दिया जाएगा।",
+        "confirm": "हटाएं",
+        "deleting": "हटाया जा रहा है..."
+      },
+      "messages": {
+        "fetchError": "सुविधाएं प्राप्त करने में विफल",
+        "imageError": "कृपया एक वैध छवि फ़ाइल चुनें",
+        "sizeError": "लोगो 2एमबी से कम होना चाहिए",
+        "uploadSuccess": "छवि सफलतापूर्वक अपलोड की गई",
+        "uploadError": "सुविधा छवि अपलोड करने में विफल",
+        "statusSuccess": "सुविधा स्थिति सफलतापूर्वक अद्यतन की गई",
+        "statusError": "सुविधा स्थिति अद्यतन करने में विफल",
+        "deleteSuccess": "सुविधा सफलतापूर्वक हटा दी गई",
+        "deleteError": "सुविधा हटाने में विफल",
+        "requiredFields": "कृपया सभी आवश्यक फ़ील्ड भरें",
+        "createSuccess": "सुविधा सफलतापूर्वक बनाई गई",
+        "createError": "सुविधा बनाने में विफल",
+        "noChanges": "कोई परिवर्तन नहीं पाया गया",
+        "updateSuccess": "सुविधा सफलतापूर्वक अद्यतन की गई",
+        "updateError": "सुविधा अद्यतन करने में विफल"
+      }
+    },
+    "departmentManagement": {
+      "title": "विभाग प्रबंधन",
+      "descriptionCreate": "अपनी प्रारंभिक विभाग सूची सेटअप करें",
+      "descriptionManage": "नैदानिक और डायाग्नॉस्टिक विभागों का प्रबंधन करें",
+      "pendingCreation": "निर्माण लंबित है...",
+      "stats": {
+        "total": "कुल विभाग",
+        "clinical": "नैदानिक",
+        "diagnostic": "डायाग्नॉस्टिक"
+      },
+      "cardTitleCreate": "विभाग बनाएं",
+      "cardTitleList": "विभाग सूची",
+      "addDepartment": "विभाग जोड़ें",
+      "createConfiguration": "कॉन्फ़िगरेशन बनाएं",
+      "addFirst": "अपना पहला विभाग जोड़ें",
+      "noDepartments": "कोई विभाग नहीं मिला",
+      "table": {
+        "type": "प्रकार",
+        "image": "छवि",
+        "name": "नाम",
+        "sub": "उप",
+        "actions": "क्रियाएं"
+      },
+      "types": {
+        "clinical": "नैदानिक",
+        "diagnostic": "डायाग्नॉस्टिक"
+      },
+      "form": {
+        "typeLabel": "प्रकार *",
+        "nameLabel": "नाम *",
+        "subLabel": "उप (वैकल्पिक)",
+        "imageLabel": "विभाग छवि",
+        "imageHelp": "इस विभाग के लिए एक छवि अपलोड करें (अधिकतम 2MB)।",
+        "upload": "अपलोड करें",
+        "uploading": "अपलोड हो रहा है...",
+        "namePlaceholder": "जैसे, कार्डियोलॉजी",
+        "subPlaceholder": "जैसे, सीटी, एमआरआई",
+        "selectType": "प्रकार चुनें"
+      },
+      "dialog": {
+        "editTitle": "विभाग संपादित करें",
+        "addTitle": "विभाग जोड़ें",
+        "cancel": "रद्द करें",
+        "update": "अपडेट करें",
+        "add": "जोड़ें"
+      },
+      "validation": {
+        "typeRequired": "प्रकार आवश्यक है",
+        "nameRequired": "नाम आवश्यक है",
+        "duplicate": "यह विभाग संयोजन (प्रकार + नाम + उप) पहले से मौजूद है"
+      },
+      "error": {
+        "configMissing": "कॉन्फ़िगरेशन आईडी गायब है. कृपया रीफ्रेश करें.",
+        "idMissing": "विभाग आईडी गायब है.",
+        "deleteIdMissing": "हटा नहीं सकते: आईडी जानकारी गायब है.",
+        "emptyConfig": "कृपया कॉन्फ़िगरेशन बनाने से पहले कम से कम एक विभाग जोड़ें",
+        "createFailed": "विभाग बनाने में विफल",
+        "deleteFailed": "विभाग हटाने में विफल",
+        "duplicateFound": "डुप्लिकेट विभाग मिला.",
+        "invalidData": "अमान्य डेटा.",
+        "fetchFailed": "विभागों को प्राप्त करने में विफल",
+        "invalidImageType": "कृपया एक वैध छवि फ़ाइल चुनें",
+        "invalidImageSize": "छवि 2MB से कम होनी चाहिए",
+        "uploadNoKey": "अपलोड सफल रहा लेकिन छवि कुंजी नहीं मिली",
+        "imageUploadFailed": "विभाग छवि अपलोड करने में विफल"
+      },
+      "success": {
+        "create": "विभाग कॉन्फ़िगरेशन सफलतापूर्वक बनाया गया",
+        "update": "विभाग सफलतापूर्वक अपडेट किया गया",
+        "add": "विभाग सफलतापूर्वक जोड़ा गया",
+        "delete": "विभाग सफलतापूर्वक हटाया गया",
+        "imageUpload": "विभाग छवि सफलतापूर्वक अपलोड की गई"
+      },
+      "deleteModal": {
+        "title": "विभाग हटाएं",
+        "description": "क्या आप वाकई \"{{name}}\" को सूची से हटाना चाहते हैं?",
+        "warningCreate": " यह इसे लंबित निर्माण सूची से हटा देगा.",
+        "warningDelete": " यह कार्रवाई पूर्ववत नहीं की जा सकती.",
+        "confirm": "हटाएं"
+      }
+    },
+    "employeeManagement": {
+      "title": "कर्मचारी प्रबंधन",
+      "description": "कर्मचारी रिकॉर्ड, भूमिकाएँ और पहुंच प्रबंधित करें",
+      "totalEmployees": "कर्मचारी ({{total}})",
+      "create": "कर्मचारी बनाएं",
+      "searchPlaceholder": "नाम, ईमेल या कर्मचारी आईडी द्वारा खोजें...",
+      "loading": "कर्मचारी लोड हो रहे हैं...",
+      "notFound": "कोई कर्मचारी नहीं मिला। एक जोड़ने के लिए \"कर्मचारी बनाएं\" पर क्लिक करें।",
+      "updating": "अपडेट हो रहा है...",
+      "noFacilities": "कोई सुविधा नहीं",
+      "table": {
+        "employeeId": "कर्मचारी आईडी",
+        "name": "नाम",
+        "type": "प्रकार",
+        "departments": "विभाग",
+        "facilities": "सुविधाएं",
+        "status": "स्थिति",
+        "actions": "कार्य",
+        "admin": "व्यवस्थापक",
+        "active": "सक्रिय",
+        "inactive": "निष्क्रिय",
+        "na": "लागू नहीं"
+      },
+      "pagination": {
+        "showing": "{{total}} में से {{count}} कर्मचारी दिखाए जा रहे हैं",
+        "previous": "पिछला",
+        "next": "अगला",
+        "pageInfo": "पृष्ठ {{totalPages}} का {{page}}"
+      },
+      "deleteModal": {
+        "title": "कर्मचारी हटाएं",
+        "description": "क्या आप वाकई {{name}} को हटाना चाहते हैं? यह कार्रवाई पूर्ववत नहीं की जा सकती।",
+        "warning": "चेतावनी:",
+        "warningText": "यह इस कर्मचारी से जुड़े लिंक किए गए उपयोगकर्ता खाते को भी हटा देगा।",
+        "confirmPrompt": "पुष्टि करने के लिए कृपया कर्मचारी आईडी {{id}} टाइप करें।",
+        "enterIdPlaceholder": "कर्मचारी आईडी दर्ज करें",
+        "confirm": "कर्मचारी हटाएं",
+        "deleting": "हटाया जा रहा है..."
+      },
+      "messages": {
+        "deleteSuccess": "कर्मचारी सफलतापूर्वक हटाया गया",
+        "deleteError": "कर्मचारी हटाने में विफल",
+        "loadError": "कर्मचारी लोड करने में विफल"
+      },
+      "common": {
+        "cancel": "रद्द करें"
+      },
+      "form": {
+        "createTitle": "नया कर्मचारी बनाएं",
+        "createDescription": "सिस्टम में एक नया कर्मचारी जोड़ें",
+        "editTitle": "कर्मचारी संपादित करें",
+        "editDescription": "कर्मचारी जानकारी अपडेट करें",
+        "personalInfo": "व्यक्तिगत जानकारी",
+        "addressInfo": "पता जानकारी",
+        "professionalDetails": "व्यावसायिक विवरण",
+        "status": "स्थिति",
+        "photo": {
+          "upload": "अपलोड",
+          "maxSize": "अधिकतम 500KB"
+        },
+        "employeeId": {
+          "label": "कर्मचारी आईडी (वैकल्पिक)",
+          "placeholder": "स्वतः जनरेशन के लिए खाली छोड़ दें",
+          "description": "यदि खाली छोड़ दिया जाता है, तो एक आईडी स्वतः उत्पन्न होगी"
+        },
+        "firstName": "पहला नाम *",
+        "middleName": "मध्य नाम",
+        "lastName": "अंतिम नाम *",
+        "email": "ईमेल *",
+        "phone": "फ़ोन *",
+        "dob": "जन्म तिथि *",
+        "pickDob": "जन्म तिथि चुनें",
+        "joiningDate": "शामिल होने की तिथि *",
+        "pickJoiningDate": "शामिल होने की तिथि चुनें",
+        "address": "पता *",
+        "city": "शहर *",
+        "state": "राज्य *",
+        "country": "देश *",
+        "pinCode": "पिन कोड *",
+        "employeeType": {
+          "label": "कर्मचारी प्रकार *",
+          "placeholder": "कर्मचारी प्रकार चुनें"
+        },
+        "departments": {
+          "label": "विभाग",
+          "placeholder": "विभाग चुनें",
+          "search": "विभाग खोजें...",
+          "notFound": "कोई विभाग नहीं मिला।",
+          "selected": "{{count}} चयनित"
+        },
+        "qualification": {
+          "label": "योग्यता *",
+          "placeholder": "योग्यता टाइप करें (जैसे, MBBS, MD)",
+          "description": "पसंद के अनुसार अल्पविराम या रिक्त स्थान द्वारा अलग की गई योग्यताएं दर्ज करें।"
+        },
+        "experience": {
+          "label": "अनुभव *",
+          "years": "वर्ष",
+          "months": "महीने"
+        },
+        "activeStatus": {
+          "label": "सक्रिय स्थिति",
+          "description": "कर्मचारी पहुंच सक्षम या अक्षम करें"
+        },
+        "assignedFacilities": {
+          "label": "असाइन की गई सुविधाएं",
+          "description": "उन सुविधाओं का चयन करें जिन तक इस कर्मचारी की पहुंच होगी।"
+        },
+        "buttons": {
+          "creating": "बनाया जा रहा है...",
+          "create": "कर्मचारी बनाएं",
+          "updating": "अपडेट किया जा रहा है...",
+          "update": "कर्मचारी अपडेट करें"
+        },
+        "validation": {
+          "firstNameRequired": "पहला नाम आवश्यक है",
+          "lastNameRequired": "अंतिम नाम आवश्यक है",
+          "emailInvalid": "वैध ईमेल आवश्यक है",
+          "phoneInvalid": "वैध फ़ोन नंबर आवश्यक है",
+          "qualificationRequired": "योग्यता आवश्यक है",
+          "joiningDateRequired": "शामिल होने की तिथि आवश्यक है",
+          "dobRequired": "जन्म तिथि आवश्यक है",
+          "addressRequired": "पता आवश्यक है",
+          "countryRequired": "देश आवश्यक है",
+          "cityRequired": "शहर आवश्यक है",
+          "stateRequired": "राज्य आवश्यक है",
+          "pinCodeInvalid": "वैध पिन कोड आवश्यक है",
+          "experienceRequired": "अनुभव वर्ष आवश्यक है",
+          "facilitiesRequired": "कम से कम एक सुविधा चुनें",
+          "imageType": "कृपया एक छवि फ़ाइल अपलोड करें",
+          "imageSize": "छवि का आकार 500KB से कम होना चाहिए",
+          "facilitySelect": "कोई सुविधा नहीं चुनी गई। कृपया पहले एक सुविधा चुनें।",
+          "facilityDetails": "सुविधा विवरण नहीं मिला।",
+          "noChanges": "कोई परिवर्तन नहीं पाया गया",
+          "updateSuccess": "कर्मचारी सफलतापूर्वक अपडेट किया गया",
+          "createSuccess": "कर्मचारी सफलतापूर्वक बनाया गया",
+          "failUpdate": "कर्मचारी अपडेट करने में विफल",
+          "failCreate": "कर्मचारी बनाने में विफल",
+          "imageProcessError": "छवि संसाधित करने में विफल"
+        }
+      }
+    },
+    "payerManagement": {
+      "enums": {
+        "PayerType": {
+          "SELF_PAY": "स्वयं भुगतान",
+          "INSURANCE": "बीमा",
+          "TPA": "टीपीए",
+          "CORPORATE": "कॉर्पोरेट",
+          "GOVERNMENT": "सरकार",
+          "NGO": "एनजीओ"
+        },
+        "PayerCategory": {
+          "PRIVATE": "निजी",
+          "PUBLIC": "सार्वजनिक",
+          "GOVERNMENT": "सरकार",
+          "INTERNATIONAL": "अंतरराष्ट्रीय"
+        },
+        "ClaimSubmissionMode": {
+          "E-CLAIM": "ई-क्लेम",
+          "MANUAL": "मैनुअल",
+          "EDI": "ईडीआई",
+          "API": "एपीआई"
+        },
+        "RemittanceMode": {
+          "NEFT": "एनईएफटी",
+          "RTGS": "आरटीजीएस",
+          "CHEQUE": "चेक",
+          "CASH": "नकद",
+          "UPI": "यूपीआई",
+          "ONLINE": "ऑनलाइन"
+        }
+      },
+      "list": {
+        "title": "भुगतानकर्ता प्रबंधन",
+        "description": "बीमा भुगतानकर्ताओं और कॉर्पोरेट खातों का प्रबंधन करें",
+        "createButton": "भुगतानकर्ता बनाएं",
+        "cardTitle": "भुगतानकर्ता",
+        "foundCount": "{{count}} भुगतानकर्ता मिले",
+        "foundCount_plural": "{{count}} भुगतानकर्ता मिले",
+        "searchPlaceholder": "नाम, कोड, प्रकार या आईडी द्वारा खोजें...",
+        "filterButton": "फ़िल्टर",
+        "active": "सक्रिय",
+        "inactive": "निष्क्रिय",
+        "table": {
+          "default": "डिफ़ॉल्ट",
+          "payerId": "भुगतानकर्ता आईडी",
+          "payerCode": "भुगतानकर्ता कोड",
+          "payerName": "भुगतानकर्ता का नाम",
+          "type": "प्रकार",
+          "category": "श्रेणी",
+          "contact": "संपर्क",
+          "created": "बनाया गया",
+          "status": "स्थिति"
+        },
+        "noPayers": "कोई भुगतानकर्ता उपलब्ध नहीं है।",
+        "noPayersFound": "आपकी खोज से मेल खाने वाला कोई भुगतानकर्ता नहीं मिला।",
+        "messages": {
+          "defaultUpdated": "डिफ़ॉल्ट भुगतानकर्ता सफलतापूर्वक अपडेट किया गया",
+          "failedDefault": "डिफ़ॉल्ट भुगतानकर्ता सेट करने में विफल",
+          "failedLoad": "भुगतानकर्ता लोड करने में विफल"
+        }
+      },
+      "create": {
+        "createTitle": "भुगतानकर्ता बनाएं",
+        "createDescription": "सिस्टम में एक नया भुगतानकर्ता जोड़ें",
+        "editTitle": "भुगतानकर्ता संपादित करें",
+        "viewTitle": "भुगतानकर्ता देखें",
+        "editDescription": "भुगतानकर्ता जानकारी अपडेट करें",
+        "viewDescription": "भुगतानकर्ता जानकारी देख रहे हैं",
+        "editButton": "भुगतानकर्ता संपादित करें",
+        "validation": {
+          "nameRequired": "भुगतानकर्ता का नाम आवश्यक है",
+          "codeRequired": "भुगतानकर्ता कोड आवश्यक है",
+          "categoryInvalid": "अमान्य भुगतानकर्ता श्रेणी",
+          "submissionModeInvalid": "अमान्य दावा प्रस्तुति मोड",
+          "saveSuccess": "भुगतानकर्ता सफलतापूर्वक बनाया गया",
+          "updateSuccess": "भुगतानकर्ता सफलतापूर्वक अपडेट किया गया",
+          "fail": "भुगतानकर्ता को सहेजने में विफल",
+          "loadDetailsFail": "भुगतानकर्ता विवरण लोड करने में विफल",
+          "loadServicesFail": "सेवाएं लोड करने में विफल",
+          "requiredFields": "कृपया सभी अनिवार्य फ़ील्ड भरें",
+          "ruleUpdateSuccess": "सेवा नियम सफलतापूर्वक अपडेट किया गया",
+          "ruleCreateSuccess": "सेवा नियम सफलतापूर्वक बनाया गया",
+          "ruleActionFail": "सेवा नियम को {{action}} करने में विफल"
+        },
+        "tabs": {
+          "overview": "अवलोकन",
+          "serviceRules": "सेवा नियम"
+        },
+        "form": {
+          "payerName": "भुगतानकर्ता का नाम",
+          "payerCode": "भुगतानकर्ता कोड",
+          "payerType": "भुगतानकर्ता का प्रकार",
+          "category": "श्रेणी",
+          "operationalSettings": "परिचालन सेटिंग्स",
+          "supportsCashless": "कैशलेस समर्थन",
+          "supportsReimbursement": "प्रतिपूर्ति समर्थन",
+          "preauthRequired": "पूर्व-प्राधिकरण आवश्यक",
+          "financials": "दावे और वित्तीय",
+          "claimMode": "दावा प्रस्तुति मोड",
+          "ediId": "EDI भुगतानकर्ता आईडी",
+          "paymentTerms": "भुगतान की शर्तें (दिन)",
+          "remittanceMode": "प्रेषण मोड",
+          "clearinghouse": "क्लियरिंगहाउस आवश्यक",
+          "contactInfo": "संपर्क जानकारी",
+          "contactPhone": "संपर्क फ़ोन",
+          "contactEmail": "संपर्क ईमेल",
+          "notes": "टिप्पणियाँ",
+          "active": "सक्रिय भुगतानकर्ता",
+          "inactiveNote": "निष्क्रिय भुगतानकर्ताओं को नए पंजीकरण के लिए नहीं चुना जा सकता",
+          "upload": "अपलोड",
+          "readOnly": "केवल पढ़ने के लिए"
+        }
+      },
+      "serviceRules": {
+        "title": "सेवा नियम कॉन्फ़िगरेशन",
+        "description": "सेवाओं के लिए विशिष्ट स्वीकार्यता और भुगतान नियम प्रबंधित करें",
+        "addButton": "सेवा नियम जोड़ें",
+        "addFirst": "पहला नियम जोड़ें",
+        "noRules": "कोई सेवा नियम परिभाषित नहीं",
+        "noRulesDesc": "सेवाओं के लिए विशिष्ट कवरेज परिभाषित करने के लिए नियम बनाएं।",
+        "table": {
+          "code": "सेवा कोड",
+          "admissibility": "स्वीकार्यता",
+          "coverage": "कवरेज",
+          "preauth": "पूर्व-प्राधिकरण",
+          "effective": "इस तारीख से प्रभावी",
+          "status": "स्थिति",
+          "statusActive": "सक्रिय",
+          "statusInactive": "निष्क्रिय",
+          "preauthRequired": "आवश्यक",
+          "preauthNo": "नहीं"
+        },
+        "validation": {
+          "required": "कृपया सभी अनिवार्य फ़ील्ड भरें",
+          "updateSuccess": "सेवा नियम सफलतापूर्वक अपडेट किया गया",
+          "createSuccess": "सेवा नियम सफलतापूर्वक बनाया गया",
+          "fail": "सेवा नियम अपडेट/बनाने में विफल"
+        }
+      }
+    },
+    "tariffManagement": {
+      "list": {
+        "title": "टैरिफ प्रबंधन",
+        "description": "सेवा मूल्य और टैरिफ प्रबंधित करें",
+        "createButton": "टैरिफ बनाएं",
+        "cardTitle": "टैरिफ",
+        "cardDescription": "सभी उपलब्ध टैरिफ और सेवाओं की सूची",
+        "cardDesc": "सभी उपलब्ध टैरिफ और सेवाओं की सूची",
+        "searchPlaceholder": "टैरिफ खोजें...",
+        "filterButton": "फ़िल्टर",
+        "table": {
+          "code": "कोड",
+          "planName": "योजना का नाम",
+          "name": "योजना का नाम",
+          "type": "प्रकार",
+          "effectiveFrom": "इस तारीख से प्रभावी",
+          "effective": "इस तारीख से प्रभावी",
+          "priority": "प्राथमिकता",
+          "status": "स्थिति",
+          "actions": "क्रियाएँ"
+        },
+        "noTariffs": "कोई टैरिफ नहीं मिला",
+        "loadFail": "टैरिफ लोड करने में विफल"
+      },
+      "create": {
+        "createTitle": "टैरिफ बनाएं",
+        "viewTitle": "टैरिफ देखें",
+        "editTitle": "टैरिफ संपादित करें",
+        "manageDesc": "{{name}} के लिए टैरिफ विवरण प्रबंधित करें",
+        "editPlan": "योजना जानकारी संपादित करें",
+        "cancelEdit": "संपादन रद्द करें",
+        "updateOverview": "अवलोकन अपडेट करें",
+        "successUpdate": "टैरिफ सफलतापूर्वक अपडेट किया गया",
+        "successCreate": "टैरिफ सफलतापूर्वक बनाया गया",
+        "fail": "टैरिफ सहेजने में विफल",
+        "tabs": {
+          "overview": "अवलोकन",
+          "rates": "टैरिफ दरें (मूल्य)",
+          "rules": "टैरिफ नियम (नीतियां)"
+        },
+        "form": {
+          "planName": "योजना का नाम",
+          "planCode": "योजना कोड",
+          "payer": "भुगतानकर्ता",
+          "planType": "योजना का प्रकार",
+          "priority": "प्राथमिकता",
+          "roundingRule": "राउंडिंग नियम",
+          "taxInclusive": "टैक्स शामिल",
+          "effectiveFrom": "इस तारीख से प्रभावी",
+          "effectiveTo": "इस तारीख तक प्रभावी",
+          "active": "सक्रिय",
+          "notes": "टिप्पणियाँ",
+          "selectPayer": "भुगतानकर्ता चुनें",
+          "pickDate": "तारीख चुनें"
+        },
+        "rates": {
+          "title": "टैरिफ दरें (मूल्य)",
+          "description": "सेवाओं के लिए मूल्य कॉन्फ़िगर करें।",
+          "addButton": "मूल्य जोड़ें",
+          "noRates": "कोई दर नहीं मिली।",
+          "table": {
+            "services": "सेवाएं",
+            "price": "मूल्य",
+            "rateType": "दर का प्रकार",
+            "effective": "प्रभावी"
+          },
+          "dialog": {
+            "editTitle": "मूल्य संपादित करें",
+            "addTitle": "टैरिफ मूल्य जोड़ें",
+            "description": "इस टैरिफ के अंतर्गत सेवाओं के लिए मूल्य निर्धारण करें।",
+            "serviceSelection": "सेवा चयन",
+            "filterType": "प्रकार फ़िल्टर करें",
+            "allTypes": "सभी प्रकार",
+            "filterSubType": "उप-प्रकार फ़िल्टर करें",
+            "allSubTypes": "सभी उप-प्रकार",
+            "searchService": "सेवा खोजें...",
+            "rateType": "दर का प्रकार",
+            "basePrice": "आधार मूल्य",
+            "gst": "जीएसटी %",
+            "effectiveFrom": "इस तारीख से प्रभावी",
+            "notes": "टिप्पणियाँ",
+            "saveButton": "मूल्य सहेजें"
+          },
+          "validation": {
+            "required": "कृपया सुनिश्चित करें कि सेवा कोड और आधार मूल्य निर्धारित हैं",
+            "successUpdate": "मूल्य/दर अपडेट की गई",
+            "successCreate": "मूल्य/दर बनाई गई"
+          }
+        },
+        "rules": {
+          "title": "टैरिफ नियम (नीतियां)",
+          "description": "पालिसी नियम प्रबंधित करें (कवरेज, कटौती, राउंडिंग)।",
+          "addButton": "नियम जोड़ें",
+          "noRules": "कोई नीतियाँ नहीं मिलीं।",
+          "table": {
+            "ruleName": "नियम का नाम",
+            "type": "प्रकार",
+            "modifier": "संशोधक",
+            "priority": "प्राथमिकता",
+            "effective": "प्रभावी",
+            "status": "स्थिति"
+          },
+          "dialog": {
+            "addTitle": "नियम जोड़ें",
+            "editTitle": "नियम संपादित करें",
+            "description": "वित्तीय सीमाएं और नियम कॉन्फ़िगर करें।",
+            "ruleName": "नियम का नाम",
+            "ruleType": "नियम का प्रकार",
+            "modifierType": "संशोधक का प्रकार",
+            "value": "मान",
+            "priority": "प्राथमिकता",
+            "cumulative": "संचयी?",
+            "effectiveFrom": "इस तारीख से प्रभावी",
+            "effectiveTo": "इस तारीख तक प्रभावी",
+            "notes": "टिप्पणियाँ",
+            "saveButton": "नियम सहेजें"
+          },
+          "validation": {
+            "successUpdate": "नीति/नियम अपडेट किया गया",
+            "successCreate": "नीति/नियम बनाया गया"
+          }
+        }
+      }
+    },
+    "serviceOrders": {
+    "enums": {
+        "ServiceType": {
+            "PHARMACY": "फार्मेसी",
+            "LABORATORY": "प्रयोगशाला",
+            "RADIOLOGY": "रेडियोलॉजी",
+            "CONSULTATION": "परामर्श",
+            "PROCEDURE": "प्रक्रिया",
+            "SURGERY": "सर्जरी",
+            "INPATIENT_SERVICES": "इनपेशेंट सेवाएं",
+            "NURSING_SERVICES": "नर्सिंग सेवाएं",
+            "OPERATION_THEATRE": "ऑपरेशन थियेटर",
+            "ICU_SERVICES": "आईसीयू सेवाएं",
+            "EMERGENCY": "आपातकालीन",
+            "AMBULANCE": "एंबुलेंस",
+            "PHYSIOTHERAPY": "फिजियोथेरेपी",
+            "DIALYSIS": "डायलिसिस",
+            "IMMUNIZATION": "टीकाकरण",
+            "PACKAGES": "पैकेज",
+            "TELEMEDICINE": "टेलीमेडिसिन",
+            "DENTAL": "दंत चिकित्सा",
+            "OPHTHALMOLOGY": "नेत्र विज्ञान",
+            "MEDICAL_DEVICES": "मेडिकल डिवाइस",
+            "CONSUMABLES": "उपभोग्य सामग्री"
+        },
+        "ServiceSubType": {
+            "DRUG": "दवा",
+            "INJECTION": "इंजेक्शन",
+            "DRESSING": "ड्रेसिंग",
+            "CATHETERIZATION": "कैशेटराइजेशन",
+            "IV_LINE": "आईवी लाइन",
+            "CONSUMABLE": "उपभोग्य",
+            "BIOCHEMISTRY": "बायोकेमिस्ट्री",
+            "HEMATOLOGY": "हेमेटोलॉजी",
+            "MICROBIOLOGY": "माइक्रोबायोलॉजी",
+            "SEROLOGY": "सीरोलॉजी",
+            "HISTOPATHOLOGY": "हिस्टोपैथोलॉजी",
+            "CLINICAL_PATHOLOGY": "नैदानिक पैथोलॉजी",
+            "X_RAY": "एक्स-रे",
+            "CT_SCAN": "सीटी स्कैन",
+            "MRI": "एमआरआई",
+            "ULTRASOUND": "अल्ट्रासाउंड",
+            "MAMMOGRAPHY": "मैमोग्राफी",
+            "DOPPLER": "डॉपलर",
+            "NEW_CONSULTATION": "नई परामर्श",
+            "FOLLOW_UP_CONSULTATION": "फॉलो-अप परामर्श",
+            "TELECONSULTATION": "टेलीपरामर्श",
+            "SPECIALIST_CONSULTATION": "विशेषज्ञ परामर्श",
+            "EMERGENCY_CONSULTATION": "आपातकालीन परामर्श",
+            "VIDEO_CONSULTATION": "वीडियो परामर्श",
+            "SECOND_OPINION": "दूसरी राय",
+            "EYE_CONSULTATION": "नेत्र परामर्श",
+            "MINOR_PROCEDURE": "लघु प्रक्रिया",
+            "MAJOR_PROCEDURE": "प्रमुख प्रक्रिया",
+            "DAY_CARE_PROCEDURE": "डे केयर प्रक्रिया",
+            "ENDOSCOPY": "एंडोस्कोपी",
+            "EMERGENCY_PROCEDURE": "आपातकालीन प्रक्रिया",
+            "CRITICAL_CARE_PROCEDURES": "क्रिटिकल केयर प्रक्रियाएं",
+            "GENERAL_SURGERY": "सामान्य सर्जरी",
+            "ORTHOPEDIC_SURGERY": "हड्डी रोग सर्जरी",
+            "CARDIAC_SURGERY": "हृदय शल्य चिकित्सा",
+            "NEURO_SURGERY": "न्यूरो सर्जरी",
+            "ENT_SURGERY": "ईएनटी सर्जरी",
+            "GENERAL_WARD": "सामान्य वार्ड",
+            "SEMI_PRIVATE_ROOM": "अर्ध-निजी कमरा",
+            "PRIVATE_ROOM": "निजी कमरा",
+            "ICU_BED": "आईसीयू बिस्तर",
+            "NICU_PICU_BED": "एनआईसीयू/पीआईसीयू बिस्तर",
+            "OT_CHARGES": "ओटी शुल्क",
+            "ANESTHESIA_CHARGES": "एनेस्थीसिया शुल्क",
+            "EQUIPMENT_CHARGES": "उपकरण शुल्क",
+            "VENTILATOR_CHARGES": "वेंटिलेटर शुल्क",
+            "MONITOR_CHARGES": "मॉनिटर शुल्क",
+            "OBSERVATION_CHARGES": "निगरानी शुल्क",
+            "BASIC_LIFE_SUPPORT": "बेसिक लाइफ सपोर्ट",
+            "ADVANCED_LIFE_SUPPORT": "एडवांस्ड लाइफ सपोर्ट",
+            "PATIENT_TRANSFER": "रोगी स्थानांतरण",
+            "PHYSIOTHERAPY_SESSION": "फिजियोथेरेपी सत्र",
+            "REHABILITATION_PROGRAM": "पुनर्वास कार्यक्रम",
+            "HEMODIALYSIS": "हेमोडायलिसिस",
+            "PERITONEAL_DIALYSIS": "पेरिटोनियल डायलिसिस",
+            "CHILD_VACCINATION": "बच्चे का टीकाकरण",
+            "ADULT_VACCINATION": "व्यस्क टीकाकरण",
+            "HEALTH_CHECK_PACKAGE": "हेल्थ चेक पैकेज",
+            "SURGICAL_PACKAGE": "सर्जिकल पैकेज",
+            "CLEANING_AND_SCALING": "सफाई और स्केलिंग",
+            "ROOT_CANAL": "रूट कैनाल",
+            "EXTRACTION": "निष्कर्षण",
+            "IMPLANT": "प्रत्यारोपण"
+        }
+    },
+    "title": "सेवा आदेश",
+    "subtitle": "सेवा आदेश और अनुरोधों का प्रबंधन और ट्रैक करें",
+    "servicesList": "सेवाएं",
+    "addService": "सेवा जोड़ें",
+    "searchPlaceholder": "सेवा का नाम, कोड या विवरण द्वारा खोजें...",
+    "clearFilters": "फ़िल्टर साफ़ करें",
+    "serviceType": "सेवा प्रकार",
+    "allTypes": "सभी प्रकार",
+    "serviceSubType": "सेवा उप प्रकार",
+    "allSubTypes": "सभी उप प्रकार",
+    "selectTypeFirst": "पहले सेवा प्रकार चुनें",
+    "status": "स्थिति",
+    "allStatus": "सभी स्थितियां",
+    "active": "सक्रिय",
+    "inactive": "निष्क्रिय",
+    "loading": "सेवाएं लोड हो रही हैं...",
+    "loadingOptions": "लोड हो रहा है...",
+    "noServices": "कोई सेवाएं नहीं मिलीं।",
+    "adjustFilters": "अपने फ़िल्टर समायोजित करने का प्रयास करें।",
+    "clickToAdd": "एक बनाने के लिए \"सेवा जोड़ें\" पर क्लिक करें।",
+    "table": {
+      "code": "सेवा कोड",
+      "name": "सेवा का नाम",
+      "type": "प्रकार",
+      "subType": "उप प्रकार",
+      "department": "विभाग",
+      "price": "मूल्य",
+      "duration": "अवधि",
+      "status": "स्थिति",
+      "min": "मिनट"
+    },
+    "showing": "{{total}} सेवाओं में से {{start}} से {{end}} दिखा रहा है",
+    "details": {
+        "loading": "सेवा विवरण लोड हो रहे हैं...",
+        "failedToLoad": "सेवा लोड करने में विफल",
+        "loadErrorMsg": "सेवा विवरण लोड करने में कोई समस्या थी। कृपया अपना कनेक्शन जांचें और पुनः प्रयास करें।",
+        "backToServices": "सेवाओं पर वापस जाएं",
+        "tryAgain": "पुनः प्रयास करें",
+        "notFound": "सेवा नहीं मिली",
+        "notFoundMsg": "वह सेवा मौजूद नहीं है जिसे आप ढूंढ रहे हैं।",
+        "serviceCode": "सेवा कोड",
+        "editService": "सेवा संपादित करें",
+        "tabs": {
+            "details": "सेवा विवरण",
+            "pricing": "मूल्य निर्धारण और बिलिंग",
+            "clinical": "नैदानिक जानकारी"
+        },
+        "basicInfo": "मूल जानकारी",
+        "serviceName": "सेवा का नाम",
+        "description": "विवरण",
+        "careSetting": "देखभाल सेटिंग",
+        "operationalDetails": "परिचालन विवरण",
+        "appointmentRequired": "नियुक्ति आवश्यक",
+        "yes": "हाँ",
+        "no": "नहीं",
+        "codeSystem": "कोड सिस्टम",
+        "notSpecified": "निर्दिष्ट नहीं",
+        "minutes": "मिनट",
+        "pricingInfo": "मूल्य निर्धारण जानकारी",
+        "basePrice": "आधार मूल्य",
+        "currency": "मुद्रा",
+        "chargeType": "शुल्क प्रकार",
+        "unitOfMeasure": "माप की इकाई",
+        "taxCategory": "कर श्रेणी",
+        "payerAdmissibility": "भुगतानकर्ता स्वीकार्यता",
+        "pharmaceuticalInfo": "फार्मास्युटिकल जानकारी",
+        "doseForm": "खुराक फॉर्म",
+        "strength": "ताकत",
+        "routeOfAdmin": "प्रशासन का मार्ग",
+        "packSize": "पैक आकार",
+        "systemInfo": "सिस्टम जानकारी",
+        "createdAt": "बनाया गया",
+        "lastUpdated": "अंतिम अपडेट",
+        "serviceId": "सेवा आईडी",
+        "deletedStatus": "हटाने की स्थिति",
+        "deleted": "हटाया गया",
+        "notDeleted": "हटाया नहीं गया"
+    }
+  },
+  "auditLogs": {
+    "title": "ऑडिट लॉग्स",
+    "description": "सभी सिस्टम गतिविधियों और सुरक्षा घटनाओं को ट्रैक और मॉनिटर करें।",
+    "refresh": "ताज़ा करें",
+    "summary": {
+      "totalActions": "कुल कार्य",
+      "recordedInSystem": "सिस्टम में दर्ज",
+      "sensitiveEvents": "संवेदनशील घटनाएं",
+      "requiresAttention": "ध्यान देने योग्य",
+      "keyActivities": "मुख्य गतिविधियां",
+      "create": "बनाएं",
+      "update": "अपडेट",
+      "delete": "हटाएं"
+    },
+    "filters": {
+      "title": "फ़िल्टर",
+      "action": "कार्य",
+      "allActions": "सभी कार्य",
+      "module": "मॉड्यूल",
+      "allModules": "सभी मॉड्यूल",
+      "userLabel": "उपयोगकर्ता आईडी/नाम",
+      "searchUserPlaceholder": "उपयोगकर्ता खोजें...",
+      "sensitiveOnly": "केवल संवेदनशील",
+      "all": "सभी",
+      "yes": "हाँ",
+      "no": "नहीं",
+      "apply": "लागू करें",
+      "clear": "साफ़ करें"
+    },
+    "table": {
+      "timestamp": "समय मोहर",
+      "userRole": "उपयोगकर्ता / भूमिका",
+      "method": "तरीका",
+      "action": "कार्य",
+      "resourcePath": "संसाधन / पथ",
+      "view": "देखें",
+      "loading": "लॉग लोड हो रहे हैं...",
+      "noLogsFound": "मापदंड से मेल खाने वाले कोई लॉग नहीं मिले।"
+    },
+    "details": {
+      "title": "ऑडिट लॉग विवरण",
+      "transactionId": "लेनदेन आईडी",
+      "timestamp": "समय मोहर",
+      "userId": "उपयोगकर्ता आईडी",
+      "roles": "भूमिकाएं",
+      "facilityId": "सुविधा आईडी",
+      "method": "तरीका",
+      "action": "कार्य",
+      "module": "मॉड्यूल",
+      "ipAddress": "आईपी ​​पता",
+      "apiPath": "एपीआई पथ",
+      "userAgent": "उपयोगकर्ता एजेंट",
+      "sensitiveFlag": "इसे संवेदनशील ऑपरेशन के रूप में चिह्नित किया गया था।",
+      "changes": "परिवर्तन"
+    },
+    "pagination": {
+      "showing": "{{total}} में से {{start}} से {{end}} प्रविष्टियां दिखा रहा है"
+    },
+    "actions": {
+        "create": "बनाएं",
+        "update": "अपडेट",
+        "delete": "हटाएं",
+        "read": "पढ़ें",
+        "login": "लॉग इन",
+        "logout": "लॉग आउट"
+    }
+  }
+}

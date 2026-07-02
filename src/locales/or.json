@@ -1,0 +1,2479 @@
+{
+  "nav": {
+    "brand": "Squbix HMIS",
+    "dashboard": "ଡ୍ୟାସବୋର୍ଡ",
+    "signIn": "ସାଇନ୍ ଇନ୍",
+    "partner": "ଆମ ସହ ଯୋଡି ହୁଅନ୍ତୁ",
+    "enterApp": "ଆପ୍ ଖୋଲନ୍ତୁ"
+  },
+  "common": {
+    "hospitalManagementSystem": "ହସ୍ପିଟାଲ୍ ପରିଚାଳନା ସିଷ୍ଟମ୍",
+    "appName": "Squbix HMIS",
+    "back": "ବ୍ୟାକ୍",
+    "yes": "ହଁ",
+    "no": "ନା",
+    "active": "ସକ୍ରିୟ",
+    "inactive": "ନିଷ୍କ୍ରିୟ",
+    "loading": "ଲୋଡ୍ ହେଉଛି...",
+    "search": "ସନ୍ଧାନ କରନ୍ତୁ",
+    "refresh": "ରିଫ୍ରେସ",
+    "save": "ସଂରକ୍ଷଣ କରନ୍ତୁ",
+    "actions": "କାର୍ଯ୍ୟ",
+    "close": "ବନ୍ଦ କରନ୍ତୁ"
+  },
+  "hero": {
+    "readyBadge": "କ୍ଲିନିକାଲ୍ କାର୍ଯ୍ୟ ପାଇଁ ପ୍ରସ୍ତୁତ",
+    "titlePrefix": "ପରବର୍ତ୍ତୀ ପିଢୀର",
+    "titleSuffix": "AI ଚାଳିତ HMIS",
+    "description": "ଆମେ ଆଧୁନିକ କ୍ଲିନିକାଲ୍ ପରିବେଶ ପାଇଁ ଏକ ଶକ୍ତିଶାଳୀ, FHIR-ଅନୁପାଳନକାରୀ HMIS ପ୍ରୋଟୋଟାଇପ୍ ନିର୍ମାଣ କରୁଛୁ। ରୋଗୀ ସେବାର ଭବିଷ୍ୟତ ଗଠନରେ ଆମ ସହ ସହଭାଗୀ ହେବାକୁ ଆମେ ଅଗ୍ରଣୀ ସ୍ୱାସ୍ଥ୍ୟ ସେବା ଅନୁଷ୍ଠାନମାନଙ୍କୁ ଆମନ୍ତ୍ରଣ କରୁଛୁ।",
+    "ctaCollaborate": "ଚାଲନ୍ତୁ ସହଯୋଗ କରିବା",
+    "ctaDemo": "ଲାଇଭ୍ ଡେମୋ ଦେଖନ୍ତୁ",
+    "brochure": "ବ୍ରୋଚର",
+    "status": {
+      "prototype": "ପ୍ରୋଟୋଟାଇପ୍ ପର୍ଯ୍ୟାୟ",
+      "secure": "ସୁରକ୍ଷିତ ଏବଂ ଅନୁପାଳନକାରୀ",
+      "active": "ସକ୍ରିୟ ବିକାଶ"
+    },
+    "floating": {
+      "systemStatus": "ସିଷ୍ଟମ୍ ସ୍ଥିତି",
+      "prototypeValidated": "ପ୍ରୋଟୋଟାଇପ୍ ବୈଧ",
+      "earlyAccess": "ପ୍ରାରମ୍ଭିକ ପ୍ରବେଶ",
+      "openForPartners": "ସହଭାଗୀମାନଙ୍କ ପାଇଁ ଖୋଲା"
+    }
+  },
+  "features": {
+    "title_line1": "ଭବିଷ୍ୟତ ନିର୍ମାଣ",
+    "title_line2": "କ୍ଲିନିକାଲ୍ ଅପରେସନ୍ସ",
+    "description": "Squbix HMIS କାର୍ଯ୍ୟଦକ୍ଷତା, ସୁରକ୍ଷା ଏବଂ ସ୍କେଲିଂ ପାଇଁ ଇଞ୍ଜିନିୟରିଂ କରାଯାଇଛି। ବର୍ତ୍ତମାନ ପ୍ରୋଟୋଟାଇପ୍ ପର୍ଯ୍ୟାୟରେ ଥିବାବେଳେ, ଆମର ମୁଖ୍ୟ ମଡ୍ୟୁଲଗୁଡିକ ସମ୍ପୂର୍ଣ୍ଣ କାର୍ଯ୍ୟକ୍ଷମ ଅଟେ।",
+    "cards": {
+      "security": {
+        "title": "ଏଣ୍ଟରପ୍ରାଇଜ୍ ସୁରକ୍ଷା",
+        "description": "ରୋଗୀ ତଥ୍ୟ ସୁରକ୍ଷିତ ରଖିବା ପାଇଁ ବ୍ୟାଙ୍କ-ଗ୍ରେଡ୍ ଏନକ୍ରିପସନ୍, ଭୂମିକା-ଆଧାରିତ ଆକ୍ସେସ୍ ନିୟନ୍ତ୍ରଣ ଏବଂ ପୂର୍ଣ୍ଣ ନିୟାମକ ଅନୁପାଳନ।"
+      },
+      "multiFacility": {
+        "title": "ବହୁ-ସୁବିଧା ସମର୍ଥନ",
+        "description": "ଏକୀକୃତ ରୋଗୀ ରେକର୍ଡ ଏବଂ ବିଲିଂ ସହିତ ଗୋଟିଏ ଡ୍ୟାସବୋର୍ଡରୁ ଏକାଧିକ ଡାକ୍ତରଖାନା ଶାଖାକୁ ସହଜରେ ପରିଚାଳନା କରନ୍ତୁ।"
+      },
+      "documentation": {
+        "title": "ସ୍ମାର୍ଟ ଡକ୍ୟୁମେଣ୍ଟେସନ୍",
+        "description": "ପ୍ରଶାସନିକ ବୋଝକୁ ମୌଳିକ ଭାବରେ ହ୍ରାସ କରିବାକୁ AI-ଚାଳିତ କ୍ଲିନିକାଲ୍ ଡକ୍ୟୁମେଣ୍ଟେସନ୍ ଏବଂ ସ୍ୱୟଂଚାଳିତ ବିଲିଂ କାର୍ଯ୍ୟ‌ପ୍ରବାହ।"
+      },
+      "analytics": {
+        "title": "ରିୟଲ୍-ଟାଇମ୍ ଆନାଲିଟିକ୍ସ",
+        "description": "କଷ୍ଟମ୍ ରିପୋର୍ଟ ସହିତ ଡାକ୍ତରଖାନା କାର୍ଯ୍ୟଦକ୍ଷତା, ରୋଗୀ ପ୍ରବାହ ଏବଂ ଉତ୍ସ ବ୍ୟବହାର ବିଷୟରେ ତୁରନ୍ତ ସୂଚନା ପାଆନ୍ତୁ।"
+      },
+      "portal": {
+        "title": "ରୋଗୀ ପୋର୍ଟାଲ୍",
+        "description": "ରୋଗୀମାନଙ୍କୁ ସେଲ୍ଫ-ସିଡ୍ୟୁଲିଂ, ରେକର୍ଡକୁ ଆକ୍ସେସ୍ ଏବଂ ସିଧାସଳଖ ସେମାନଙ୍କ ଡିଭାଇସରୁ ସୁରକ୍ଷିତ ଯୋଗାଯୋଗ ଚ୍ୟାନେଲ ସହିତ ସଶକ୍ତ କରନ୍ତୁ।"
+      },
+      "fhir": {
+        "title": "FHIR R4 ଅନୁପାଳନକାରୀ",
+        "description": "ଅନ୍ୟ ସ୍ୱାସ୍ଥ୍ୟ ପ୍ରଣାଳୀ ଏବଂ ଉପକରଣଗୁଡ଼ିକ ସହିତ ନିରବଚ୍ଛିନ୍ନ ତଥ୍ୟ ବିନିମୟ ନିଶ୍ଚିତ କରିବାକୁ ଆଧୁନିକ ଇଣ୍ଟରଅପରେବିଲିଟି ମାନକ ଉପରେ ନିର୍ମିତ।"
+      }
+    }
+  },
+  "ai": {
+    "badge": "AI ଦ୍ୱାରା ଚାଳିତ",
+    "title": "ବୁଦ୍ଧିମାନ ସ୍ୱାସ୍ଥ୍ୟ ସେବା ସହାୟତା",
+    "description": "Squbix HMIS ଡାକ୍ତରମାନଙ୍କୁ ସାହାଯ୍ୟ କରିବା, ତ୍ରୁଟି ହ୍ରାସ କରିବା ଏବଂ ରୋଗୀଙ୍କ ସହଯୋଗକୁ ସରଳ କରିବା ପାଇଁ ଅତ୍ୟାଧୁନିକ AI କୁ ଏକୀକୃତ କରେ।",
+    "cards": {
+      "emr": {
+        "title": "କଥୋପକଥନ EMR",
+        "description": "ରୋଗୀର ନୋଟ୍ ସ୍ୱାଭାବିକ ଭାବରେ କୁହନ୍ତୁ। ଆମର ଭଏସ୍-ଟୁ-ଟେକ୍ସଟ୍ ଇଞ୍ଜିନ୍ ନେଭିଗେସନ୍ ଏବଂ କ୍ଲିନିକାଲ୍ ଡାଟା ତୁରନ୍ତ କ୍ୟାପଚର କରେ।"
+      },
+      "druvi": {
+        "title": "DruVI: DDI ଯାଞ୍ଚ",
+        "description": "ପ୍ରତିକୂଳ ଔଷଧ ଘଟଣାକୁ ରୋକିବା ପାଇଁ AI ଦ୍ୱାରା ଚାଳିତ ରିୟଲ୍-ଟାଇମ୍ ଔଷଧ-ଔଷଧ ପାରସ୍ପରିକ କ୍ରିୟା ଯାଞ୍ଚ।"
+      },
+      "booking": {
+        "title": "ସ୍ମାର୍ଟ ନିଯୁକ୍ତି ବୁକିଂ",
+        "description": "MCP-ଆଧାରିତ ଏଜେଣ୍ଟିକ ବୁକିଂ ସିଷ୍ଟମ ଯାହା ରୋଗୀର ଉଦ୍ଦେଶ୍ୟ ବୁଝେ ଏବଂ ସମୟ ବ୍ୟବହାରକୁ ଅପ୍ଟିମାଇଜ୍ କରେ।"
+      },
+      "dosage": {
+        "title": "ମାତ୍ରା ସୁପାରିଶ",
+        "description": "ସୁରକ୍ଷିତ ପ୍ରେସକ୍ରିପସନ୍ ନିଶ୍ଚିତ କରିବାକୁ ରୋଗୀର ଭାଇଟାଲ୍ସ, ବୟସ ଏବଂ ଇତିହାସ ଉପରେ ଆଧାରିତ ବୁଦ୍ଧିମାନ ଡୋଜ୍ ପରାମର୍ଶ।"
+      }
+    }
+  },
+  "contact": {
+    "title": "ଆମର ପ୍ରାରମ୍ଭିକ ଗ୍ରହଣକାରୀ କାର୍ଯ୍ୟକ୍ରମରେ ଯୋଗ ଦିଅନ୍ତୁ",
+    "description": "Squbix HMIS କୁ ପାଇଲଟ୍ କରିବା ପାଇଁ ଆମେ ସକ୍ରିୟ ଭାବରେ ସ୍ୱାସ୍ଥ୍ୟ ସେବା ଅନୁଷ୍ଠାନ ଖୋଜୁଛୁ। ଆପଣଙ୍କ ଆବଶ୍ୟକତା ପାଇଁ ସଠିକ୍ ସମାଧାନ ପ୍ରସ୍ତୁତ କରିବାରେ ଆମକୁ ସାହାଯ୍ୟ କରନ୍ତୁ ଏବଂ ସ୍ୱତନ୍ତ୍ର ପ୍ରାରମ୍ଭିକ ଆକ୍ସେସ୍ ଲାଭ ପାଆନ୍ତୁ।",
+    "support": "ସମର୍ଥନ ସହ ଯୋଗାଯୋଗ",
+    "website": "ୱେବସାଇଟ୍ ପରିଦର୍ଶନ କରନ୍ତୁ",
+    "getInTouch": "ସମ୍ପର୍କ କରନ୍ତୁ",
+    "office": {
+      "title": "ଆମ କାର୍ଯ୍ୟାଳୟ ପରିଦର୍ଶନ କରନ୍ତୁ",
+      "directions": "(ଦିଗ ନିର୍ଦ୍ଦେଶ ପାଇଁ କ୍ଲିକ୍ କରନ୍ତୁ)"
+    },
+    "email": {
+      "title": "ଆମକୁ ଇମେଲ୍ କରନ୍ତୁ"
+    },
+    "web": {
+      "title": "ୱେବସାଇଟ୍"
+    }
+  },
+  "footer": {
+    "rights": "© {{year}} Squbix Digital. ସର୍ବସ୍ୱତ୍ୱ ସଂରକ୍ଷିତ।",
+    "privacy": "ଗୋପନୀୟତା ନୀତି",
+    "terms": "ସେବା ସର୍ତ୍ତାବଳୀ",
+    "support": "ସମର୍ଥନ"
+  },
+  "layout": {
+    "myProfile": "ମୋର ପ୍ରୋଫାଇଲ୍",
+    "logOut": "ଲଗ୍ ଆଉଟ୍",
+    "role": "ଭୂମିକା",
+    "facility": "ସୁବିଧା",
+    "currentRole": "ବର୍ତ୍ତମାନର ଭୂମିକା"
+  },
+  "auth": {
+    "welcomeBack": "ପୁନର୍ବାର ସ୍ୱାଗତ",
+    "signInPrompt": "ଦୟାକରି ସାଇନ୍ ଇନ୍ କରିବାକୁ ଆପଣଙ୍କ ବିବରଣୀ ପ୍ରବେଶ କରନ୍ତୁ",
+    "emailLabel": "ଇମେଲ୍ ଠିକଣା",
+    "emailPlaceholder": "name@example.com",
+    "passwordLabel": "ପାସୱାର୍ଡ",
+    "forgotPassword": "ପାସୱାର୍ଡ ଭୁଲିଯାଇଛନ୍ତି?",
+    "passwordPlaceholder": "ଆପଣଙ୍କ ପାସୱାର୍ଡ ପ୍ରବେଶ କରନ୍ତୁ",
+    "signInButton": "ସାଇନ୍ ଇନ୍",
+    "signingIn": "ସାଇନ୍ ଇନ୍ ହେଉଛି...",
+    "backToHome": "ହୋମକୁ ଫେରନ୍ତୁ",
+    "backToSignIn": "ସାଇନ୍ ଇନ୍ କୁ ଫେରନ୍ତୁ",
+    "termsText": "ଜାରି ରଖିବା କ୍ଲିକ୍ କରି, ଆପଣ ଆମର",
+    "termsLink": "ସର୍ତ୍ତାବଳୀ",
+    "privacyLink": "ଗୋପନୀୟତା ନୀତି",
+    "carousel": {
+      "slide1": {
+        "title": "ଉନ୍ନତ ସ୍ୱାସ୍ଥ୍ୟ ସେବା ପରିଚାଳନା",
+        "description": "ଆମର ବ୍ୟାପକ ଏବଂ ସହଜ HMIS ପ୍ଲାଟଫର୍ମ ସହିତ ଡାକ୍ତରଖାନା କାର୍ଯ୍ୟର ସରଳୀକରଣ କରନ୍ତୁ।"
+      },
+      "slide2": {
+        "title": "ରୋଗୀ-କେନ୍ଦ୍ରିକ ଯତ୍ନ",
+        "description": "ନିରବଚ୍ଛିନ୍ନ ପଞ୍ଜୀକରଣ, ବିଲିଂ ଏବଂ ରେକର୍ଡ ପରିଚାଳନା ସହିତ ରୋଗୀ ଅନୁଭୂତି ବୃଦ୍ଧି କରନ୍ତୁ।"
+      },
+      "slide3": {
+        "title": "ସୁରକ୍ଷିତ ଏବଂ ଅନୁପାଳନକାରୀ",
+        "description": "ଏଣ୍ଟରପ୍ରାଇଜ୍-ଗ୍ରେଡ୍ ସୁରକ୍ଷା ନିଶ୍ଚିତ କରେ ଯେ ଆପଣଙ୍କର ମେଡିକାଲ୍ ଡାଟା ସୁରକ୍ଷିତ ଏବଂ ଅନୁପାଳନରେ ରହିବ।"
+      }
+    },
+    "resetPasswordTitle": "ପାସୱାର୍ଡ ରିସେଟ୍ କରନ୍ତୁ",
+    "forgotPasswordTitle": "ପାସୱାର୍ଡ ଭୁଲିଯାଇଛନ୍ତି?",
+    "forgotPasswordDescription": "ଆପଣଙ୍କ ଇମେଲ୍ ଠିକଣା ପ୍ରବେଶ କରନ୍ତୁ ଏବଂ ଆମେ ଆପଣଙ୍କ ପାସୱାର୍ଡ ରିସେଟ୍ କରିବାକୁ ଏକ OTP ପଠାଇବୁ |",
+    "resetPasswordDescription": "ଆପଣଙ୍କ ଇମେଲ୍ କୁ ପଠାଯାଇଥିବା OTP ଏବଂ ଆପଣଙ୍କର ନୂତନ ପାସୱାର୍ଡ ପ୍ରବେଶ କରନ୍ତୁ |",
+    "backToEmail": "ଇମେଲ୍ କୁ ଫେରନ୍ତୁ",
+    "backToLogin": "ଲଗଇନ୍ କୁ ଫେରନ୍ତୁ",
+    "enterOtp": "OTP ପ୍ରବେଶ କରନ୍ତୁ",
+    "otpPlaceholder": "6-ଅଙ୍କ ବିଶିଷ୍ଟ କୋଡ୍",
+    "newPassword": "ନୂତନ ପାସୱାର୍ଡ",
+    "min8Chars": "ସର୍ବନିମ୍ନ 8 ଅକ୍ଷର",
+    "confirmPassword": "ପାସୱାର୍ଡ ନିଶ୍ଚିତ କରନ୍ତୁ",
+    "reEnterPassword": "ପାସୱାର୍ଡ ପୁନଃ ପ୍ରବେଶ କରନ୍ତୁ",
+    "sendOtp": "OTP ପଠାନ୍ତୁ",
+    "sendingOtp": "OTP ପଠାଯାଉଛି...",
+    "resettingPassword": "ପାସୱାର୍ଡ ରିସେଟ୍ ହେଉଛି...",
+    "resendOtp": "OTP ପୁନଃ ପଠାନ୍ତୁ",
+    "resendOtpIn": "{{count}} ସେକେଣ୍ଡରେ OTP ପୁନଃ ପଠାନ୍ତୁ",
+    "messages": {
+        "otpSent": "OTP ସଫଳତାର ସହ ଆପଣଙ୍କ ଇମେଲ୍ କୁ ପଠାଯାଇଛି |",
+        "otpSentShort": "OTP ସଫଳତାର ସହ ପଠାଯାଇଛି",
+        "passwordResetSuccess": "ପାସୱାର୍ଡ ସଫଳତାର ସହ ରିସେଟ୍ ହୋଇଛି",
+        "passwordResetRedirect": "ପାସୱାର୍ଡ ସଫଳତାର ସହ ରିସେଟ୍ ହୋଇଛି! ଲଗଇନ୍ କୁ ପୁନଃ ନିର୍ଦ୍ଦେଶିତ କରାଯାଉଛି...",
+        "tooManyRequests": "ଅତ୍ୟଧିକ ଅନୁରୋଧ | ଦୟାକରି ପରେ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |",
+        "failedToSendOtp": "OTP ପଠାଇବାରେ ବିଫଳ",
+        "otpLength": "OTP ନିଶ୍ଚିତ ଭାବରେ 6 ଅଙ୍କ ହେବା ଆବଶ୍ୟକ",
+        "passwordLength": "ପାସୱାର୍ଡ ଅତିକମରେ 8 ଅକ୍ଷର ହେବା ଆବଶ୍ୟକ",
+        "passwordMismatch": "ପାସୱାର୍ଡ ମେଳ ଖାଉ ନାହିଁ",
+        "failedToReset": "ପାସୱାର୍ଡ ରିସେଟ୍ କରିବାରେ ବିଫଳ",
+        "invalidResetLink": "ଅବୈଧ କିମ୍ବା ମିଆଦ ପୂର୍ଣ୍ଣ ପାସୱାର୍ଡ ରିସେଟ୍ ଲିଙ୍କ୍"
+    },
+    "recoveryCarousel": {
+        "slide1": { "title": "ଆକାଉଣ୍ଟ୍ ପୁନରୁଦ୍ଧାର", "description": "ଆମର ମଲ୍ଟି-ଫ୍ୟାକ୍ଟର୍ ପ୍ରାମାଣିକିକରଣ ପ୍ରକ୍ରିୟା ସହିତ ଆପଣଙ୍କର ଆକ୍ସେସ୍ ସୁରକ୍ଷିତ ଭାବରେ ପୁନରୁଦ୍ଧାର କରନ୍ତୁ |" },
+        "slide2": { "title": "ସୁରକ୍ଷା ପ୍ରଥମେ", "description": "ଆମେ ଆପଣଙ୍କର ମେଡିକାଲ୍ ଡାଟାକୁ ଏଣ୍ଟରପ୍ରାଇଜ୍-ଗ୍ରେଡ୍ ସୁରକ୍ଷା ମାନକ ସହିତ ସୁରକ୍ଷିତ ରଖୁ |" },
+        "slide3": { "title": "ସର୍ବଦା ସଂଯୁକ୍ତ", "description": "ସବୁଠାରୁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ କାର୍ଯ୍ୟକୁ ଫେରନ୍ତୁ - ଉତ୍କୃଷ୍ଟ ରୋଗୀ ସେବା ପ୍ରଦାନ କରିବା |" }
+    }
+  },
+  "appointmentList": {
+    "title": "ନିଯୁକ୍ତି",
+    "subtitle": "ରୋଗୀ ନିଯୁକ୍ତି ଏବଂ କାର୍ଯ୍ୟସୂଚୀ ପରିଚାଳନା କରନ୍ତୁ",
+    "refresh": "ରିଫ୍ରେସ କରନ୍ତୁ",
+    "newAppointment": "ନୂତନ ନିଯୁକ୍ତି",
+    "searchLabel": "ସନ୍ଧାନ କରନ୍ତୁ",
+    "searchPlaceholder": "ରୋଗୀ, ଆଇଡି, ମୋବାଇଲ୍ ଖୋଜନ୍ତୁ ...",
+    "doctorLabel": "ଡାକ୍ତର",
+    "allDoctors": "ସମସ୍ତ ଡାକ୍ତର",
+    "dateRangeLabel": "ତାରିଖ ସୀମା",
+    "fromDate": "ଏହି ତାରିଖରୁ",
+    "toDate": "ଏହି ତାରିଖ ପର୍ଯ୍ୟନ୍ତ",
+    "resetToToday": "ଆଜି ପୁନଃ ସେଟ୍ କରନ୍ତୁ",
+    "loading": "ନିଯୁକ୍ତି ଲୋଡ୍ ହେଉଛି ...",
+    "noAppointments": "କୌଣସି ନିଯୁକ୍ତି ମିଳିଲା ନାହିଁ",
+    "noAppointmentsDesc": "ଆପଣଙ୍କର ଫିଲ୍ଟର୍ କିମ୍ବା ତାରିଖ ସୀମା ଆଡଜଷ୍ଟ କରିବାକୁ ଚେଷ୍ଟା କରନ୍ତୁ",
+    "table": {
+      "dateTime": "ତାରିଖ ଏବଂ ସମୟ",
+      "patientDetails": "ରୋଗୀ ବିବରଣୀ",
+      "doctor": "ଡାକ୍ତର",
+      "facility": "ସୁବିଧା",
+      "status": "ସ୍ଥିତି",
+      "billStatus": "ବିଲ୍ ସ୍ଥିତି",
+      "actions": "କାର୍ଯ୍ୟ"
+    },
+    "createBill": "ବିଲ୍ ତିଆରି କରନ୍ତୁ",
+    "actions": {
+      "viewProfile": "ରୋଗୀ ପ୍ରୋଫାଇଲ୍ ଦେଖନ୍ତୁ",
+      "cancelAppointment": "ନିଯୁକ୍ତି ବାତିଲ କରନ୍ତୁ",
+      "reschedule": "ପୁନଃନିର୍ଦ୍ଧାରଣ କରନ୍ତୁ",
+      "registerPatient": "ରୋଗୀ ପଞ୍ଜୀକରଣ କରନ୍ତୁ",
+      "checkIn": "ଚେକ୍ ଇନ୍",
+      "cancelCheckIn": "ଚେକ୍ ଇନ୍ ବାତିଲ କରନ୍ତୁ",
+      "collectVitals": "ଭାଇଟାଲ୍ ସଂଗ୍ରହ କରନ୍ତୁ",
+      "viewBill": "ବିଲ୍ ଦେଖନ୍ତୁ"
+    }
+  },
+  "patientRegistration": {
+    "generating": "ଜେନେରେଟ୍ ହେଉଛି...",
+    "title": "ରୋଗୀ ପଞ୍ଜୀକରଣ",
+    "search": {
+      "placeholder": "ଆଇଡି, ନାମ କିମ୍ବା ଫୋନ୍ ଦ୍ୱାରା ରୋଗୀ ଖୋଜନ୍ତୁ...",
+      "searching": "ଖୋଜୁଛି...",
+      "loadingMore": "ଅଧିକ ଲୋଡ୍ ହେଉଛି...",
+      "updatingResults": "ଫଳାଫଳ ଅପଡେଟ୍ ହେଉଛି...",
+      "notFound": "ରୋଗୀ ମିଳିଲା ନାହିଁ",
+      "uhid": "UHID"
+    },
+    "actions": {
+      "bookAppointment": "ନିଯୁକ୍ତି ବୁକ୍ କରନ୍ତୁ",
+      "printCard": "କାର୍ଡ ପ୍ରିଣ୍ଟ କରନ୍ତୁ",
+      "printDetails": "ବିବରଣୀ ପ୍ରିଣ୍ଟ କରନ୍ତୁ",
+      "billing": "ବିଲିଂ କୁ ଯାଆନ୍ତୁ",
+      "registerNew": "ନୂତନ ରୋଗୀ ପଞ୍ଜୀକରଣ କରନ୍ତୁ",
+      "edit": "ସମ୍ପାଦନ କରନ୍ତୁ",
+      "update": "ରୋଗୀ ଅପଡେଟ୍ କରନ୍ତୁ",
+      "register": "ରୋଗୀ ପଞ୍ଜୀକରଣ କରନ୍ତୁ",
+      "cancel": "ବାତିଲ କରନ୍ତୁ",
+      "processing": "ଫଟୋ ପ୍ରକ୍ରିୟାକରଣ ଚାଲିଛି...",
+      "updating": "ଅପଡେଟ୍ ହେଉଛି...",
+      "registering": "ପଞ୍ଜୀକରଣ ହେଉଛି...",
+      "new": "ନୂତନ",
+      "initializing": "ପଞ୍ଜୀକରଣ ଆରମ୍ଭ ହେଉଛି...",
+      "loadingDoctors": "ଡାକ୍ତରଙ୍କ ତାଲିକା ଅଣାଯାଉଛି",
+      "loadingPayers": "ଦେୟକାରୀ ସୂଚନା ଅଣାଯାଉଛି",
+      "loadingPatient": "ରୋଗୀ ବିବରଣୀ ଲୋଡ୍ ହେଉଛି",
+      "loadingPhoto": "ରୋଗୀ ଫଟୋ ଲୋଡ୍ ହେଉଛି"
+    },
+    "success": {
+      "updatedTitle": "ରୋଗୀ ବିବରଣୀ ଅପଡେଟ୍ ହୋଇଛି",
+      "registeredTitle": "ପଞ୍ଜୀକରଣ ସଫଳ ହେଲା",
+      "updatedMessage": "ବିବରଣୀ ସଫଳତାର ସହ ଅପଡେଟ୍ ହୋଇଛି",
+      "registeredMessage": "ସଫଳତାର ସହ ପଞ୍ଜୀକୃତ ହୋଇଛି"
+    },
+    "form": {
+      "personalInformation": "ବ୍ୟକ୍ତିଗତ ସୂଚନା",
+      "contactInformation": "ଯୋଗାଯୋଗ ସୂଚନା",
+      "addressInformation": "ଠିକଣା ସୂଚନା",
+      "otherInformation": "ଅନ୍ୟାନ୍ୟ ସୂଚନା",
+      "insuranceInformation": "ବୀମା ସୂଚନା",
+      "emergencyContact": "ଜରୁରୀକାଳୀନ ଯୋଗାଯୋଗ",
+      "familyInformation": "ପାରିବାରିକ ସୂଚନା",
+      "documents": "ଦଲିଲ ଏବଂ ପରିଚୟ",
+      "uhid": "UHID",
+      "name": "ନାମ",
+      "salutation": "ସମ୍ବୋଧନ",
+      "firstName": "ପ୍ରଥମ ନାମ",
+      "middleName": "ମଧ୍ୟମ ନାମ",
+      "lastName": "ଶେଷ ନାମ",
+      "gender": "ଲିଙ୍ଗ",
+      "dob": "ଜନ୍ମ ତାରିଖ",
+      "pickDate": "ଜନ୍ମ ତାରିଖ ବାଛନ୍ତୁ",
+      "age": "ବୟସ",
+      "maritalStatus": "ବୈବାହିକ ସ୍ଥିତି",
+      "bloodGroup": "ରକ୍ତ ଗୋଷ୍ଠୀ",
+      "phone": "ଫୋନ୍ ନମ୍ବର",
+      "email": "ଇମେଲ୍ ଠିକଣା",
+      "address": "ଠିକଣା ଧାଡି",
+      "enterCity": "ସହର ପ୍ରବେଶ କରନ୍ତୁ",
+      "city": "ସହର",
+      "state": "ରାଜ୍ୟ",
+      "postalCode": "ପିନ୍ କୋଡ୍",
+      "country": "ଦେଶ",
+      "primaryDoctor": "ପ୍ରାଥମିକ ଡାକ୍ତର",
+      "referringDoctor": "ରେଫର୍ କରୁଥିବା ଡାକ୍ତର",
+      "payerType": "ଦେୟକାରୀ ପ୍ରକାର",
+      "selectPayerType": "ଦେୟକାରୀ ପ୍ରକାର ବାଛନ୍ତୁ",
+      "payer": "ଦେୟକାରୀ / TPA",
+      "selectPayer": "ଦେୟକାରୀ ବାଛନ୍ତୁ",
+      "policyNumber": "ପଲିସି ନମ୍ବର",
+      "groupNumber": "ଗ୍ରୁପ୍ ନମ୍ବର",
+      "expiryDate": "ମିଆଦ ପୂର୍ଣ୍ଣ ତାରିଖ",
+      "pickExpiryDate": "ମିଆଦ ପୂର୍ଣ୍ଣ ତାରିଖ ବାଛନ୍ତୁ",
+      "contactName": "ଯୋଗାଯୋଗ ନାମ",
+      "contactPersonName": "ଯୋଗାଯୋଗ ବ୍ୟକ୍ତିଙ୍କ ନାମ",
+      "searchProofType": "ପ୍ରଥମେ ପ୍ରମାଣ ପ୍ରକାର ଖୋଜନ୍ତୁ",
+      "selectID": "ଆଇଡି ବାଛନ୍ତୁ",
+      "contactPhone": "ଯୋଗାଯୋଗ ଫୋନ୍",
+      "emergencyPhone": "ଜରୁରୀକାଳୀନ ଫୋନ୍",
+      "parentName": "ପିତା/ମାତାଙ୍କ ନାମ",
+      "spouseName": "ସ୍ୱାମୀ/ସ୍ତ୍ରୀଙ୍କ ନାମ",
+      "identityProof": "ପରିଚୟ ପ୍ରମାଣ",
+      "addIdentityProof": "ପରିଚୟ ପ୍ରମାଣ ଯୋଡନ୍ତୁ",
+      "proofType": "ପ୍ରମାଣ ପ୍ରକାର",
+      "idDocument": "ଆଇଡି ଦଲିଲ",
+      "idNumber": "ଆଇଡି ନମ୍ବର",
+      "upload": "ଅପଲୋଡ୍ କରନ୍ତୁ",
+      "verified": "ଯାଞ୍ଚ ହୋଇଛି",
+      "fileAttachments": "ଫାଇଲ୍ ସଂଲଗ୍ନକ",
+      "uploadFiles": "ଫାଇଲ୍ ଅପଲୋଡ୍ କରନ୍ତୁ",
+      "dragDrop": "ଫାଇଲଗୁଡିକ ଏଠାରେ ଟାଣନ୍ତୁ ଏବଂ ଛାଡନ୍ତୁ, କିମ୍ବା ବାଛିବା ପାଇଁ କ୍ଲିକ୍ କରନ୍ତୁ",
+      "maxSize": "ଫାଇଲ୍ ପ୍ରତି ସର୍ବାଧିକ 5MB",
+      "select": "ବାଛନ୍ତୁ",
+      "selectGender": "ଲିଙ୍ଗ ବାଛନ୍ତୁ",
+      "selectStatus": "ସ୍ଥିତି ବାଛନ୍ତୁ",
+      "selectBloodGroup": "ରକ୍ତ ଗୋଷ୍ଠୀ ବାଛନ୍ତୁ",
+      "selectDoctor": "ଡାକ୍ତର ବାଛନ୍ତୁ",
+      "chooseFiles": "ଫାଇଲ୍ ବାଛନ୍ତୁ",
+      "searchDoctor": "ଡାକ୍ତର ଖୋଜନ୍ତୁ...",
+      "noDoctorFound": "କୌଣସି ଡାକ୍ତର ମିଳିଲା ନାହିଁ",
+      "compressing": "କମ୍ପ୍ରେସ ହେଉଛି...",
+      "years": "ବର୍ଷ",
+      "months": "ମାସ",
+      "days": "ଦିନ"
+    },
+    "pdf": {
+      "title": "ରୋଗୀ ପଞ୍ଜୀକରଣ",
+      "subtitle": "ପଞ୍ଜୀକରଣ ବିବରଣୀ ପୂରଣ କରନ୍ତୁ"
+    },
+    "messages": {
+        "required": "ଆବଶ୍ୟକ",
+        "salutationRequired": "ସମ୍ବୋଧନ ଆବଶ୍ୟକ",
+        "firstNameRequired": "ପ୍ରଥମ ନାମ ଆବଶ୍ୟକ",
+        "lastNameRequired": "ଶେଷ ନାମ ଆବଶ୍ୟକ",
+        "genderRequired": "ଦୟାକରି ଲିଙ୍ଗ ବାଛନ୍ତୁ"
+    },
+    "validation": {
+        "required": "ଆବଶ୍ୟକ",
+        "salutationRequired": "ସମ୍ବୋଧନ ଆବଶ୍ୟକ",
+        "firstNameRequired": "ପ୍ରଥମ ନାମ ଆବଶ୍ୟକ",
+        "lastNameRequired": "ଶେଷ ନାମ ଆବଶ୍ୟକ",
+        "genderRequired": "ଦୟାକରି ଲିଙ୍ଗ ବାଛନ୍ତୁ",
+        "dobRequired": "ଜନ୍ମ ତାରିଖ ଆବଶ୍ୟକ",
+        "dobFuture": "ଜନ୍ମ ତାରିଖ ଭବିଷ୍ୟତରେ ହୋଇପାରିବ ନାହିଁ",
+        "ageNegative": "ବୟସ ନକାରାତ୍ମକ ହୋଇପାରିବ ନାହିଁ",
+        "phoneInvalid": "ବୈଧ ଫୋନ୍ ନମ୍ବର ଆବଶ୍ୟକ",
+        "facilityRequired": "ସୁବିଧା ଆବଶ୍ୟକ",
+        "addressRequired": "ଠିକଣା ଆବଶ୍ୟକ",
+        "cityRequired": "ସହର ଆବଶ୍ୟକ",
+        "stateRequired": "ରାଜ୍ୟ ଆବଶ୍ୟକ",
+        "postalCodeRequired": "ପିନ୍ କୋଡ୍ ଆବଶ୍ୟକ",
+        "countryRequired": "ଦେଶ ଆବଶ୍ୟକ",
+        "proofTypeRequired": "ପ୍ରମାଣ ପ୍ରକାର ଆବଶ୍ୟକ",
+        "idDocumentRequired": "ଆଇଡି ଦଲିଲ ଆବଶ୍ୟକ",
+        "idNumberRequired": "ଆଇଡି ନମ୍ବର ଆବଶ୍ୟକ"
+    }
+  },
+  "appointment": {
+    "title": "ନୂତନ ନିଯୁକ୍ତି ସୃଷ୍ଟି କରନ୍ତୁ",
+    "description": "ରୋଗୀ ପାଇଁ ଏକ ନୂତନ ନିଯୁକ୍ତି ନିର୍ଦ୍ଧାରଣ କରନ୍ତୁ",
+    "details": "ନିଯୁକ୍ତି ବିବରଣୀ",
+    "detailsDesc": "ସ୍ଲଟ୍ ବୁକ୍ କରିବାକୁ ଆବଶ୍ୟକ ତଥ୍ୟ ପୂରଣ କରନ୍ତୁ |",
+    "encounterType": "ସାକ୍ଷାତକାର ପ୍ରକାର",
+    "mode": "ମୋଡ୍",
+    "payer": "ଦେୟକାରୀ / ବୀମା",
+    "selectPayer": "ଦେୟକାରୀ ଚୟନ କରନ୍ତୁ",
+    "patientInfo": "ରୋଗୀ ସୂଚନା",
+    "new": "ନୂତନ",
+    "existing": "ବିଦ୍ୟମାନ",
+    "searchPlaceholder": "ରୋଗୀକୁ ନାମ, ଆଇଡି କିମ୍ବା ଫୋନ୍ ଦ୍ୱାରା ଖୋଜନ୍ତୁ...",
+    "typeToSearch": "ଖୋଜିବାକୁ ଟାଇପ୍ କରନ୍ତୁ...",
+    "searching": "ଖୋଜୁଛି...",
+    "noPatientsFound": "କୌଣସି ରୋଗୀ ମିଳିଲା ନାହିଁ |",
+    "fullName": "ପୁରା ନାମ",
+    "salutation": "ସମ୍ବୋଧନ",
+    "firstName": "ପ୍ରଥମ ନାମ",
+    "middleName": "ମଧ୍ୟମ ନାମ",
+    "lastName": "ଶେଷ ନାମ",
+    "gender": "ଲିଙ୍ଗ",
+    "dob": "ଜନ୍ମ ତାରିଖ",
+    "age": "ବୟସ",
+    "phone": "ଫୋନ୍ ନମ୍ବର",
+    "selectGender": "ଲିଙ୍ଗ ଚୟନ କରନ୍ତୁ",
+    "pickDate": "ତାରିଖ ଚୟନ କରନ୍ତୁ",
+    "department": "ବିଭାଗ",
+    "filterDepartment": "ବିଭାଗ ଦ୍ୱାରା ଫିଲ୍ଟର୍ କରନ୍ତୁ",
+    "allDepartments": "ସମସ୍ତ ବିଭାଗ",
+    "selectDoctor": "ଡାକ୍ତର ଚୟନ କରନ୍ତୁ",
+    "searchDoctor": "ଡାକ୍ତର ଖୋଜନ୍ତୁ...",
+    "date": "ନିଯୁକ୍ତି ତାରିଖ",
+    "slots": "ଉପଲବ୍ଧ ସ୍ଲଟ୍",
+    "noSlots": "ଏହି ତାରିଖ ପାଇଁ କୌଣସି ସ୍ଲଟ୍ ଉପଲବ୍ଧ ନାହିଁ |",
+    "selectDateMsg": "ଉପଲବ୍ଧ ସ୍ଲଟ୍ ଦେଖିବାକୁ ଦୟାକରି ଏକ ତାରିଖ ଚୟନ କରନ୍ତୁ |",
+    "book": "ନିଯୁକ୍ତି ବୁକ୍ କରନ୍ତୁ",
+    "processing": "ପ୍ରକ୍ରିୟାକରଣ ଚାଲିଛି...",
+    "success": "ନିଯୁକ୍ତି ସଫଳତାର ସହ ସୃଷ୍ଟି ହେଲା",
+    "error": "ନିଯୁକ୍ତି ସୃଷ୍ଟି କରିବାରେ ବିଫଳ",
+    "selectDoctorError": "ଦୟାକରି ଜଣେ ଡାକ୍ତର ଚୟନ କରନ୍ତୁ",
+    "selectDateError": "ଦୟାକରି ଏକ ତାରିଖ ଚୟନ କରନ୍ତୁ",
+    "selectSlotError": "ଦୟାକରି ଏକ ସମୟ ସ୍ଲଟ୍ ଚୟନ କରନ୍ତୁ",
+    "selectPatientError": "ଦୟାକରି ଜଣେ ରୋଗୀ ଚୟନ କରନ୍ତୁ",
+    "regular": "ନିୟମିତ",
+    "walkIn": "ୱାକ-ଇନ୍",
+    "freeFollowUp": "ମାଗଣା ଅନୁସରଣ",
+    "paidFollowUp": "ଦେୟଯୁକ୍ତ ଅନୁସରଣ",
+    "followUp": "ଫଲୋ-ଅପ୍",
+    "appointmentHistory": "ନିଯୁକ୍ତି ଇତିହାସ",
+    "upcoming": "ଆଗାମୀ",
+    "past": "ଅତୀତ",
+    "noUpcomingApps": "କୌଣସି ଆଗାମୀ ନିଯୁକ୍ତି ନାହିଁ |",
+    "noPastApps": "କୌଣସି ଅତୀତ ନିଯୁକ୍ତି ନାହିଁ |",
+    "selectPatientHistory": "ନିଯୁକ୍ତି ଇତିହାସ ଦେଖିବା ପାଇଁ ଏକ ବିଦ୍ୟମାନ ରୋଗୀ ଚୟନ କରନ୍ତୁ |",
+    "slotBooked": "ସ୍ଲଟ୍ ପୂର୍ବରୁ ବୁକ୍ ହୋଇସାରିଛି | ଦୟାକରି ଅନ୍ୟ ଏକ ସ୍ଲଟ୍ ବାଛନ୍ତୁ |",
+    "appointmentExists": "ଏହି ତାରିଖ ପାଇଁ ଏହି ରୋଗୀ ପାଇଁ ଏକ ନିଯୁକ୍ତି ପୂର୍ବରୁ ଅଛି |",
+    "timeSlot": "ସମୟ ସ୍ଲଟ୍",
+    "selectTimeSlot": "ସମୟ ସ୍ଲଟ୍ ଚୟନ କରନ୍ତୁ",
+    "available": "ଉପଲବ୍ଧ",
+    "partiallyBooked": "ଆଂଶିକ ବୁକ୍ ହୋଇଛି",
+    "booked": "ବୁକ୍ ହୋଇଛି",
+    "expiredBlocked": "ସମାପ୍ତ/ଅବରୋଧିତ",
+    "loadingSlots": "ସ୍ଲଟ୍ ଲୋଡ୍ ହେଉଛି...",
+    "noSlotsDate": "ଏହି ତାରିଖ ପାଇଁ କୌଣସି ସ୍ଲଟ୍ ଉପଲବ୍ଧ ନାହିଁ |",
+    "morning": "ସକାଳ",
+    "afternoon": "ଅପରାହ୍ନ",
+    "evening": "ସନ୍ଧ୍ୟା",
+    "all": "ସମସ୍ତ",
+    "noSlotsFilter": "{{filter}} ସମୟ ପାଇଁ କୌଣସି ସ୍ଲଟ୍ ଉପଲବ୍ଧ ନାହିଁ |",
+    "selectTitle": "ଶୀର୍ଷକ ଚୟନ କରନ୍ତୁ",
+    "status": {
+      "NOSHOW": "ଅନୁପସ୍ଥିତ",
+      "CANCELLED": "ବାତିଲ ହୋଇଛି",
+      "BOOKED": "ବୁକ୍ କରାଯାଇଛି",
+      "CHECKED_IN": "ଚେକ୍ ଇନ୍ ହୋଇଛି",
+      "CONFIRMED": "ନିଶ୍ଚିତ ହୋଇଛି",
+      "COMPLETED": "ସମାପ୍ତ ହୋଇଛି",
+      "REGULAR": "ନିୟମିତ",
+      "FREE_FOLLOW_UP": "ମାଗଣା ଫଲୋ-ଅପ୍",
+      "PAID_FOLLOW_UP": "ଦେୟଯୁକ୍ତ ଫଲୋ-ଅପ୍",
+      "FOLLOW_UP": "ଫଲୋ-ଅପ୍",
+      "WALK_IN": "ୱାକ୍-ଇନ୍",
+      "APPOINTMENT": "ନିଯୁକ୍ତି"
+    },
+    "billStatus": {
+      "DRAFT": "ଡ୍ରାଫ୍ଟ",
+      "PAID": "ଦେୟ ହୋଇଛି"
+    }
+  },
+  "dashboard": {
+    "title": "ଆନାଲିଟିକ୍ସ ଡ୍ୟାସବୋର୍ଡ",
+    "level": "ସ୍ତର",
+    "updated": "ଅପଡେଟ୍ ହୋଇଛି",
+    "justNow": "ବର୍ତ୍ତମାନ",
+    "refresh": "ରିଫ୍ରେସ କରନ୍ତୁ",
+    "customize": "କଷ୍ଟୋମାଇଜ୍ କରନ୍ତୁ",
+    "emptyState": {
+      "title": "ଆପଣଙ୍କର ଡ୍ୟାସବୋର୍ଡ ଖାଲି ଅଛି",
+      "description": "ଆପଣଙ୍କର ସୁବିଧା ତଥ୍ୟ ଏବଂ ରୋଗୀ ମେଟ୍ରିକ୍ସ ଦେଖିବା ପାଇଁ କିଛି କାର୍ଡ ଯୋଡି ଆରମ୍ଭ କରନ୍ତୁ |",
+      "button": "ପ୍ରଥମ କାର୍ଡ ଯୋଡନ୍ତୁ"
+    },
+    "error": {
+      "title": "ଡ୍ୟାସବୋର୍ଡ ଲୋଡ୍ କରିବାରେ ଅସମର୍ଥ",
+      "defaultMessage": "ଡ୍ୟାସବୋର୍ଡ ମିଳିଲା ନାହିଁ",
+      "toastFail": "ଡ୍ୟାସବୋର୍ଡ ଲୋଡ୍ କରିବାରେ ବିଫଳ",
+      "tryAgain": "ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ",
+      "configure": "ବିନ୍ୟାସ କରନ୍ତୁ"
+    },
+    "cardTypes": {
+      "count": "ସମୁଦାୟ ଗଣନା",
+      "today": "ଆଜି",
+      "thisWeek": "ଏହି ସପ୍ତାହ",
+      "thisMonth": "ଏହି ମାସ",
+      "totalAppointments": "ସମୁଦାୟ ନିଯୁକ୍ତି",
+      "tenantTotal": "ଟେନାଣ୍ଟ ସମୁଦାୟ",
+      "genderDistribution": "ଲିଙ୍ଗ ବଣ୍ଟନ",
+      "monthlyTrend": "ମାସିକ ଧାରା",
+      "weeklyTrend": "ସାପ୍ତାହିକ ଧାରା",
+      "dailyTrend": "ଦୈନିକ ଧାରା",
+      "recentRegistrations": "ସାମ୍ପ୍ରତିକ ପଞ୍ଜୀକରଣ",
+      "total-patients-by-facility": "ସୁବିଧା ଅନୁଯାୟୀ ସମୁଦାୟ ରୋଗୀ",
+      "total-appointments-scheduled": "ସମୁଦାୟ ନିର୍ଧାରିତ ନିଯୁକ୍ତି",
+      "appointments-scheduled-today": "ଆଜି ପାଇଁ ନିର୍ଧାରିତ ନିଯୁକ୍ତି",
+      "appointments-scheduled-this-week": "ଏହି ସପ୍ତାହ ପାଇଁ ନିର୍ଧାରିତ ନିଯୁକ୍ତି",
+      "appointments-scheduled-this-month": "ଏହି ମାସ ପାଇଁ ନିର୍ଧାରିତ ନିଯୁକ୍ତି",
+      "patients-registered-today": "ଆଜି ପଞ୍ଜୀକୃତ ରୋଗୀ",
+      "patients-registered-this-week": "ଏହି ସପ୍ତାହରେ ପଞ୍ଜୀକୃତ ରୋଗୀ",
+      "patients-registered-this-month": "ଏହି ମାସରେ ପଞ୍ଜୀକୃତ ରୋଗୀ",
+      "recently-registered-patients": "ସାମ୍ପ୍ରତିକ ପଞ୍ଜୀକୃତ ରୋଗୀ",
+      "total-male-vs-female-patients-registered-in-the-facility": "ଲିଙ୍ଗ ବଣ୍ଟନ (ସୁବିଧା)",
+      "this-week-vs-last-week-registrations": "ପଞ୍ଜୀକରଣ: ଏହି ସପ୍ତାହ ବନାମ ଗତ ସପ୍ତାହ",
+      "today-vs-yesterday-registrations": "ପଞ୍ଜୀକରଣ: ଆଜି ବନାମ ଗତକାଲି",
+      "this-month-vs-last-month-registrations": "ପଞ୍ଜୀକରଣ: ଏହି ମାସ ବନାମ ଗତ ମାସ",
+      "checked-in-appointments-today": "ଆଜିର ଚେକ୍-ଇନ୍ ନିଯୁକ୍ତି",
+      "cancelled-appointments-today": "ଆଜିର ବାତିଲ ନିଯୁକ୍ତି",
+      "today-vs-yesterday-appointments": "ନିଯୁକ୍ତି: ଆଜି ବନାମ ଗତକାଲି",
+      "this-month-vs-last-month-appointments": "ନିଯୁକ୍ତି: ଏହି ମାସ ବନାମ ଗତ ମାସ",
+      "this-week-vs-last-week-appointments": "ନିଯୁକ୍ତି: ଏହି ସପ୍ତାହ ବନାମ ଗତ ସପ୍ତାହ",
+      "total-male-vs-female-patients-by-tenant": "ଲିଙ୍ଗ ବଣ୍ଟନ (ଟେନାଣ୍ଟ)",
+      "total-patients-in-tenant": "ଟେନାଣ୍ଟରେ ସମୁଦାୟ ରୋଗୀ",
+      "total-patients-registered-in-the-tenant-this-month": "ଏହି ମାସରେ ଟେନାଣ୍ଟ ପଞ୍ଜୀକରଣ",
+      "this-month-vs-previous-month-patients-in-the-tenant": "ଟେନାଣ୍ଟ ପଞ୍ଜୀକରଣ: ଏହି ମାସ ବନାମ ପୂର୍ବ ମାସ"
+    },
+    "cardContent": {
+      "totalRegistered": "ସମୁଦାୟ ପଞ୍ଜୀକୃତ",
+      "currentPeriod": "ବର୍ତ୍ତମାନର ସମୟ",
+      "previous": "ପୂର୍ବ",
+      "noData": "କୌଣସି ତଥ୍ୟ ଉପଲବ୍ଧ ନାହିଁ",
+      "noRecentPatients": "କୌଣସି ସାମ୍ପ୍ରତିକ ରୋଗୀ ମିଳିଲା ନାହିଁ",
+      "viewAll": "ସବୁ ଦେଖନ୍ତୁ",
+      "patient": "ରୋଗୀ",
+      "gender": "ଲିଙ୍ଗ",
+      "age": "ବୟସ"
+    }
+  },
+  "visits": {
+    "title": "ରୋଗୀ ପରିଦର୍ଶନ ତାଲିକା",
+    "subtitle": "ରୋଗୀ ନିଯୁକ୍ତି ଏବଂ ପରାମର୍ଶ",
+    "stats": {
+      "total": "ସମୁଦାୟ ପରିଦର୍ଶନ",
+      "waiting": "ଅପେକ୍ଷାରତ",
+      "inProgress": "ଚାଲିଛି",
+      "completed": "ସମ୍ପୂର୍ଣ୍ଣ"
+    },
+    "search": {
+      "visitsTitle": "ରୋଗୀ ପରିଦର୍ଶନ",
+      "searchResults": "ସନ୍ଧାନ ଫଳାଫଳ",
+      "visitsFound": "{{count}} ପରିଦର୍ଶନ ମିଳିଲା",
+      "patientsFound": "{{count}} ରୋଗୀ ମିଳିଲା",
+      "noSearch": "ବର୍ତ୍ତମାନ ପର୍ଯ୍ୟନ୍ତ କୌଣସି ସନ୍ଧାନ କରାଯାଇ ନାହିଁ",
+      "placeholder": "ପରିଦର୍ଶନ ସନ୍ଧାନ କରନ୍ତୁ...",
+      "from": "ଠାରୁ",
+      "to": "ପର୍ଯ୍ୟନ୍ତ",
+      "pickDate": "ତାରିଖ ବାଛନ୍ତୁ",
+      "refresh": "ତାଲିକା ରିଫ୍ରେସ କରନ୍ତୁ"
+    },
+    "table": {
+      "patientName": "ରୋଗୀ ନାମ",
+      "tokenEncounter": "ଟୋକନ୍ / ଏନକାଉଣ୍ଟର",
+      "status": "ସ୍ଥିତି",
+      "dateTime": "ତାରିଖ ଏବଂ ସମୟ",
+      "dob": "ଜନ୍ମ ତାରିଖ",
+      "gender": "ଲିଙ୍ଗ",
+      "phone": "ଫୋନ୍",
+      "loading": "ପରିଦର୍ଶନ ଲୋଡ୍ ହେଉଛି...",
+      "noVisitsMatch": "ଆପଣଙ୍କ ସନ୍ଧାନ ସହିତ ମେଳ ଖାଉଥିବା କୌଣସି ପରିଦର୍ଶନ ମିଳିଲା ନାହିଁ |",
+      "noVisitsDate": "ଏହି ତାରିଖ ପରିସର ପାଇଁ କୌଣସି ପରିଦର୍ଶନ ନିର୍ଦ୍ଧାରିତ ହୋଇନାହିଁ |",
+      "noPatientsMatch": "ମାନଦଣ୍ଡ ସହିତ ମେଳ ଖାଉଥିବା କୌଣସି ରୋଗୀ ମିଳିଲା ନାହିଁ |",
+      "loadingSearch": "ସନ୍ଧାନ କରୁଛି...",
+      "actions": "କାର୍ଯ୍ୟ"
+    },
+    "status": {
+      "draft": "ଡ୍ରାଫ୍ଟ",
+      "signed": "ସ୍ୱାକ୍ଷରିତ",
+      "checkedIn": "ଚେକ୍ ଇନ୍",
+      "inProgress": "ଚାଲିଛି",
+      "completed": "ସମ୍ପୂର୍ଣ୍ଣ",
+      "booked": "ବୁକ୍ ହୋଇଛି",
+      "cancelled": "ବାତିଲ୍"
+    },
+    "pagination": {
+      "showing": "{{total}} ରୋଗୀଙ୍କ ମଧ୍ୟରୁ {{start}} ରୁ {{end}} ଦେଖାଉଛି",
+      "previous": "ପୂର୍ବ",
+      "next": "ପରବର୍ତ୍ତୀ"
+    }
+  },
+  "emr": {
+    "tabs": {
+      "overview": "ସମୀକ୍ଷା",
+      "prescriptions": "ପ୍ରେସକ୍ରିପସନ୍",
+      "history": "ଇତିହାସ",
+      "transcript": "ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ",
+      "illustrations": "ଚିତ୍ରଣ",
+      "lab": "ଲ୍ୟାବ୍"
+    },
+    "actions": {
+      "save": "ସଂରକ୍ଷଣ କରନ୍ତୁ",
+      "print": "ପ୍ରେସକ୍ରିପସନ୍ ପ୍ରିଣ୍ଟ୍ କରନ୍ତୁ",
+      "back": "ପଛକୁ",
+      "edit": "ସମ୍ପାଦନା କରନ୍ତୁ",
+      "aiAssistant": "AI ସହାୟକ",
+      "druviCheck": "DruVI ଯାଞ୍ଚ"
+    },
+    "messages": {
+      "accessDenied": "ପ୍ରବେଶ ଅସ୍ୱୀକାର",
+      "noPermission": "ଏହି ବିଭାଗ ଦେଖିବାକୁ ଆପଣଙ୍କର ଅନୁମତି ନାହିଁ",
+      "aiApplied": "AI ତଥ୍ୟ ପ୍ରୟୋଗ ହେଲା",
+      "aiAppliedDesc": "ଚିକିତ୍ସା ସୂଚନା ବାହାର କରାଯାଇ ପୂରଣ କରାଯାଇଛି | ଦୟାକରି ସମୀକ୍ଷା କରନ୍ତୁ ଏବଂ ସଂରକ୍ଷଣ କରନ୍ତୁ |",
+      "druviCertified": "DruVI ପ୍ରମାଣିତ: ପ୍ରେସକ୍ରାଇବ୍ ପାଇଁ ସୁରକ୍ଷିତ",
+      "druviAlert": "DruVI ସତର୍କତା: {{count}} ଟି ପାରସ୍ପରିକ କ୍ରିୟା ମିଳିଲା"
+    },
+    "sections": {
+      "summary": "ଦର୍ଶନ ସାରାଂଶ",
+      "chiefComplaints": "ମୁଖ୍ୟ ଅଭିଯୋଗ",
+      "diagnosis": "ରୋଗ ନିର୍ଣ୍ଣୟ",
+      "allergies": "ଆଲର୍ଜି",
+      "instructions": "ନିର୍ଦ୍ଦେଶାବଳୀ",
+      "services": "ଲ୍ୟାବ୍ ପରୀକ୍ଷା ଏବଂ ସେବା",
+      "medications": "ଔଷଧ"
+    },
+    "labels": {
+      "enterSummary": "କ୍ଲିନିକାଲ୍ ସାରାଂଶ ପ୍ରବେଶ କରନ୍ତୁ...",
+      "noSummary": "କୌଣସି ସାରାଂଶ ରେକର୍ଡ କରାଯାଇ ନାହିଁ।",
+      "complaint": "ଅଭିଯୋଗ",
+      "duration": "ଅବଧି",
+      "durationType": "ଅବଧି ପ୍ରକାର",
+      "type": "ପ୍ରକାର",
+      "diagnosisName": "ରୋଗର ନାମ",
+      "icdCode": "ICD କୋଡ୍",
+      "allergen": "ଆଲର୍ଜେନ୍",
+      "reaction": "ପ୍ରତିକ୍ରିୟା",
+      "severity": "ଗମ୍ଭୀରତା",
+      "severityLevels": {
+        "mild": "ହାଲୁକା",
+        "moderate": "ମଧ୍ୟମ",
+        "severe": "ଗୁରୁତର"
+      },
+      "durationUnit": {
+        "days": "ଦିନ",
+        "weeks": "ସପ୍ତାହ",
+        "months": "ମାସ",
+        "years": "ବର୍ଷ"
+      },
+      "serviceName": "ପରୀକ୍ଷା/ସେବା ନାମ",
+      "instructionText": "ରୋଗୀ ପାଇଁ ନିର୍ଦ୍ଦେଶ...",
+      "medicineName": "ଔଷଧ ନାମ",
+      "dosage": "ମାତ୍ରା",
+      "frequency": "ବାରମ୍ବାରତା",
+      "unit": "ଏକକ",
+      "amt": "ପରିମାଣ",
+      "dur": "ଅବଧି",
+      "patientDataUnavailable": "ରୋଗୀ ତଥ୍ୟ ଉପଲବ୍ଧ ନାହିଁ",
+      "patientNotFound": "ରୋଗୀ ମିଳିଲା ନାହିଁ"
+    },
+    "empty": {
+      "noComplaints": "କୌଣସି ଅଭିଯୋଗ ରେକର୍ଡ କରାଯାଇ ନାହିଁ",
+      "noDiagnosis": "କୌଣସି ରୋଗ ନିର୍ଣ୍ଣୟ ରେକର୍ଡ କରାଯାଇ ନାହିଁ",
+      "noAllergies": "କୌଣସି ଆଲର୍ଜି ରେକର୍ଡ କରାଯାଇ ନାହିଁ",
+      "noInstructions": "କୌଣସି ନିର୍ଦ୍ଦେଶ ରେକର୍ଡ କରାଯାଇ ନାହିଁ",
+      "noServices": "କୌଣସି ସେବା ଅର୍ଡର କରାଯାଇ ନାହିଁ",
+      "noMedications": "କୌଣସି ଔଷଧ ଦିଆଯାଇ ନାହିଁ",
+      "noMedicationsAdd": "କୌଣସି ଔଷଧ ଯୋଡାଯାଇ ନାହିଁ। ଔଷଧ ଦେବା ପାଇଁ \"ଔଷଧ ଯୋଡନ୍ତୁ\" ରେ କ୍ଲିକ୍ କରନ୍ତୁ।",
+      "noHistory": "କୌଣସି ଇତିହାସ ମିଳିଲା ନାହିଁ।",
+      "selectVisit": "ବିବରଣୀ ଦେଖିବାକୁ ଏକ ଦର୍ଶନ ତାରিখ ଚୟନ କରନ୍ତୁ"
+    },
+    "buttons": {
+      "addComplaint": "ଅଭିଯୋଗ ଯୋଡନ୍ତୁ",
+      "addDiagnosis": "ରୋଗ ନିର୍ଣ୍ଣୟ ଯୋଡନ୍ତୁ",
+      "addAllergy": "ଆଲର୍ଜି ଯୋଡନ୍ତୁ",
+      "addInstruction": "ନିର୍ଦ୍ଦେଶ ଯୋଡନ୍ତୁ",
+      "addService": "ସେବା ଯୋଡନ୍ତୁ",
+      "addMedication": "ଔଷଧ ଯୋଡନ୍ତୁ",
+      "downloadPrescription": "ପ୍ରେସକ୍ରିପସନ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+      "unsign": "ରେକର୍ଡ ଅନ୍-ସାଇନ୍ କରନ୍ତୁ",
+      "edit": "ରେକର୍ଡ ସମ୍ପାଦନ କରନ୍ତୁ",
+      "cancel": "ବାତିଲ୍ କରନ୍ତୁ",
+      "draft": "ଡ୍ରାଫ୍ଟ",
+      "sign": "ସାଇନ୍ କରନ୍ତୁ",
+      "recDosage": "ପରାମର୍ଶିତ ମାତ୍ରା",
+      "check": "DruVI ଯାଞ୍ଚ",
+      "checking": "ଯାଞ୍ଚ କରାଯାଉଛି...",
+      "reCheck": "DruVI ପୁନଃ ଯାଞ୍ଚ",
+      "report": "ରିପୋର୍ଟ"
+    },
+    "history": {
+      "title": "ଦର୍ଶନ ଇତିହାସ",
+      "description": "ଅତୀତର ରୋଗୀ ଦର୍ଶନ ଏବଂ ଚିକିତ୍ସା ରେକର୍ଡ |",
+      "sectionDescription": "{{section}} ପାଇଁ ଅତୀତ ରେକର୍ଡ |"
+    },
+    "vitals": {
+      "title": "ଭାଇଟାଲ୍ସ",
+      "bloodPressure": "ରକ୍ତଚାପ",
+      "heartRate": "ହୃଦସ୍ପନ୍ଦନ ହାର",
+      "temperature": "ତାପମାତ୍ରା",
+      "respiratoryRate": "ଶ୍ୱାସକ୍ରିୟା ହାର",
+      "spo2": "SpO2",
+      "height": "ଉଚ୍ଚତା",
+      "weight": "ଓଜନ",
+      "bmi": "BMI",
+      "bmiAuto": "BMI (ସ୍ୱୟଂଚାଳିତ)",
+      "sys": "Sys",
+      "dia": "Dia",
+      "noVitals": "ଏହି ପରିଦର୍ଶନ ପାଇଁ କୌଣସି ଭାଇଟାଲ୍ ରେକର୍ଡ କରାଯାଇ ନାହିଁ।"
+    },
+    "illustrations": {
+      "title": "Medical Illustrations",
+      "empty": "No medical illustrations created yet.",
+      "createFirst": "Create your first illustration",
+      "new": "New Illustration",
+      "edit": "Edit",
+      "view": "View",
+      "deleteConfirm": "Are you sure you want to delete this illustration?",
+      "deleted": "Illustration deleted",
+      "saved": "Illustration saved",
+      "editorTitle": "Editor",
+      "namePlaceholder": "Illustration Name",
+      "saveChanges": "Save Changes",
+      "loading": "Loading Editor..."
+    },
+    "lab": {
+      "title": "Lab Documents",
+      "description": "Review uploaded visit-linked lab reports, annotate them, and open AI-assisted insights beside the document.",
+      "documents": {
+        "title": "Uploaded Documents",
+        "description": "Select a report to review inside the visit workspace."
+      },
+      "loading": "Loading lab documents...",
+      "error": "Unable to load lab documents for this visit.",
+      "empty": "No uploaded lab documents are linked to this visit yet.",
+      "layout": {
+        "viewer": "Viewer Focus",
+        "split": "Split View",
+        "insights": "Insights Focus"
+      },
+      "actions": {
+        "upload": "Upload Documents",
+        "importPatientApp": "Import Patient App Records",
+        "annotate": "Annotate",
+        "saveAnnotation": "Save Annotation",
+        "openPdf": "Open PDF",
+        "aiInsights": "AI Insights",
+        "applyToEmr": "Apply to EMR",
+        "saveInsights": "Save Insights"
+      },
+      "viewer": {
+        "title": "Document Viewer",
+        "description": "Open the uploaded report as PDF or image and review it with annotations.",
+        "nativePdfDescription": "PDF files use the browser's native viewer and annotation tools for now.",
+        "pdfAnnotationHint": "PDF annotations now stay inside the EMR viewer and autosave locally. You no longer need to replace the document just to preserve markups.",
+        "placeholderTitle": "Select a lab document to begin",
+        "placeholderDescription": "The viewer and AI insights stay empty until a document is selected from the list above.",
+        "unsupported": "Preview is not available for this file type."
+      },
+      "importModal": {
+        "title": "Import Patient App Records",
+        "description": "Select the patient-uploaded lab records you want to save into this EMR visit.",
+        "empty": "No patient app records are available to import.",
+        "selectedCount": "{{count}} selected",
+        "importSelected": "Save Selected to EMR"
+      },
+      "annotation": {
+        "loading": "Loading annotation canvas...",
+        "imageOnly": "PDF annotation currently uses the browser's native PDF viewer. Excalidraw annotation is available for image files.",
+        "modeActive": "Annotation mode active",
+        "enableHint": "Turn on Annotate to draw on the report.",
+        "tools": {
+          "pen": "Pen",
+          "highlight": "Highlight",
+          "erase": "Erase",
+          "clearAll": "Clear All"
+        }
+      },
+      "insights": {
+        "title": "AI Insights",
+        "description": "Structured extraction results and quick clinical review helpers for the selected document.",
+        "overview": "Overview",
+        "empty": "Run AI Insights to generate extraction results for this document.",
+        "signalMix": "System Signal Mix",
+        "distribution": "Status Distribution",
+        "breakdown": "Finding Breakdown",
+        "systems": "Systems Involved",
+        "filters": "Status Filters",
+        "findings": "Findings Table",
+        "collapseSection": "Collapse section",
+        "expandSection": "Expand section",
+        "clinicalSummary": "Clinical Summary",
+        "summaryHighlights": "Curated clinical highlights from the selected report.",
+        "priorityFinding": "Priority Finding",
+        "priorityFindings": "Priority Findings",
+        "observationsLabel": "Observations",
+        "clinicalNotesLabel": "Clinical Notes",
+        "deviation": {
+          "title": "Deviation from Normal Range",
+          "description": "Approximate SD-based view for numeric findings with explicit reference ranges. Click a result to jump to the table.",
+          "critical": "Critical",
+          "abnormal": "Abnormal",
+          "normalized": "Within range",
+          "outliers": "Outliers",
+          "empty": "No out-of-range numeric findings with explicit reference ranges are available for this report.",
+          "noCritical": "No critical deviations detected.",
+          "noAbnormal": "No abnormal deviations detected.",
+          "aboveRange": "above range",
+          "belowRange": "below range",
+          "sdAway": "{{value}} SD {{direction}}",
+          "clickToJump": "Jump to table",
+          "more": "more results"
+        },
+        "reportNotes": "Report Notes",
+        "moreNotes": "more notes",
+        "searchPlaceholder": "Search tests, system, organ, biomarker, or indication",
+        "allResults": "All results",
+        "allSystems": "All Systems",
+        "allOrgans": "All Organs",
+        "total": "Total Findings",
+        "abnormal": "Abnormal",
+        "diagnostic": "Qualitative",
+        "noReference": "No reference range",
+        "rangeCard": {
+          "placeholder": "Select a parameter to inspect its recorded value against the reference range.",
+          "recorded": "Recorded Value",
+          "status": "Status",
+          "reference": "Reference Range",
+          "system": "System",
+          "organ": "Target Organ",
+          "biomarker": "Biomarker Type",
+          "indication": "Clinical Indication",
+          "notes": "Linked Notes"
+        },
+        "table": {
+          "test": "Test",
+          "value": "Value",
+          "system": "System",
+          "organ": "Organ",
+          "reference": "Reference",
+          "status": "Status"
+        }
+      },
+      "messages": {
+        "annotationSaved": "Annotation saved locally.",
+        "uploadSuccess": "Lab documents uploaded and linked to this visit.",
+        "uploadFailed": "Unable to upload lab documents.",
+        "importSuccess": "{{count}} patient app lab record imported into EMR.",
+        "importFailed": "Unable to import patient app lab records.",
+        "importEmpty": "No patient app lab records were found for this patient.",
+        "importMissingContext": "Patient app lab records cannot be fetched because the registration or tenant context is missing.",
+        "importAlreadyExists": "This record has already been imported into EMR.",
+        "importSelectionRequired": "Select at least one patient app record to import.",
+        "savedInsights": "Saved Insights",
+        "unsavedInsights": "Unsaved Insights",
+        "extractingTitle": "Generating AI insights",
+        "extractingDescription": "We are parsing the report and structuring findings for review.",
+        "extractingStepOne": "Reading document",
+        "extractingStepTwo": "Classifying lab values",
+        "extractingStepThree": "Preparing review panel",
+        "insightsReady": "AI insights are ready.",
+        "insightsFailed": "Unable to generate AI insights for this document.",
+        "insightsSaved": "Insights saved to EMR.",
+        "insightsSaveFailed": "Unable to save insights to EMR.",
+        "pdfAnnotationsAutosaved": "PDF annotations are autosaved locally.",
+        "appliedToEmr": "Insights added to the current EMR summary."
+      }
+    },
+    "druvi": {
+      "error": {
+        "medicationRequired": "At least one medication is required for DruVI Check",
+        "failed": "DruVI Check failed",
+        "requestFailed": "Failed to perform DruVI Check"
+      },
+      "success": {
+        "noInteractions": "No severe interactions found."
+      },
+      "alert": {
+        "severity": "Highest severity: {{severity}}. Check details."
+      },
+      "actions": {
+        "viewReport": "View Report"
+      }
+    },
+    "ai": {
+      "dosage": {
+        "available": "AI dosage suggestions available for {{count}} medication(s)",
+        "unavailable": "AI dosage suggestions unavailable",
+        "continueNormal": "You can continue prescribing normally",
+        "checking": "AI dosage checking...",
+        "fetching": "Fetching AI dosage recommendations...",
+        "noMeds": "No medications to check",
+        "noValidMeds": "No valid medications found to check",
+        "noRecommendations": "AI had no dosage recommendations",
+        "accepted": "Dosage suggestion accepted",
+        "acceptedDesc": "Please review and adjust as needed",
+        "manual": "Manual editing",
+        "manualDesc": "You can now edit {{name}} manually"
+      }
+    },
+    "extraActions": {
+      "saveError": "Cannot Save",
+      "saveErrorDesc": "Missing required visit information. Please navigate from the visit list.",
+      "signed": "Signed",
+      "signedDesc": "EMR data signed and locked.",
+      "draftSaved": "Saved as Draft",
+      "draftSavedDesc": "EMR data saved as draft.",
+      "saveFailed": "Save Failed",
+      "saveFailedDesc": "Failed to save EMR data. Please try again.",
+      "unsigned": "Unsigned",
+      "unsignedDesc": "Visit has been unsigned and is now in Draft.",
+      "unsignFailed": "Failed",
+      "unsignFailedDesc": "Could not unsign visit",
+      "copyAll": "Copy All",
+      "copyToCurrent": "Copy to Current Prescriptions",
+      "viewHistory": "View Section History",
+      "backSearch": "Back to Search",
+      "downloaded": "Prescription downloaded successfully",
+      "downloadFailed": "Failed to download prescription",
+      "missingData": "Unable to generate prescription - missing data"
+    }
+  },
+  "billing": {
+    "dashboard": {
+      "title": "ବିଲିଂ ପରିଚାଳନା",
+      "description": "ଇନଭଏସ୍, ଦେୟ ଏବଂ ରୋଗୀ ବିଲିଂ କ୍ୟୁ ପରିଚାଳନା କରନ୍ତୁ",
+      "refresh": "ରିଫ୍ରେସ",
+      "reset": "ରିସେଟ୍",
+      "applyFilters": "ଫିଲ୍ଟର୍ ପ୍ରୟୋଗ କରନ୍ତୁ",
+      "newBill": "ନୂତନ ବିଲ୍",
+      "searchPlaceholder": "{{type}} ଦ୍ୱାରା ଖୋଜନ୍ତୁ...",
+      "fromDate": "ଆରମ୍ଭ ତାରିଖ",
+      "toDate": "ଶେଷ ତାରିଖ",
+      "pickDate": "ତାରିଖ ବାଛନ୍ତୁ",
+      "filters": "ଫିଲ୍ଟର୍",
+      "status": "ସ୍ଥିତି",
+      "allStatuses": "ସମସ୍ତ ସ୍ଥିତି",
+      "paymentStatus": "ଦେୟ ସ୍ଥିତି",
+      "allPayments": "ସମସ୍ତ ଦେୟ",
+      "doctor": "ଡାକ୍ତର",
+      "allDoctors": "ସମସ୍ତ ଡାକ୍ତର",
+      "searchType": {
+        "registrationId": "ପଞ୍ଜୀକରଣ ID",
+        "billNumber": "ବିଲ୍ ନମ୍ବର",
+        "visitId": "ଭିଜିଟ୍ ID"
+      },
+      "table": {
+        "billNo": "ବିଲ୍ ନମ୍ବର",
+        "date": "ତାରିଖ",
+        "patientDetails": "ରୋଗୀ ବିବରଣୀ",
+        "amount": "ରାଶି",
+        "status": "ସ୍ଥିତି",
+        "payment": "ଦେୟ",
+        "loading": "ବିଲ୍ ଲୋଡ୍ ହେଉଛି...",
+        "noBills": "ଆପଣଙ୍କ ଫିଲ୍ଟର୍ ସହିତ ମେଳ ଖାଉଥିବା କୌଣସି ବିଲ୍ ମିଳିଲା ନାହିଁ",
+        "reg": "ପଞ୍ଜୀକରଣ",
+        "vis": "ଭିଜିଟ୍"
+      },
+      "newBillDialog": {
+        "title": "ନୂତନ ବିଲ୍ ତିଆରି କରନ୍ତୁ",
+        "description": "ନୂତନ ବିଲ୍ ତିଆରି କରିବାକୁ ରୋଗୀ ଖୋଜନ୍ତୁ",
+        "searchPlaceholder": "ରୋଗୀ ନାମ, ID କିମ୍ବା ମୋବାଇଲ୍ ନମ୍ବର ଦ୍ୱାରା ଖୋଜନ୍ତୁ...",
+        "searching": "ରୋଗୀ ଖୋଜୁଛି...",
+        "noPatients": "\"{{query}}\" ପାଇଁ କୌଣସି ରୋଗୀ ମିଳିଲା ନାହିଁ",
+        "updating": "ଫଳାଫଳ ଅପଡେଟ୍ ହେଉଛି...",
+        "createBill": "ବିଲ୍ ତିଆରି କରନ୍ତୁ",
+        "table": {
+          "uhid": "UHID",
+          "name": "ନାମ",
+          "contact": "ଯୋଗାଯୋଗ",
+          "genderAge": "ଲିଙ୍ଗ/ବୟସ",
+          "lastVisit": "ଶେଷ ଭିଜିଟ୍",
+          "action": "କାର୍ଯ୍ୟ"
+        }
+      }
+    },
+    "editable": {
+      "history": {
+        "title": "ପୂର୍ବ ଇନଭଏସ୍",
+        "loading": "ଇତିହାସ ଲୋଡ୍ ହେଉଛି...",
+        "noInvoices": "କୌଣସି ପୂର୍ବ ଇନଭଏସ୍ ମିଳିଲା ନାହିଁ",
+        "viewPrint": "ଦେଖନ୍ତୁ / ପ୍ରିଣ୍ଟ କରନ୍ତୁ",
+        "generatedBy": "ଦ୍ୱାରା ପ୍ରସ୍ତୁତ"
+      },
+      "form": {
+        "patientDetails": "ରୋଗୀ ବିବରଣୀ",
+        "billDetails": "ବିଲ୍ ବିବରଣୀ",
+        "services": "ସେବା ଏବଂ ଆଇଟମ୍",
+        "addItem": "ଆଇଟମ୍ ଯୋଡନ୍ତୁ",
+        "subtotal": "ଉପ-ମୋଟ",
+        "discount": "ରିହାତି",
+        "tax": "କର (GST)",
+        "total": "ମୋଟ",
+        "notes": "ନୋଟସ୍",
+        "saveDraft": "ଡ୍ରାଫ୍ଟ ସେଭ୍ କରନ୍ତୁ",
+        "generateBill": "ବିଲ୍ କରନ୍ତୁ",
+        "preview": "ବିଲ୍ ପୂର୍ବାବଲୋକନ",
+        "collectPayment": "ଦେୟ ସଂଗ୍ରହ କରନ୍ତୁ",
+        "paymentDetails": "ଦେୟ ବିବରଣୀ",
+        "paymentMethod": "ଦେୟ ପଦ୍ଧତି",
+        "amountToPay": "ଦେୟ ପରିମାଣ",
+        "transactionId": "କାରବାର ID",
+        "referenceNumber": "ରେଫରେନ୍ସ ନମ୍ବର",
+        "standard": "ମାନକ ଆଇଟମ୍",
+        "custom": "କଷ୍ଟମ୍ / ଅନ୍ୟାନ୍ୟ",
+        "selectService": "ସେବା ବାଛନ୍ତୁ...",
+        "quantity": "ପରିମାଣ",
+        "price": "ମୂଲ୍ୟ",
+        "itemName": "ଆଇଟମ୍ ନାମ",
+        "gst": "GST %",
+        "manualData": "ମାନୁଆଲ୍ ଡାଟା",
+        "enterItemName": "ଆଇଟମ୍ ନାମ ପ୍ରବେଶ କରନ୍ତୁ"
+      },
+      "messages": {
+        "itemAdded": "ଆଇଟମ୍ ସଫଳତାର ସହ ଯୋଡାଗଲା",
+        "itemRemoved": "ଆଇଟମ୍ ବିଲ୍ ରୁ ହଟାଗଲା",
+        "draftSaved": "ଡ୍ରାଫ୍ଟ ସେଭ୍ ହେଲା",
+        "billGenerated": "ବିଲ୍ ତିଆରି ହେଲା",
+        "paymentRecorded": "ଦେୟ ରେକର୍ଡ ହେଲା",
+        "manualPriceWarning": "କିଛି ଆଇଟମ୍ ପାଇଁ ମାନୁଆଲ୍ ମୂଲ୍ୟ ଆବଶ୍ୟକ | ଦୟାକରି ଲାଲ୍ ରଙ୍ଗରେ ଚିହ୍ନିତ ଗୁଡିକ ଅପଡେଟ୍ କରନ୍ତୁ",
+        "pricesResolved": "ମୂଲ୍ୟ ସମାଧାନ ହେଲା",
+        "selectService": "ଦୟାକରି ଏକ ସେବା/ଆଇଟମ୍ ବାଛନ୍ତୁ",
+        "enterName": "ଦୟାକରି ଆଇଟମ୍ ନାମ ଦିଅନ୍ତୁ",
+        "negativePrice": "ମୂଲ୍ୟ ନକାରାତ୍ମକ ହୋଇପାରିବ ନାହିଁ",
+        "addItemsFirst": "ପୂର୍ବାବଲୋକନ ପୂର୍ବରୁ ଆଇଟମ୍ ଯୋଡନ୍ତୁ",
+        "invalidPrices": "ଦୟାକରି ସମସ୍ତ ମାନୁଆଲ୍ ଆଇଟମ୍ ପାଇଁ ବୈଧ ମୂଲ୍ୟ ଦିଅନ୍ତୁ",
+        "noNewItems": "ଯୋଡ଼ିବା ପାଇଁ କୌଣସି ନୂତନ ଆଇଟମ୍ ନାହିଁ"
+      },
+      "errors": {
+        "patientNotFound": "ରୋଗୀ ବିବରଣୀ ମିଳିଲା ନାହିଁ",
+        "goBackToDashboard": "ବିଲିଂ ଡ୍ୟାସବୋର୍ଡକୁ ଫେରନ୍ତୁ"
+      }
+    },
+    "status": {
+      "draft": "ଡ୍ରାଫ୍ଟ",
+      "provisional": "ଅସ୍ଥାୟୀ",
+      "final": "ଚୂଡ଼ାନ୍ତ",
+      "paid": "ଦେୟ ହୋଇଛି",
+      "unpaid": "ବକେୟା",
+      "partial": "ଆଂଶିକ",
+      "cancelled": "ବାତିଲ୍",
+      "refunded": "ଫେରସ୍ତ"
+    },
+    "details": {
+      "loading": "ବିଲ୍ ବିବରଣୀ ଲୋଡ୍ ହେଉଛି...",
+      "viewHeader": {
+       "title": "ବିଲ୍ #{{billNumber}}",
+       "description": "ବିଲ୍ ବିବରଣୀ ଦେଖନ୍ତୁ ଏବଂ ପରିଚାଳନା କରନ୍ତୁ",
+       "back": "ପଛକୁ",
+       "edit": "ସମ୍ପାଦନା",
+       "preview": "ପୂର୍ବାବଲୋକନ",
+       "downloadPdf": "PDF ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+       "generatingPdf": "ସୃଷ୍ଟି ହେଉଛି...",
+       "editDisabledPaid": "ଦେୟ ହୋଇଥିବା ବିଲ୍ ସମ୍ପାଦନ କରାଯାଇପାରିବ ନାହିଁ",
+       "editTitle": "ବିଲ୍ ସମ୍ପାଦନ କରନ୍ତୁ"
+      },
+      "invoice": {
+       "title": "ଇନଭଏସ୍",
+       "billDate": "ବିଲ୍ ତାରିଖ",
+       "patientDetails": "ରୋଗୀ ବିବରଣୀ",
+       "doctorDetails": "ଡାକ୍ତର ବିବରଣୀ",
+       "loadingPatient": "ରୋଗୀ ବିବରଣୀ ଲୋଡ୍ ହେଉଛି...",
+       "regId": "ପଞ୍ଜୀକରଣ ID",
+       "encounterNo": "ଏନକାଉଣ୍ଟର ନମ୍ବର",
+       "ageGender": "ବୟସ/ଲିଙ୍ଗ",
+       "phone": "ଫୋନ୍",
+       "email": "ଇମେଲ୍",
+       "id": "ID",
+       "dept": "ବିଭାଗ",
+       "lineItems": "ଲାଇନ୍ ଆଇଟମ୍",
+       "service": "ସେବା",
+       "qty": "ପରିମାଣ",
+       "unitPrice": "ୟୁନିଟ୍ ମୂଲ୍ୟ",
+       "gst": "GST",
+       "total": "ମୋଟ",
+       "subtotal": "ଉପ-ମୋଟ",
+       "discount": "ରିହାତି",
+       "totalGst": "ମୋଟ GST",
+       "grandTotal": "ସର୍ବମୋଟ",
+       "paidAmount": "ଦେୟ ରାଶି",
+       "balanceDue": "ବକେୟା ରାଶି",
+       "note": "ନୋଟ",
+       "defaultFacility": "ଚିକିତ୍ସା ସୁବିଧା"
+      },
+      "payment": {
+       "collectionTitle": "ଦେୟ ସଂଗ୍ରହ",
+       "collectionDesc": "ଏହି ବିଲ୍ ପାଇଁ ଦେୟ ରେକର୍ଡ କରନ୍ତୁ",
+       "dueAmount": "ବକେୟା ରାଶି",
+       "amountLabel": "ଦେୟ ପରିମାଣ",
+       "payFull": "ସମ୍ପୂର୍ଣ୍ଣ ବକେୟା ଦେୟ କରନ୍ତୁ",
+       "methodLabel": "ଦେୟ ପଦ୍ଧତି",
+       "selectMethod": "ପଦ୍ଧତି ବାଛନ୍ତୁ",
+       "methods": {
+         "cash": "ନଗଦ",
+         "card": "କ୍ରେଡିଟ୍/ଡେବିଟ୍ କାର୍ଡ",
+         "upi": "UPI",
+         "netBanking": "ନେଟ୍ ବ୍ୟାଙ୍କିଙ୍ଗ୍",
+         "wallet": "ଡିଜିଟାଲ୍ ୱାଲେଟ୍"
+       },
+       "transactionId": "କାରବାର ID",
+       "referenceNumber": "ରେଫରେନ୍ସ ନମ୍ବର",
+       "notesLabel": "ନୋଟସ୍ (ବୈକଳ୍ପିକ)",
+       "notesPlaceholder": "ଦେୟ ନୋଟସ୍ ଯୋଡନ୍ତୁ...",
+       "processing": "ପ୍ରକ୍ରିୟାକରଣ...",
+       "recordButton": "ଦେୟ ରେକର୍ଡ କରନ୍ତୁ",
+       "errors": {
+         "selectMethod": "ଦୟାକରି ଦେୟ ପଦ୍ଧତି ବାଛନ୍ତୁ",
+         "amountZero": "ଦେୟ ପରିମାଣ 0 ରୁ ଅଧିକ ହେବା ଆବଶ୍ୟକ",
+         "recordSuccess": "ଦେୟ ସଫଳତାର ସହ ରେକର୍ଡ କରାଗଲା",
+         "recordFail": "ଦେୟ ରେକର୍ଡ କରିବାରେ ବିଫଳ"
+       }
+      },
+      "metadata": {
+       "title": "ମେଟାଡାଟା",
+       "createdAt": "ରେ ତିଆରି",
+       "generatedBy": "ଦ୍ୱାରା ପ୍ରସ୍ତୁତ",
+       "facilityId": "ସୁବିଧା ID"
+      },
+      "dialog": {
+       "previewTitle": "ଇନଭଏସ୍ ପୂର୍ବାବଲୋକନ",
+       "previewDesc": "ପ୍ରିଣ୍ଟ କରିବା ପୂର୍ବରୁ ଇନଭଏସ୍ ସମୀକ୍ଷା କରନ୍ତୁ",
+       "close": "ବନ୍ଦ କରନ୍ତୁ"
+      },
+      "errors": {
+         "billNotFound": "କୌଣସି ବିଲ୍ ତଥ୍ୟ ମିଳିଲା ନାହିଁ |",
+         "goBack": "ବିଲିଂ କୁ ଫେରନ୍ତୁ",
+         "pdfDownloadSuccess": "PDF ସଫଳତାର ସହ ଡାଉନଲୋଡ୍ ହେଲା",
+         "pdfDownloadFail": "PDF ସୃଷ୍ଟି କରିବାରେ ବିଫଳ",
+         "unknownDoctor": "ଅଜ୍ଞାତ ଡାକ୍ତର"
+      }
+    }
+  },
+  "onboarding": {
+      "tenant": {
+        "title": "ଟେନାଣ୍ଟ ଚୟନ କରନ୍ତୁ",
+        "subtitle": "ଆପଣ ଆକ୍ସେସ୍ କରିବାକୁ ଚାହୁଁଥିବା ଟେନାଣ୍ଟ ଚୟନ କରନ୍ତୁ",
+        "id": "ଆଇଡି",
+        "employeeId": "କର୍ମଚାରୀ ଆଇଡି",
+        "continue": "ସୁବିଧା ଚୟନ ପାଇଁ ଜାରି ରଖନ୍ତୁ"
+      },
+      "facility": {
+        "title": "ସୁବିଧା ଚୟନ କରନ୍ତୁ",
+        "subtitle": "ଆପଣ ଆକ୍ସେସ୍ କରିବାକୁ ଚାହୁଁଥିବା ସୁବିଧା ଚୟନ କରନ୍ତୁ",
+        "info": "ଦୟାକରି ସୁବିଧା ସ୍ଥାନ ଚୟନ କରନ୍ତୁ ଯେଉଁଠାରୁ ଆପଣ ବର୍ତ୍ତମାନ କାର୍ଯ୍ୟ କରୁଛନ୍ତି |",
+        "tooltip": "{{name}} ଡ୍ୟାସବୋର୍ଡ ଏବଂ ରେକର୍ଡଗୁଡିକ ଆକ୍ସେସ୍ କରିବାକୁ କ୍ଲିକ୍ କରନ୍ତୁ |",
+        "continue": "ଡ୍ୟାସବୋର୍ଡକୁ ଜାରି ରଖନ୍ତୁ"
+      },
+      "role": {
+        "title": "ଆପଣଙ୍କର ଭୂମିକା ଚୟନ କରନ୍ତୁ",
+        "subtitle": "ଏହି ଅଧିବେଶନ ପାଇଁ ଆପଣ ବ୍ୟବହାର କରିବାକୁ ଚାହୁଁଥିବା ଭୂମିକା ଚୟନ କରନ୍ତୁ",
+        "continue": "ଡ୍ୟାସବୋର୍ଡକୁ ଜାରି ରଖନ୍ତୁ",
+        "loading": "ଲୋଡ୍ ହେଉଛି..."
+      }
+    },
+    "navigation": {
+      "dashboard": {
+        "title": "ଡ୍ୟାସବୋର୍ଡ",
+        "description": "ଲଗ୍ ଇନ୍ ପରେ ଡିଫଲ୍ଟ ସ୍କ୍ରିନ୍"
+      },
+      "patientRegistration": {
+        "title": "ରୋଗୀ ପଞ୍ଜିକରଣ",
+        "description": "ନୂତନ ରୋଗୀ ପଞ୍ଜିକରଣ କରନ୍ତୁ କିମ୍ବା ବିଦ୍ୟମାନ ରେକର୍ଡ ଅପଡେଟ୍ କରନ୍ତୁ"
+      },
+      "visitList": {
+        "title": "ଭିଜିଟ୍ ତାଲିକା",
+        "description": "ରୋଗୀ ମେଡିକାଲ୍ ରେକର୍ଡ ଦେଖନ୍ତୁ ଏବଂ ପରିଚାଳନା କରନ୍ତୁ"
+      },
+      "reportBuilder": {
+        "title": "ରିପୋର୍ଟ ବିଲ୍ଡର",
+        "description": "ଏକାଧିକ ପ୍ରେସକ୍ରିପସନ୍ ରିପୋର୍ଟ ଟେମ୍ପଲେଟ୍ ସୃଷ୍ଟି ଏବଂ ପରିଚାଳନା କରନ୍ତୁ"
+      },
+      "appointments": {
+        "title": "ଆପଏଣ୍ଟମେଣ୍ଟ୍",
+        "description": "ରୋଗୀ ଆପଏଣ୍ଟମେଣ୍ଟ୍ ନିର୍ଦ୍ଧାରଣ ଏବଂ ପରିଚାଳନା କରନ୍ତୁ"
+      },
+      "billing": {
+        "title": "ବିଲିଂ",
+        "description": "ରୋଗୀ ବିଲିଂ ଏବଂ ଦେୟ ପରିଚାଳନା କରନ୍ତୁ"
+      },
+      "auditLogs": {
+        "title": "ଅଡିଟ୍ ଲଗ୍",
+        "description": "ସିଷ୍ଟମ୍ ଅଡିଟ୍ ଏବଂ ସୁରକ୍ଷା ଲଗ୍"
+      },
+      "lms": {
+        "title": "LMS",
+        "description": "ପରୀକ୍ଷାଗାର ପରିଚାଳନା ପ୍ରଣାଳୀ"
+      },
+      "settings": {
+        "title": "ଅଧିକ ସେଟିଙ୍ଗ୍",
+        "description": "ଆପ୍ଲିକେସନ୍ ସେଟିଙ୍ଗ୍ ପରିଚାଳନା କରନ୍ତୁ"
+      }
+    },
+    "dashboardConfig": {
+      "title": "ଡ୍ୟାସବୋର୍ଡ କନ୍ଫିଗରେସନ୍",
+      "subtitle": "ବିଭିନ୍ନ ସ୍ତରରେ ଡ୍ୟାସବୋର୍ଡ ପରିଚାଳନା କରନ୍ତୁ",
+      "view": "ଡ୍ୟାସବୋର୍ଡ ଦେଖନ୍ତୁ",
+      "edit": "ସମ୍ପାଦନା",
+      "create": "ସୃଷ୍ଟି କରନ୍ତୁ",
+      "reset": "ରିସେଟ୍",
+      "save": "ସେଭ୍ କରନ୍ତୁ",
+      "saving": "ସେଭ୍ ହେଉଛି...",
+      "back": "ପଛକୁ",
+      "unsavedChanges": "ଅସଂରକ୍ଷିତ ପରିବର୍ତ୍ତନ",
+      "priority": {
+        "title": "ଡ୍ୟାସବୋର୍ଡ ପ୍ରାଥମିକତା",
+        "description": "ଡ୍ୟାସବୋର୍ଡଗୁଡ଼ିକ ପ୍ରାଥମିକତା କ୍ରମରେ ଲୋଡ୍ ହୁଏ: ଉପଭୋକ୍ତା → ସୁବିଧା → ଟେନାଣ୍ଟ | ପ୍ରଥମ ଉପଲବ୍ଧ ଡ୍ୟାସବୋର୍ଡ ପ୍ରଦର୍ଶିତ ହେବ |"
+      },
+      "types": {
+        "all": "ସମସ୍ତ ପ୍ରକାର",
+        "metric": "ମେଟ୍ରିକ୍",
+        "chart": "ଚାର୍ଟ",
+        "table": "ଟେବୁଲ୍",
+        "list": "ତାଲିକା",
+        "custom": "କଷ୍ଟମ୍"
+      },
+      "catalog": {
+        "title": "କାର୍ଡ କ୍ୟାଟଲଗ୍",
+        "search": "କାର୍ଡ ଖୋଜନ୍ତୁ...",
+        "filter": "ପ୍ରକାର ଅନୁଯାୟୀ ଫିଲ୍ଟର୍ କରନ୍ତୁ",
+        "loading": "କାର୍ଡ ଲୋଡ୍ ହେଉଛି...",
+        "noCards": "କୌଣସି କାର୍ଡ ମିଳିଲା ନାହିଁ",
+        "add": "ଯୋଡନ୍ତୁ"
+      },
+      "list": {
+        "selected": "ଚୟନିତ କାର୍ଡ",
+        "noCards": "ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି କାର୍ଡ ଚୟନ କରାଯାଇ ନାହିଁ |",
+        "clickToAdd": "ଏଗୁଡ଼ିକୁ ଯୋଡିବା ପାଇଁ କାର୍ଡ ଉପରେ କ୍ଲିକ୍ କରନ୍ତୁ |",
+        "remove": "କାର୍ଡ କାଢନ୍ତୁ"
+      },
+      "form": {
+        "key": "କି",
+        "value": "ମୂଲ୍ୟ",
+        "enterKey": "କି ପ୍ରବେଶ କରନ୍ତୁ",
+        "enterValue": "ମୂଲ୍ୟ ପ୍ରବେଶ କରନ୍ତୁ",
+        "preview": "ପୂର୍ବାବଲୋକନ",
+        "previewChanges": "ପରିବର୍ତ୍ତନଗୁଡିକର ପୂର୍ବାବଲୋକନ",
+        "required": "ଏହି କ୍ଷେତ୍ର ଆବଶ୍ୟକ",
+        "pickDate": "ଏକ ତାରିଖ ବାଛନ୍ତୁ",
+        "select": "ଏକ ବିକଳ୍ପ ବାଛନ୍ତୁ",
+        "fallback": "କୌଣସି ଇନପୁଟ୍ ସ୍କିମା ବ୍ୟାଖ୍ୟା କରାଯାଇ ନାହିଁ | ସରଳ କି-ମୂଲ୍ୟ ଏଡିଟର୍ ବ୍ୟବହାର କରାଯାଉଛି |"
+      },
+      "modal": {
+        "resetTitle": "କନ୍ଫିଗରେସନ୍ ରିସେଟ୍ କରନ୍ତୁ",
+        "resetDesc": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ରିସେଟ୍ କରିବାକୁ ଚାହୁଁଛନ୍ତି? ସମସ୍ତ ଅସଂରକ୍ଷିତ ପରିବର୍ତ୍ତନ ନଷ୍ଟ ହୋଇଯିବ |",
+        "confirm": "ନିଶ୍ଚିତ କରନ୍ତୁ",
+        "cancel": "ବାତିଲ୍ କରନ୍ତୁ",
+        "backConfirm": "ଆପଣଙ୍କ ପାଖରେ ଅସଂରକ୍ଷିତ ପରିବର୍ତ୍ତନ ଅଛି | ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ପଛକୁ ଯିବାକୁ ଚାହୁଁଛନ୍ତି?"
+      },
+      "messages": {
+        "loadError": "ଡ୍ୟାସବୋର୍ଡ ଲୋଡ୍ କରିବାରେ ବିଫଳ",
+        "catalogError": "କାର୍ଡ କ୍ୟାଟଲଗ୍ ଲୋଡ୍ କରିବାରେ ବିଫଳ",
+        "added": "{{name}} ଯୋଡାଗଲା",
+        "removed": "କାର୍ଡ ବାହାର କରାଗଲା",
+        "removedName": "{{name}} ବାହାର କରାଗଲା",
+        "addFirst": "ସେଭ୍ କରିବା ପୂର୍ବରୁ ଅତିକମରେ ଗୋଟିଏ କାର୍ଡ ଯୋଡନ୍ତୁ",
+        "updateSuccess": "ଡ୍ୟାସବୋର୍ଡ ସଫଳତାର ସହ ଅପଡେଟ୍ ହେଲା!",
+        "createSuccess": "ଡ୍ୟାସବୋର୍ଡ ସଫଳତାର ସହ ସୃଷ୍ଟି ହେଲା!",
+        "saveError": "ଡ୍ୟାସବୋର୍ଡ ସେଭ୍ କରିବାରେ ବିଫଳ",
+        "resetSuccess": "କନ୍ଫିଗରେସନ୍ ରିସେଟ୍ ହେଲା"
+      },
+      "items": {
+        "user": {
+          "title": "ଉପଭୋକ୍ତା ଡ୍ୟାସବୋର୍ଡ",
+          "description": "ବ୍ୟକ୍ତିଗତ ଡ୍ୟାସବୋର୍ଡ କେବଳ ଆପଣଙ୍କ ପାଇଁ ଦୃଶ୍ୟମାନ"
+        },
+        "facility": {
+          "title": "ସୁବିଧା ଡ୍ୟାସବୋର୍ଡ",
+          "description": "ଆପଣଙ୍କ ସୁବିଧା ପାଇଁ ଅଂଶୀଦାର ଡ୍ୟାସବୋର୍ଡ"
+        },
+        "tenant": {
+          "title": "ଟେନାଣ୍ଟ ଡ୍ୟାସବୋର୍ଡ",
+          "description": "ସଂଗଠନ-ବ୍ୟାପୀ ଡ୍ୟାସବୋର୍ଡ"
+        },
+        "cardsCount": "{{count}} କାର୍ଡ",
+        "notConfigured": "କନ୍ଫିଗର୍ ହୋଇନାହିଁ",
+        "more": "+{{count}} ଅଧିକ",
+        "updated": "ଅପଡେଟ୍ ହୋଇଛି: {{date}}"
+      }
+    },
+    "settingsPage": {
+      "title": "ଅଧିକ ସେଟିଙ୍ଗ୍",
+      "description": "ଆପ୍ଲିକେସନ୍ ସେଟିଙ୍ଗ୍ ଏବଂ କନ୍ଫିଗରେସନ୍ ପରିଚାଳନା କରନ୍ତୁ",
+      "categories": {
+        "userAndSystem": "ବ୍ୟବହାରକାରୀ ଏବଂ ସିଷ୍ଟମ୍ ପରିଚାଳନା",
+        "organization": "ଅନୁଷ୍ଠାନ ପରିଚାଳନା",
+        "billing": "ବିଲିଂ କନଫିଗରେସନ୍"
+      },
+      "items": {
+        "dashboard": {
+          "title": "ଡ୍ୟାସବୋର୍ଡ କନ୍ଫିଗରେସନ୍",
+          "description": "ଡ୍ୟାସବୋର୍ଡ ସେଟିଙ୍ଗ୍"
+        },
+        "users": {
+          "title": "ଉପଯୋଗକର୍ତ୍ତା ପରିଚାଳନା",
+          "description": "ଉପଯୋଗକର୍ତ୍ତା ଖାତା ତିଆରି, ସମ୍ପାଦନ ଏବଂ ପରିଚାଳନା କରନ୍ତୁ"
+        },
+        "roles": {
+          "title": "ଭୂମିକା ପରିଚାଳନା",
+          "description": "ଭୂମିକା ଏବଂ ମୋଡ୍ୟୁଲ୍ ଆକ୍ସେସ୍ ନିୟନ୍ତ୍ରଣ ନିର୍ଦ୍ଧାରଣ କରନ୍ତୁ"
+        },
+        "facilities": {
+          "title": "ସୁବିଧା ପରିଚାଳନା",
+          "description": "ସୁବିଧା ତିଆରି, ସମ୍ପାଦନ ଏବଂ ପରିଚାଳନା କରନ୍ତୁ"
+        },
+        "tenant": {
+          "title": "ଟେନାଣ୍ଟ କନ୍ଫିଗରେସନ୍",
+          "description": "ଟେନାଣ୍ଟ ସେଟିଙ୍ଗ୍ ଦେଖନ୍ତୁ ଏବଂ ପରିଚାଳନା କରନ୍ତୁ"
+        },
+        "departments": {
+          "title": "ବିଭାଗ ପରିଚାଳନା",
+          "description": "କ୍ଲିନିକାଲ୍ ଏବଂ ଡାଇଗ୍ନୋଷ୍ଟିକ୍ ବିଭାଗ ପରିଚାଳନା କରନ୍ତୁ"
+        },
+        "employees": {
+          "title": "କର୍ମଚାରୀ ପରିଚାଳନା",
+          "description": "କର୍ମଚାରୀ ରେକର୍ଡ ଏବଂ ଅନବୋର୍ଡିଂ ପରିଚାଳନା କରନ୍ତୁ"
+        },
+        "tariffs": {
+          "title": "ଟାରିଫ୍ ପରିଚାଳନା",
+          "description": "ସେବା ମୂଲ୍ୟ ଏବଂ ଟାରିଫ୍ ପରିଚାଳନା କରନ୍ତୁ"
+        },
+        "payers": {
+          "title": "ପେୟର ପରିଚାଳନା",
+          "description": "ବୀମା ପେୟର ଏବଂ କର୍ପୋରେଟ୍ ଖାତା ପରିଚାଳନା କରନ୍ତୁ"
+        },
+        "serviceOrders": {
+          "title": "ସେବା ଅର୍ଡର",
+          "description": "ସେବା ଅର୍ଡର ଏବଂ ଅନୁରୋଧ ପରିଚାଳନା ଏବଂ ଟ୍ରାକ୍ କରନ୍ତୁ"
+        },
+        "diagnosis": {
+          "title": "ରୋଗ ନିର୍ଣ୍ଣୟ ପରିଚାଳନା",
+          "description": "ରୋଗ ନିର୍ଣ୍ଣୟ ମାଷ୍ଟର ଡାଟା ପରିଚାଳନା କରନ୍ତୁ"
+        },
+        "auditLogs": {
+          "title": "ଅଡିଟ୍ ଲଗ୍",
+          "description": "ସିଷ୍ଟମ୍ ଅଡିଟ୍ ଲଗ୍ ଦେଖନ୍ତୁ"
+        }
+      }
+    },
+    "diagnosisManagement": {
+        "title": "ରୋଗ ନିର୍ଣ୍ଣୟ ପରିଚାଳନା",
+        "description": "ରୋଗ ନିର୍ଣ୍ଣୟ ମାଷ୍ଟର ଡାଟା ଏବଂ ICD କୋଡ୍ ପରିଚାଳନା କରନ୍ତୁ",
+        "cardTitleList": "ରୋଗ ନିର୍ଣ୍ଣୟ ତାଲିକା",
+        "addDiagnosis": "ରୋଗ ନିର୍ଣ୍ଣୟ ଯୋଡନ୍ତୁ",
+        "addFirst": "ପ୍ରଥମ ରୋଗ ନିର୍ଣ୍ଣୟ ଯୋଡନ୍ତୁ",
+        "noDiagnoses": "କୌଣସି ରୋଗ ନିର୍ଣ୍ଣୟ ମିଳିଲା ନାହିଁ",
+        "table": {
+            "icdCode": "ICD କୋଡ୍",
+            "diagnosisName": "ରୋଗର ନାମ",
+            "actions": "କାର୍ଯ୍ୟ"
+        },
+        "form": {
+            "icdCode": "ICD କୋଡ୍",
+            "diagnosisName": "ରୋଗର ନାମ",
+            "icdCodePlaceholder": "ICD କୋଡ୍ ପ୍ରବେଶ କରନ୍ତୁ...",
+            "diagnosisNamePlaceholder": "ରୋଗର ନାମ ପ୍ରବେଶ କରନ୍ତୁ..."
+        },
+        "dialog": {
+            "addTitle": "ରୋଗ ନିର୍ଣ୍ଣୟ ଯୋଡନ୍ତୁ",
+            "editTitle": "ରୋଗ ନିର୍ଣ୍ଣୟ ସମ୍ପାଦନ କରନ୍ତୁ",
+            "add": "ରୋଗ ନିର୍ଣ୍ଣୟ ଯୋଡନ୍ତୁ",
+            "update": "ରୋଗ ନିର୍ଣ୍ଣୟ ଅପଡେଟ୍ କରନ୍ତୁ",
+            "cancel": "ବାତିଲ୍ କରନ୍ତୁ"
+        },
+        "validation": {
+            "icdCodeRequired": "ICD କୋଡ୍ ଆବଶ୍ୟକ",
+            "diagnosisNameRequired": "ରୋଗର ନାମ ଆବଶ୍ୟକ"
+        },
+        "success": {
+            "add": "ରୋଗ ନିର୍ଣ୍ଣୟ ସଫଳତାର ସହ ଯୋଡାଗଲା",
+            "update": "ରୋଗ ନିର୍ଣ୍ଣୟ ସଫଳତାର ସହ ଅପଡେଟ୍ ହେଲା",
+            "delete": "ରୋଗ ନିର୍ଣ୍ଣୟ ସଫଳତାର ସହ ହଟାଗଲା"
+        },
+        "error": {
+            "fetchFailed": "ରୋଗ ନିର୍ଣ୍ଣୟ ଆଣିବାରେ ବିଫଳ",
+            "addFailed": "ରୋଗ ନିର୍ଣ୍ଣୟ ଯୋଡିବାରେ ବିଫଳ",
+            "updateFailed": "ରୋଗ ନିର୍ଣ୍ଣୟ ଅପଡେଟ୍ କରିବାରେ ବିଫଳ",
+            "deleteFailed": "ରୋଗ ନିର୍ଣ୍ଣୟ ହଟାଇବାରେ ବିଫଳ"
+        },
+        "deleteModal": {
+            "title": "ରୋଗ ନିର୍ଣ୍ଣୟ ହଟାନ୍ତୁ",
+            "description": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ରୋଗ ନିର୍ଣ୍ଣୟ \"{{name}}\" କୁ ହଟାଇବାକୁ ଚାହୁଁଛନ୍ତି?",
+            "warning": "ଏହି କାର୍ଯ୍ୟ ପୂର୍ବବତ୍ ହୋଇପାରିବ ନାହିଁ |",
+            "confirm": "ହଟାନ୍ତୁ"
+        }
+    },
+    "userManagement": {
+      "title": "ଉପଯୋଗକର୍ତ୍ତା ପରିଚାଳନା",
+      "description": "ଉପଯୋଗକର୍ତ୍ତା, ଭୂମିକା ଏବଂ ଅନୁମତି ପରିଚାଳନା କରନ୍ତୁ",
+      "create": "ଉପଯୋଗକର୍ତ୍ତା ତିଆରି କରନ୍ତୁ",
+      "allUsers": "ସମସ୍ତ ଉପଯୋଗକର୍ତ୍ତା",
+      "viewAndManage": "ସିଷ୍ଟମରେ ଥିବା ସମସ୍ତ ଉପଯୋଗକର୍ତ୍ତାଙ୍କୁ ଦେଖନ୍ତୁ ଏବଂ ପରିଚାଳନା କରନ୍ତୁ",
+      "searchPlaceholder": "ନାମ କିମ୍ବା ଇମେଲ୍ ଦ୍ୱାରା ଖୋଜନ୍ତୁ...",
+      "filterStatus": "ସ୍ଥିତି ଅନୁଯାୟୀ ଫିଲ୍ଟର୍ କରନ୍ତୁ",
+      "filter": {
+        "all": "ସମସ୍ତ ଉପଯୋଗକର୍ତ୍ତା",
+        "active": "କେବଳ ସକ୍ରିୟ",
+        "inactive": "କେବଳ ନିଷ୍କ୍ରିୟ"
+      },
+      "table": {
+        "name": "ନାମ",
+        "email": "ଇମେଲ୍",
+        "employeeId": "କର୍ମଚାରୀ ଆଇଡି",
+        "roles": "ଭୂମିକା",
+        "facilities": "ସୁବିଧା",
+        "status": "ସ୍ଥିତି",
+        "actions": "କାର୍ଯ୍ୟ"
+      },
+      "status": {
+        "active": "ସକ୍ରିୟ",
+        "inactive": "ନିଷ୍କ୍ରିୟ"
+      },
+      "messages": {
+        "noUsers": "କୌଣସି ଉପଯୋଗକର୍ତ୍ତା ମିଳିଲା ନାହିଁ",
+        "adjustSearch": "ଆପଣଙ୍କ ସର୍ଚ୍ଚ ସଜାଡ଼ିବାକୁ ଚେଷ୍ଟା କରନ୍ତୁ",
+        "createFirst": "ଆରମ୍ଭ କରିବା ପାଇଁ ଆପଣଙ୍କର ପ୍ରଥମ ଉପଯୋଗକର୍ତ୍ତା ତିଆରି କରନ୍ତୁ",
+        "deleteSuccess": "ଉପଯୋଗକର୍ତ୍ତା ସଫଳତାର ସହ ହଟାଗଲା",
+        "deleteError": "ଉପଯୋଗକର୍ତ୍ତା ହଟାଇବାରେ ବିଫଳ",
+        "statusSuccess": "ଉପଯୋଗକର୍ତ୍ତା ସଫଳତାର ସହ {{status}} ହେଲା",
+        "statusError": "ଉପଯୋଗକର୍ତ୍ତା ସ୍ଥିତି ଅପଡେଟ୍ କରିବାରେ ବିଫଳ",
+        "loadError": "ଉପଯୋଗକର୍ତ୍ତା ଲୋଡ୍ କରିବାରେ ବିଫଳ",
+        "createSuccess": "ଉପଯୋଗକର୍ତ୍ତା ସଫଳତାର ସହ ତିଆରି ହେଲା",
+        "updateSuccess": "ଉପଯୋଗକର୍ତ୍ତା ସଫଳତାର ସହ ଅପଡେଟ୍ ହେଲା",
+        "fillRequired": "ଦୟାକରି ସମସ୍ତ ଆବଶ୍ୟକ କ୍ଷେତ୍ର ପୂରଣ କରନ୍ତୁ",
+        "assignRole": "ଦୟାକରି ଅତିକମରେ ଗୋଟିଏ ଭୂମିକା ନ୍ୟସ୍ତ କରନ୍ତୁ",
+        "assignFacility": "ଦୟାକରି ଅତିକମରେ ଗୋଟିଏ ସୁବିଧା ନ୍ୟସ୍ତ କରନ୍ତୁ",
+        "noTenant": "କୌଣସି ଟେନାଣ୍ଟ ସୂଚନା ଉପଲବ୍ଧ ନାହିଁ | ଦୟାକରି ପୁନର୍ବାର ଲଗ୍ ଇନ୍ କରନ୍ତୁ |",
+        "emailInUse": "ଇମେଲ୍ ଠିକଣା ପୂର୍ବରୁ ବ୍ୟବହାର ହେଉଛି",
+        "conflict": "ଦ୍ୱନ୍ଦ୍ୱ ତ୍ରୁଟି ଘଟିଲା",
+        "createError": "ଉପଯୋଗକର୍ତ୍ତା ତିଆରି କରିବାରେ ବିଫଳ",
+        "updateError": "ଉପଯୋଗକର୍ତ୍ତା ଅପଡେଟ୍ କରିବାରେ ବିଫଳ",
+        "noChanges": "ଅପଡେଟ୍ କରିବାକୁ କୌଣସି ପରିବର୍ତ୍ତନ ନାହିଁ"
+      },
+      "deleteModal": {
+        "title": "ଉପଯୋଗକର୍ତ୍ତା ହଟାନ୍ତୁ",
+        "description": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ {{name}} କୁ ହଟାଇବାକୁ ଚାହୁଁଛନ୍ତି? ଏହି କାର୍ଯ୍ୟ ପୂର୍ବବତ୍ ହୋଇପାରିବ ନାହିଁ |",
+        "confirm": "ହଟାନ୍ତୁ",
+        "cancel": "ବାତିଲ୍ କରନ୍ତୁ"
+      },
+      "form": {
+        "createTitle": "ନୂତନ ଉପଯୋଗକର୍ତ୍ତା ତିଆରି କରନ୍ତୁ",
+        "createDescription": "ସିଷ୍ଟମରେ ଏକ ନୂତନ ଉପଯୋଗକର୍ତ୍ତା ଯୋଡନ୍ତୁ",
+        "editTitle": "ଉପଯୋଗକର୍ତ୍ତା ବିବରଣୀ ସମ୍ପାଦନ କରନ୍ତୁ",
+        "viewTitle": "ଉପଯୋଗକର୍ତ୍ତା ବିବରଣୀ ଦେଖନ୍ତୁ ଏବଂ ପରିଚାଳନା କରନ୍ତୁ",
+        "userInformation": "ଉପଯୋଗକର୍ତ୍ତା ସୂଚନା",
+        "fillDetails": "ଏକ ନୂତନ ଉପଯୋଗକର୍ତ୍ତା ଖାତା ତିଆରି କରିବାକୁ ନିମ୍ନରେ ବିବରଣୀ ପୂରଣ କରନ୍ତୁ",
+        "externalUser": "ବାହ୍ୟ ଉପଯୋଗକର୍ତ୍ତା",
+        "internalUser": "ଆଭ୍ୟନ୍ତରୀଣ ଉପଯୋଗକର୍ତ୍ତା",
+        "externalUserDesc": "ଉପଯୋଗକର୍ତ୍ତା ସଂଗଠନ ବାହାରେ ଅଛନ୍ତି",
+        "internalUserDesc": "ଉପଯୋଗକର୍ତ୍ତା ଜଣେ ଆଭ୍ୟନ୍ତରୀଣ କର୍ମଚାରୀ",
+        "employee": "କର୍ମଚାରୀ",
+        "employeePlaceholder": "କର୍ମଚାରୀ ଚୟନ କରନ୍ତୁ...",
+        "employeeId": "କର୍ମଚାରୀ ଆଇଡି",
+        "employeeIdOptional": "କର୍ମଚାରୀ ଆଇଡି (ବୈକଳ୍ପିକ)",
+        "firstName": "ପ୍ରଥମ ନାମ",
+        "middleName": "ମଧ୍ୟ ନାମ",
+        "lastName": "ଶେଷ ନାମ",
+        "email": "ଇମେଲ୍",
+        "password": "ପାସୱାର୍ଡ",
+        "phone": "ଫୋନ୍ ନମ୍ବର",
+        "mobile": "ମୋବାଇଲ୍",
+        "roles": "ଭୂମିକା",
+        "selectRoles": "ଭୂମିକା ଚୟନ କରନ୍ତୁ",
+        "facilities": "ସୁବିଧା",
+        "selectFacilities": "ସୁବିଧା ଚୟନ କରନ୍ତୁ",
+        "facilitiesHint": "କର୍ମଚାରୀ ରେକର୍ଡରୁ ସୁବିଧାଗୁଡ଼ିକ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ପୂରଣ ହୁଏ | ଆପଣ ଆବଶ୍ୟକ ଅନୁଯାୟୀ ଯୋଡିପାରିବେ କିମ୍ବା କାଢିପାରିବେ |",
+        "active": "ସକ୍ରିୟ",
+        "cancel": "ବାତିଲ୍ କରନ୍ତୁ",
+        "save": "ପରିବର୍ତ୍ତନ ସେଭ୍ କରନ୍ତୁ",
+        "edit": "ଉପଯୋଗକର୍ତ୍ତା ସମ୍ପାଦନ କରନ୍ତୁ",
+        "delete": "ଉପଯୋଗକର୍ତ୍ତା ହଟାନ୍ତୁ",
+        "personalInfo": "ବ୍ୟକ୍ତିଗତ ସୂଚନା",
+        "tenantInfo": "ଟେନାଣ୍ଟ ସୂଚନା",
+        "tenantName": "ଟେନାଣ୍ଟ ନାମ",
+        "tenantRoles": "ଟେନାଣ୍ଟ ଭୂମିକା",
+        "tenantFacilities": "ଟେନାଣ୍ଟ ସୁବିଧା",
+        "noRoles": "କୌଣସି ଭୂମିକା ନ୍ୟସ୍ତ କରାଯାଇ ନାହିଁ",
+        "noFacilities": "କୌଣସି ସୁବିଧା ନ୍ୟସ୍ତ କରାଯାଇ ନାହିଁ",
+        "backToUsers": "ଉପଯୋଗକର୍ତ୍ତାଙ୍କ ନିକଟକୁ ଫେରିଯାଆନ୍ତୁ",
+        "userNotFound": "ଉପଯୋଗକର୍ତ୍ତା ମିଳିଲା ନାହିଁ",
+        "assignFacilities": "ସୁବିଧା ନ୍ୟସ୍ତ କରନ୍ତୁ",
+        "assignRoles": "ଭୂମିକା ନ୍ୟସ୍ତ କରନ୍ତୁ",
+        "selectedFacilities": "ଚୟନିତ ସୁବିଧା:",
+        "selectedRoles": "ଚୟନିତ ଭୂମିକା:",
+        "loadingEmployees": "କର୍ମଚାରୀ ଲୋଡ୍ ହେଉଛି...",
+        "loadingMore": "ଅଧିକ ଲୋଡ୍ ହେଉଛି...",
+        "noEmployees": "କୌଣସି କର୍ମଚାରୀ ମିଳିଲା ନାହିଁ |"
+      }
+    },
+    "roleManagement": {
+      "title": "ଭୂମିକା ପରିଚାଳନା",
+      "description": "ଭୂମିକା ଏବଂ ଅନୁମତି ପରିଚାଳନା କରନ୍ତୁ",
+      "create": "ଭୂମିକା ତିଆରି କରନ୍ତୁ",
+      "edit": "ଭୂମିକା ସମ୍ପାଦନ କରନ୍ତୁ",
+      "delete": "ଭୂମିକା ହଟାନ୍ତୁ",
+      "roleName": "ଭୂମିକା ନାମ",
+      "permissions": "ଅନୁମତି",
+      "moduleName": "ମୋଡ୍ୟୁଲ୍ ନାମ",
+      "read": "ପଢନ୍ତୁ",
+      "write": "ଲେଖନ୍ତୁ",
+      "scope": "ସ୍କୋପ୍",
+      "dataMasking": "ଡେଟା ମାସ୍କିଂ",
+      "visible": "ଡେଟା ଦୃଶ୍ୟମାନ",
+      "masked": "ଡେଟା ମାସ୍କ ହୋଇଛି",
+      "messages": {
+        "roleNameRequired": "ଭୂମିକା ନାମ ଆବଶ୍ୟକ",
+        "permissionRequired": "ଅତିକମରେ ଗୋଟିଏ ଅନୁମତି ଦିଆଯିବା ଆବଶ୍ୟକ",
+        "createSuccess": "ଭୂମିକା ସଫଳତାର ସହ ତିଆରି ହେଲା",
+        "updateSuccess": "ଭୂମିକା ସଫଳତାର ସହ ଅପଡେଟ୍ ହେଲା",
+        "deleteSuccess": "ଭୂମିକା ସଫଳତାର ସହ ହଟାଗଲା",
+        "loadError": "ଭୂମିକା ଲୋଡ୍ କରିବାରେ ବିଫଳ",
+        "createError": "ଭୂମିକା ତିଆରି କରିବାରେ ବିଫଳ",
+        "updateError": "ଭୂମିକା ଅପଡେଟ୍ କରିବାରେ ବିଫଳ",
+        "deleteError": "ଭୂମିକା ହଟାଇବାରେ ବିଫଳ",
+        "existsError": "ଭୂମିକା ପୂର୍ବରୁ ଅଛି"
+      },
+      "deleteModal": {
+        "title": "ଭୂମିକା ହଟାନ୍ତୁ",
+        "description": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଏହି ଭୂମିକା ହଟାଇବାକୁ ଚାହୁଁଛନ୍ତି?"
+      },
+      "roleSwitcher": {
+        "selectRole": "ଭୂମିକା ଚୟନ କରନ୍ତୁ",
+        "switchRole": "ଭୂମିକା ପରିବର୍ତ୍ତନ କରନ୍ତୁ"
+      },
+      "modules": {
+        "visitList": "ଭିଜିଟ୍ ତାଲିକା",
+        "emrForm": "EMR ଫର୍ମ"
+      },
+      "sections": {
+        "vitals": "ଭାଇଟାଲ୍ସ",
+        "chiefComplaint": "ମୁଖ୍ୟ ଅଭିଯୋଗ",
+        "diagnosis": "ନିଦାନ",
+        "history": "ଇତିହାସ",
+        "prescriptions": "ପ୍ରେସକ୍ରିପସନ୍",
+        "services": "ସେବା",
+        "instructions": "ନିର୍ଦ୍ଦେଶାବଳୀ",
+        "transcript": "ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ",
+        "illustrations": "ଚିକିତ୍ସା ଚିତ୍ର"
+      }
+    },
+    "tenantConfiguration": {
+      "title": "ଟେନାଣ୍ଟ୍ (Tenant) କନଫିଗ୍ୱାରେସନ୍",
+      "description": "ଆପଣଙ୍କର ଟେନାଣ୍ଟ୍ ସେଟିଂସ୍ ପରିଚାଳନା କରନ୍ତୁ",
+      "deleteTooltip": "ଆପଣଙ୍କର ଟେନାଣ୍ଟ୍ ଡିଲିଟ୍ କରିବାକୁ, ଦୟାକରି Squbix Digital ସହାୟତା ଟିମ୍ ସହିତ ଯୋଗାଯୋଗ କରନ୍ତୁ",
+      "viewTerms": "ସର୍ତ୍ତାବଳୀ ଦେଖନ୍ତୁ",
+      "branding": {
+        "title": "ଟେନାଣ୍ଟ୍ ବ୍ରାଣ୍ଡିଂ",
+        "description": "ପ୍ଲାଟଫର୍ମକୁ ବ୍ୟକ୍ତିଗତ କରିବାକୁ ଏକ ଲୋଗୋ ଅପଲୋଡ୍ କରନ୍ତୁ",
+        "logoLabel": "ଟେନାଣ୍ଟ୍ ଲୋଗୋ",
+        "tenantImageLabel": "ଟେନାଣ୍ଟ୍ ଚିତ୍ର",
+        "logoHelp": "PNG, JPG କିମ୍ବା WebP 2MB ପର୍ଯ୍ୟନ୍ତ",
+        "upload": "ଲୋଗୋ ଅପଲୋଡ୍ କରନ୍ତୁ",
+        "uploading": "ଅପଲୋଡ୍ ହେଉଛି...",
+        "logoNote": "ଲୋଗୋ ପରିବର୍ତ୍ତନଗୁଡିକ ତୁରନ୍ତ ଡ୍ୟାଶବୋର୍ଡ ଏବଂ ଡକ୍ୟୁମେଣ୍ଟଗୁଡିକରେ ପ୍ରଭାବଶାଳୀ ହୁଏ"
+      },
+      "basicInfo": {
+        "title": "ମୌଳିକ ସୂଚନା",
+        "description": "ମୂଳ ଟେନାଣ୍ଟ୍ ବିବରଣୀ ଏବଂ ଯୋଗାଯୋଗ ସୂଚନା",
+        "tenantName": "ଟେନାଣ୍ଟ୍ ନାମ",
+        "email": "ଇମେଲ୍",
+        "phone": "ଫୋନ୍",
+        "addressLine": "ଠିକଣା ଲାଇନ୍",
+        "city": "ସହର",
+        "state": "ରାଜ୍ୟ",
+        "country": "ଦେଶ",
+        "pinCode": "ପିନ୍ କୋଡ୍",
+        "placeholders": {
+            "tenantName": "ଟେନାଣ୍ଟ୍ ନାମ ପ୍ରବେଶ କରନ୍ତୁ",
+            "email": "admin@example.com",
+            "phone": "ଉଦାହରଣ +911234567890",
+            "addressLine": "ସାହି ଠିକଣା",
+            "city": "ସହର",
+            "state": "ରାଜ୍ୟ",
+            "country": "ଦେଶ",
+            "pinCode": "ପିନ୍ କୋଡ୍"
+        },
+        "helpers": {
+            "phone": "ଆନ୍ତର୍ଜାତୀୟ ନମ୍ବର ପାଇଁ ଦେଶ କୋଡ୍ ବ୍ୟବହାର କରନ୍ତୁ"
+        }
+      },
+      "facilityProperties": {
+        "title": "ସୁବିଧା ଗୁଣାବଳୀ",
+        "description": "ସୁବିଧା-ନିର୍ଦ୍ଦିଷ୍ଟ ସେଟିଂସ୍ କନଫିଗର୍ କରନ୍ତୁ",
+        "bedCount": "ବେଡ୍ ସଂଖ୍ୟା",
+        "noOfFacilities": "ସୁବିଧା ସଂଖ୍ୟା",
+        "emergencyServices": "ଜରୁରୀକାଳୀନ ସେବା",
+        "placeholders": {
+            "bedCount": "ଉଦାହରଣ 120",
+            "noOfFacilities": "ଉଦାହରଣ 4"
+        },
+        "descriptions": {
+            "bedCount": "କାର୍ଯ୍ୟକ୍ଷମ ବେଡ୍ ର ମୋଟ ସଂଖ୍ୟା",
+            "noOfFacilities": "ଯଦି ପ୍ରଯୁଜ୍ୟ, ଉପଗ୍ରହ କେନ୍ଦ୍ରଗୁଡିକ ଅନ୍ତର୍ଭୂକ୍ତ କରନ୍ତୁ",
+            "emergencyServices": "24/7 ଜରୁରୀକାଳୀନ ଉପଲବ୍ଧତା ସକ୍ଷମ କରନ୍ତୁ"
+        }
+      },
+      "technicalConfig": {
+        "title": "ଯାନ୍ତ୍ରିକ କନଫିଗ୍ୱାରେସନ୍",
+        "description": "ଡାଟାବେସ୍ ଏବଂ ଷ୍ଟୋରେଜ୍ ସେଟିଂସ୍",
+        "schema": "ଟେନାଣ୍ଟ୍ ସ୍କିମା (Schema)",
+        "bucket": "ଟେନାଣ୍ଟ୍ ବକେଟ୍ (Bucket)",
+        "descriptions": {
+            "schema": "ଡାଟାବେସ୍ ସ୍କିମା ପରିଚୟକାରୀ",
+            "bucket": "ଫାଇଲ୍ ଅପଲୋଡ୍ ଏବଂ ସମ୍ପତ୍ତି ପାଇଁ ବ୍ୟବହୃତ ହୁଏ"
+        }
+      },
+      "tenantSettings": {
+        "title": "ଟେନାଣ୍ଟ୍ ସେଟିଂସ୍",
+        "description": "ଟେନାଣ୍ଟ୍ ଆଚରଣ ଏବଂ ସ୍ଥିତି କନଫିଗର୍ କରନ୍ତୁ",
+        "multiFacility": "ବହୁ-ସୁବିଧା ସମର୍ଥନ",
+        "activeStatus": "ସକ୍ରିୟ ସ୍ଥିତି",
+        "descriptions": {
+            "multiFacility": "ଏହି ଟେନାଣ୍ଟ୍ ଅଧୀନରେ ଏକାଧିକ ସୁବିଧା ଅନୁମତି ଦିଅନ୍ତୁ",
+            "activeStatus": "ଟେନାଣ୍ଟ୍ ବର୍ତ୍ତମାନ ସକ୍ରିୟ ଏବଂ ଉପଲବ୍ଧ ଅଟେ"
+        }
+      },
+      "actions": {
+        "reviewNote": "ସେଭ୍ କରିବା ପୂର୍ବରୁ ଆପଣଙ୍କର ପରିବର୍ତ୍ତନଗୁଡ଼ିକୁ ଯତ୍ନର ସହିତ ସମୀକ୍ଷା କରନ୍ତୁ | ଯାନ୍ତ୍ରିକ କନଫିଗ୍ୱାରେସନ୍ ଲକ୍ ରହିଛି |",
+        "reset": "ରିସେଟ୍ କରନ୍ତୁ",
+        "save": "ପରିବର୍ତ୍ତନ ସେଭ୍ କରନ୍ତୁ",
+        "saving": "ସେଭ୍ ହେଉଛି..."
+      },
+      "validation": {
+        "digitsOnly": "କେବଳ ଅଙ୍କ ବ୍ୟବହାର କରନ୍ତୁ",
+        "nameRequired": "ଟେନାଣ୍ଟ୍ ନାମ ଆବଶ୍ୟକ",
+        "emailRequired": "ବୈଧ ଇମେଲ୍ ଆବଶ୍ୟକ",
+        "phoneInvalid": "ଏକ ବୈଧ ଫୋନ୍ ନମ୍ବର ପ୍ରବେଶ କରନ୍ତୁ (10-15 ଅଙ୍କ)",
+        "addressLineRequired": "ଠିକଣା ଲାଇନ୍ ଆବଶ୍ୟକ",
+        "cityRequired": "ସହର ଆବଶ୍ୟକ",
+        "stateRequired": "ରାଜ୍ୟ ଆବଶ୍ୟକ",
+        "countryRequired": "ଦେଶ ଆବଶ୍ୟକ",
+        "pinCodeRequired": "ପିନ୍ କୋଡ୍ ଆବଶ୍ୟକ",
+        "schemaRequired": "ଟେନାଣ୍ଟ୍ ସ୍କିମା ଆବଶ୍ୟକ",
+        "bucketRequired": "ଟେନାଣ୍ଟ୍ ବକେଟ୍ ଆବଶ୍ୟକ"
+      },
+      "messages": {
+        "noTenant": "କୌଣସି ଟେନାଣ୍ଟ୍ ଚୟନ କରାଯାଇ ନାହିଁ",
+        "loadError": "ଟେନାଣ୍ଟ୍ କନଫିଗ୍ୱାରେସନ୍ ଲୋଡ୍ କରିବାରେ ବିଫଳ",
+        "validImage": "ଦୟାକରି ଏକ ବୈଧ ଇମେଜ୍ ଫାଇଲ୍ ଚୟନ କରନ୍ତୁ",
+        "sizeLimit": "ଲୋଗୋ 2MB ରୁ କମ୍ ହେବା ଉଚିତ୍",
+        "uploadSuccess": "ଟେନାଣ୍ଟ୍ ଲୋଗୋ ସଫଳତାର ସହିତ ଅପଡେଟ୍ ହୋଇଛି",
+        "uploadError": "ଟେନାଣ୍ଟ୍ ଲୋଗୋ ଅପଲୋଡ୍ କରିବାରେ ବିଫଳ",
+        "updateSuccess": "ଟେନାଣ୍ଟ୍ କନଫିଗ୍ୱାରେସନ୍ ସଫଳତାର ସହିତ ଅପଡେଟ୍ ହୋଇଛି",
+        "updateError": "ଟେନାଣ୍ଟ୍ କନଫିଗ୍ୱାରେସନ୍ ଅପଡେଟ୍ କରିବାରେ ବିଫଳ"
+      },
+      "sequence": {
+        "title": "କ୍ରମ ବିନ୍ୟାସ",
+        "description": "ସିଷ୍ଟମ୍ କ୍ରମ ଦେଖନ୍ତୁ ଏବଂ ପରିଚାଳନା କରନ୍ତୁ",
+        "openButton": "କ୍ରମ ବିନ୍ୟାସ",
+        "configure": "କ୍ରମ ବିନ୍ୟାସ କରନ୍ତୁ",
+        "loading": "କ୍ରମ ଲୋଡ୍ ହେଉଛି...",
+        "noSequences": "କୌଣସି କ୍ରମ ମିଳିଲା ନାହିଁ",
+        "fetchError": "କ୍ରମ ଲୋଡ୍ କରିବାରେ ବିଫଳ",
+        "deleteConfirmTitle": "କ୍ରମ ଡିଲିଟ୍ କରନ୍ତୁ",
+        "deleteConfirmDesc": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ କ୍ରମ \"{{id}}\" କୁ ଡିଲିଟ୍ କରିବାକୁ ଚାହୁଁଛନ୍ତି? ଏହି କାର୍ଯ୍ୟ ପୂର୍ବବତ କରାଯାଇପାରିବ ନାହିଁ |",
+        "deleteSuccess": "କ୍ରମ ସଫଳତାର ସହ ଡିଲିଟ୍ ହେଲା",
+        "deleteError": "କ୍ରମ ଡିଲିଟ୍ କରିବାରେ ବିଫଳ",
+        "table": {
+          "id": "ମଡ୍ୟୁଲ୍ / ID",
+          "prefix": "ଉପସର୍ଗ (Prefix)",
+          "suffix": "ପ୍ରତ୍ୟୟ (Suffix)",
+          "padding": "ପ୍ୟାଡିଂ",
+          "resetType": "ରିସେଟ୍ ପ୍ରକାର",
+          "createdAt": "ରେ ତିଆରି",
+          "actions": "କାର୍ଯ୍ୟ"
+        },
+        "create": {
+          "title": "ନୂତନ କ୍ରମ ତିଆରି କରନ୍ତୁ",
+          "description": "ଏକ ମଡ୍ୟୁଲ୍ ପାଇଁ ନୂତନ କ୍ରମ ବିନ୍ୟାସ କରନ୍ତୁ |",
+          "button": "ନୂତନ କ୍ରମ ତିଆରି କରନ୍ତୁ",
+          "module": "ମଡ୍ୟୁଲ୍",
+          "sectionWide": "ସେକ୍ସନ୍ ୱାଇଡ୍",
+          "facilityId": "ସୁବିଧା ID",
+          "submit": "ତିଆରି କରନ୍ତୁ",
+          "success": "କ୍ରମ ସଫଳତାର ସହ ତିଆରି ହେଲା",
+          "error": "କ୍ରମ ତିଆରି କରିବାରେ ବିଫଳ"
+        },
+        "edit": {
+          "title": "କ୍ରମ ସମ୍ପାଦନ କରନ୍ତୁ",
+          "description": "କ୍ରମ ବିନ୍ୟାସ ପରିବର୍ତ୍ତନ କରନ୍ତୁ",
+          "resetType": "ରିସେଟ୍ ପ୍ରକାର",
+          "padding": "ପ୍ୟାଡିଂ",
+          "prefix": "ଉପସର୍ଗ (Prefix)",
+          "suffix": "ପ୍ରତ୍ୟୟ (Suffix)",
+          "success": "କ୍ରମ ସଫଳତାର ସହ ଅପଡେଟ୍ ହେଲା",
+          "error": "କ୍ରମ ଅପଡେଟ୍ କରିବାରେ ବିଫଳ",
+          "save": "ପରିବର୍ତ୍ତନ ସେଭ୍ କରନ୍ତୁ",
+          "cancel": "ବାତିଲ୍ କରନ୍ତୁ"
+        }
+      }
+    },
+    "facilityManagement": {
+      "title": "ସୁବିଧା ପରିଚାଳନା",
+      "description": "ସ୍ୱାସ୍ଥ୍ୟ ସେବା ସୁବିଧା ପରିଚାଳନା କରନ୍ତୁ",
+      "create": "ସୁବିଧା ସୃଷ୍ଟି କରନ୍ତୁ",
+      "allFacilities": {
+        "title": "ସମସ୍ତ ସୁବିଧା",
+        "description": "ସିଷ୍ଟମରେ ଥିବା ସମସ୍ତ ସୁବିଧା ଦେଖନ୍ତୁ ଏବଂ ପରିଚାଳନା କରନ୍ତୁ",
+        "notFound": "କୌଣସି ସୁବିଧା ମିଳିଲା ନାହିଁ"
+      },
+      "columns": {
+        "name": "ନାମ",
+        "email": "ଇମେଲ୍",
+        "phone": "ଫୋନ୍",
+        "address": "ଠିକଣା",
+        "status": "ସ୍ଥିତି",
+        "actions": "କାର୍ଯ୍ୟ"
+      },
+      "dialog": {
+        "createTitle": "ନୂତନ ସୁବିଧା ସୃଷ୍ଟି କରନ୍ତୁ",
+        "editTitle": "ସୁବିଧା ସମ୍ପାଦନ କରନ୍ତୁ",
+        "createDescription": "ସିଷ୍ଟମରେ ଏକ ନୂତନ ସୁବିଧା ଯୋଡନ୍ତୁ",
+        "editDescription": "ସୁବିଧା ସୂଚନା ଅପଡେଟ୍ କରନ୍ତୁ",
+        "facilityImage": "ସୁବିଧା ଚିତ୍ର",
+        "uploadHelp": "ଏହି ସୁବିଧା ପାଇଁ ଏକ ଫଟୋ ଅପଲୋଡ୍ କରନ୍ତୁ",
+        "upload": "ଅପଲୋଡ୍ କରନ୍ତୁ",
+        "uploading": "ଅପଲୋଡ୍ ହେଉଛି...",
+        "facilityName": "ସୁବିଧା ନାମ",
+        "email": "ଇମେଲ୍",
+        "phone": "ଫୋନ୍",
+        "addressLine": "ଠିକଣା ଲାଇନ୍",
+        "city": "ସହର",
+        "state": "ରାଜ୍ୟ",
+        "country": "ଦେଶ",
+        "pinCode": "ପିନ୍ କୋଡ୍",
+        "bedCount": "ବେଡ୍ ସଂଖ୍ୟା",
+        "emergencyAvailable": "ଜରୁରୀକାଳୀନ ସେବା ଉପଲବ୍ଧ",
+        "active": "ସକ୍ରିୟ",
+        "cancel": "ବାତିଲ୍ କରନ୍ତୁ",
+        "createAction": "ସୃଷ୍ଟି କରନ୍ତୁ",
+        "updateAction": "ଅପଡେଟ୍ କରନ୍ତୁ",
+        "creating": "ସୃଷ୍ଟି ହେଉଛି...",
+        "updating": "ଅପଡେଟ୍ ହେଉଛି...",
+        "placeholders": {
+            "name": "ଆପୋଲୋ ହସ୍ପିଟାଲ୍",
+            "email": "facility@hospital.com",
+            "phone": "7787041944",
+            "address": "ସାହି ଠିକଣା",
+            "city": "ସହର",
+            "state": "ରାଜ୍ୟ",
+            "country": "ଦେଶ",
+            "pinCode": "ପିନ୍ କୋଡ୍",
+            "bedCount": "100"
+        }
+      },
+      "deleteModal": {
+        "title": "ସୁବିଧା ଡିଲିଟ୍ କରନ୍ତୁ",
+        "description": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଡିଲିଟ୍ କରିବାକୁ ଚାହୁଁଛନ୍ତି",
+        "warning": "ଏହି କାର୍ଯ୍ୟକୁ ଫେରାଇ ଅଣାଯାଇପାରିବ ନାହିଁ | ଏହି ସୁବିଧା ସହିତ ଜଡିତ ସମସ୍ତ ଡାଟା ସ୍ଥାୟୀ ଭାବରେ ଅପସାରିତ ହେବ |",
+        "confirm": "ଡିଲିଟ୍ କରନ୍ତୁ",
+        "deleting": "ଡିଲିଟ୍ ହେଉଛି..."
+      },
+      "messages": {
+        "fetchError": "ସୁବିଧା ଆଣିବାରେ ବିଫଳ",
+        "imageError": "ଦୟାକରି ଏକ ବୈଧ ଇମେଜ୍ ଫାଇଲ୍ ଚୟନ କରନ୍ତୁ",
+        "sizeError": "ଲୋଗୋ 2MB ରୁ କମ୍ ହେବା ଉଚିତ୍",
+        "uploadSuccess": "ଇମେଜ୍ ସଫଳତାର ସହିତ ଅପଲୋଡ୍ ହୋଇଛି",
+        "uploadError": "ସୁବିଧା ଚିତ୍ର ଅପଲୋଡ୍ କରିବାରେ ବିଫଳ",
+        "statusSuccess": "ସୁବିଧା ସ୍ଥିତି ସଫଳତାର ସହିତ ଅପଡେଟ୍ ହୋଇଛି",
+        "statusError": "ସୁବିଧା ସ୍ଥିତି ଅପଡେଟ୍ କରିବାରେ ବିଫଳ",
+        "deleteSuccess": "ସୁବିଧା ସଫଳତାର ସହିତ ଡିଲିଟ୍ ହୋଇଛି",
+        "deleteError": "ସୁବିଧା ଡିଲିଟ୍ କରିବାରେ ବିଫଳ",
+        "requiredFields": "ଦୟାକରି ସମସ୍ତ ଆବଶ୍ୟକ କ୍ଷେତ୍ର ପୂରଣ କରନ୍ତୁ",
+        "createSuccess": "ସୁବିଧା ସଫଳତାର ସହିତ ସୃଷ୍ଟି ହୋଇଛି",
+        "createError": "ସୁବିଧା ସୃଷ୍ଟି କରିବାରେ ବିଫଳ",
+        "noChanges": "କୌଣସି ପରିବର୍ତ୍ତନ ଚିହ୍ନଟ ହୋଇନାହିଁ",
+        "updateSuccess": "ସୁବିଧା ସଫଳତାର ସହିତ ଅପଡେଟ୍ ହୋଇଛି",
+        "updateError": "ସୁବିଧା ଅପଡେଟ୍ କରିବାରେ ବିଫଳ"
+      }
+    },
+    "departmentManagement": {
+      "title": "ବିଭାଗ ପରିଚାଳନା",
+      "descriptionCreate": "ଆପଣଙ୍କର ପ୍ରାରମ୍ଭିକ ବିଭାଗ ତାଲିକା ସେଟଅପ୍ କରନ୍ତୁ",
+      "descriptionManage": "କ୍ଲିନିକାଲ୍ ଏବଂ ଡାଇଗ୍ନୋଷ୍ଟିକ୍ ବିଭାଗଗୁଡିକ ପରିଚାଳନା କରନ୍ତୁ",
+      "pendingCreation": "ସୃଷ୍ଟି ବିଚାରାଧୀନ ଅଛି...",
+      "stats": {
+        "total": "ମୋଟ ବିଭାଗ",
+        "clinical": "କ୍ଲିନିକାଲ୍",
+        "diagnostic": "ଡାଇଗ୍ନୋଷ୍ଟିକ୍"
+      },
+      "cardTitleCreate": "ବିଭାଗ ସୃଷ୍ଟି କରନ୍ତୁ",
+      "cardTitleList": "ବିଭାଗ ତାଲିକା",
+      "addDepartment": "ବିଭାଗ ଯୋଡନ୍ତୁ",
+      "createConfiguration": "କନଫିଗରେସନ୍ ସୃଷ୍ଟି କରନ୍ତୁ",
+      "addFirst": "ଆପଣଙ୍କର ପ୍ରଥମ ବିଭାଗ ଯୋଡନ୍ତୁ",
+      "noDepartments": "କୌଣସି ବିଭାଗ ମିଳିଲା ନାହିଁ",
+      "table": {
+        "type": "ପ୍ରକାର",
+        "image": "ଛବି",
+        "name": "ନାମ",
+        "sub": "ଉପ",
+        "actions": "କାର୍ଯ୍ୟ"
+      },
+      "types": {
+        "clinical": "କ୍ଲିନିକାଲ୍",
+        "diagnostic": "ଡାଇଗ୍ନୋଷ୍ଟିକ୍"
+      },
+      "form": {
+        "typeLabel": "ପ୍ରକାର *",
+        "nameLabel": "ନାମ *",
+        "subLabel": "ଉପ (ବୈକଳ୍ପିକ)",
+        "imageLabel": "ବିଭାଗ ଛବି",
+        "imageHelp": "ଏହି ବିଭାଗ ପାଇଁ ଏକ ଛବି ଅପଲୋଡ୍ କରନ୍ତୁ (ଅଧିକତମ 2MB)।",
+        "upload": "ଅପଲୋଡ୍",
+        "uploading": "ଅପଲୋଡ୍ ହେଉଛି...",
+        "namePlaceholder": "ଯେପରିକି, କାର୍ଡିଓଲୋଜି",
+        "subPlaceholder": "ଯେପରିକି, ସିଟି, ଏମଆରଆଇ",
+        "selectType": "ପ୍ରକାର ଚୟନ କରନ୍ତୁ"
+      },
+      "dialog": {
+        "editTitle": "ବିଭାଗ ସମ୍ପାଦନ କରନ୍ତୁ",
+        "addTitle": "ବିଭାଗ ଯୋଡନ୍ତୁ",
+        "cancel": "ବାତିଲ୍ କରନ୍ତୁ",
+        "update": "ଅପଡେଟ୍ କରନ୍ତୁ",
+        "add": "ଯୋଡନ୍ତୁ"
+      },
+      "validation": {
+        "typeRequired": "ପ୍ରକାର ଆବଶ୍ୟକ",
+        "nameRequired": "ନାମ ଆବଶ୍ୟକ",
+        "duplicate": "ଏହି ବିଭାଗ ମିଶ୍ରଣ (ପ୍ରକାର + ନାମ + ଉପ) ପୂର୍ବରୁ ଅଛି"
+      },
+      "error": {
+        "configMissing": "କନଫିଗରେସନ୍ ID ନାହିଁ | ଦୟାକରି ରିଫ୍ରେସ କରନ୍ତୁ |",
+        "idMissing": "ବିଭାଗ ID ନାହିଁ |",
+        "deleteIdMissing": "ଏହାକୁ ଡିଲିଟ୍ କରିପାରିବେ ନାହିଁ: ID ସୂଚନା ନାହିଁ |",
+        "emptyConfig": "କନଫିଗରେସନ୍ ସୃଷ୍ଟି କରିବା ପୂର୍ବରୁ ଦୟାକରି ଅତିକମରେ ଗୋଟିଏ ବିଭାଗ ଯୋଡନ୍ତୁ",
+        "createFailed": "ବିଭାଗ ସୃଷ୍ଟି କରିବାରେ ବିଫଳ",
+        "deleteFailed": "ବିଭାଗ ଡିଲିଟ୍ କରିବାରେ ବିଫଳ",
+        "duplicateFound": "ନକଲି ବିଭାଗ ମିଳିଲା |",
+        "invalidData": "ଅବୈଧ ଡାଟା |",
+        "fetchFailed": "ବିଭାଗଗୁଡିକ ଆଣିବାରେ ବିଫଳ",
+        "invalidImageType": "ଦୟାକରି ଏକ ବୈଧ ଇମେଜ୍ ଫାଇଲ୍ ଚୟନ କରନ୍ତୁ",
+        "invalidImageSize": "ଇମେଜ୍ 2MB ରୁ କମ୍ ହେବା ଉଚିତ୍",
+        "uploadNoKey": "ଅପଲୋଡ୍ ସଫଳ ହେଲା କିନ୍ତୁ ଇମେଜ୍ କି ମିଳିଲା ନାହିଁ",
+        "imageUploadFailed": "ବିଭାଗ ଛବି ଅପଲୋଡ୍ କରିବାରେ ବିଫଳ"
+      },
+      "success": {
+        "create": "ବିଭାଗ କନଫିଗରେସନ୍ ସଫଳତାର ସହିତ ସୃଷ୍ଟି ହୋଇଛି",
+        "update": "ବିଭାଗ ସଫଳତାର ସହିତ ଅପଡେଟ୍ ହୋଇଛି",
+        "add": "ବିଭାଗ ସଫଳତାର ସହିତ ଯୋଡା ଯାଇଛି",
+        "delete": "ବିଭାଗ ସଫଳତାର ସହିତ ଡିଲିଟ୍ ହୋଇଛି",
+        "imageUpload": "ବିଭାଗ ଛବି ସଫଳତାର ସହିତ ଅପଲୋଡ୍ ହୋଇଛି"
+      },
+      "deleteModal": {
+        "title": "ବିଭାଗ ଡିଲିଟ୍ କରନ୍ତୁ",
+        "description": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ତାଲିକାରୁ \"{{name}}\" କୁ ହଟାଇବାକୁ ଚାହୁଁଛନ୍ତି?",
+        "warningCreate": " ଏହା ଏହାକୁ ବିଚାରାଧୀନ ସୃଷ୍ଟି ତାଲିକାରୁ ହଟାଇ ଦେବ |",
+        "warningDelete": " ଏହି କାର୍ଯ୍ୟକୁ ଫେରାଇ ଅଣାଯାଇପାରିବ ନାହିଁ |",
+        "confirm": "ଡିଲିଟ୍ କରନ୍ତୁ"
+      }
+    },
+    "employeeManagement": {
+      "title": "କର୍ମଚାରୀ ପରିଚାଳନା",
+      "description": "କର୍ମଚାରୀ ରେକର୍ଡ, ଭୂମିକା ଏବଂ ଆକ୍ସେସ୍ ପରିଚାଳନା କରନ୍ତୁ",
+      "totalEmployees": "କର୍ମଚାରୀ ({{total}})",
+      "create": "କର୍ମଚାରୀ ସୃଷ୍ଟି କରନ୍ତୁ",
+      "searchPlaceholder": "ନାମ, ଇମେଲ୍ କିମ୍ବା କର୍ମଚାରୀ ID ଦ୍ୱାରା ଖୋଜନ୍ତୁ...",
+      "loading": "କର୍ମଚାରୀ ଲୋଡ୍ ହେଉଛନ୍ତି...",
+      "notFound": "କୌଣସି କର୍ମଚାରୀ ମିଳିଲା ନାହିଁ | ଗୋଟିଏ ଯୋଡିବାକୁ \"କର୍ମଚାରୀ ସୃଷ୍ଟି କରନ୍ତୁ\" ଉପରେ କ୍ଲିକ୍ କରନ୍ତୁ |",
+      "updating": "ଅପଡେଟ୍ ହେଉଛି...",
+      "noFacilities": "କୌଣସି ସୁବିଧା ନାହିଁ",
+      "table": {
+        "employeeId": "କର୍ମଚାରୀ ID",
+        "name": "ନାମ",
+        "type": "ପ୍ରକାର",
+        "departments": "ବିଭାଗଗୁଡିକ",
+        "facilities": "ସୁବିଧା",
+        "status": "ସ୍ଥିତି",
+        "actions": "କାର୍ଯ୍ୟ",
+        "admin": "ଆଡମିନ୍",
+        "active": "ସକ୍ରିୟ",
+        "inactive": "ନିଷ୍କ୍ରିୟ",
+        "na": "ପ୍ରଯୁଜ୍ୟ ନୁହେଁ"
+      },
+      "pagination": {
+        "showing": "{{total}} ମଧ୍ୟରୁ {{count}} କର୍ମଚାରୀ ଦେଖାଉଛି",
+        "previous": "ପୂର୍ବବର୍ତ୍ତୀ",
+        "next": "ପରବର୍ତ୍ତୀ",
+        "pageInfo": "ପୃଷ୍ଠା {{totalPages}} ର {{page}}"
+      },
+      "deleteModal": {
+        "title": "କର୍ମଚାରୀ ଡିଲିଟ୍ କରନ୍ତୁ",
+        "description": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ {{name}} କୁ ଡିଲିଟ୍ କରିବାକୁ ଚାହୁଁଛନ୍ତି? ଏହି କାର୍ଯ୍ୟକୁ ଫେରାଇ ଅଣାଯାଇପାରିବ ନାହିଁ |",
+        "warning": "ଚେତାବନୀ:",
+        "warningText": "ଏହା ଏହି କର୍ମଚାରୀଙ୍କ ସହ ଜଡିତ ଲିଙ୍କ୍ ହୋଇଥିବା ୟୁଜର୍ ଆକାଉଣ୍ଟ୍ କୁ ମଧ୍ୟ ଡିଲିଟ୍ କରିଦେବ |",
+        "confirmPrompt": "ନିଶ୍ଚିତ କରିବାକୁ ଦୟାକରି କର୍ମଚାରୀ ID {{id}} ଟାଇପ୍ କରନ୍ତୁ |",
+        "enterIdPlaceholder": "କର୍ମଚାରୀ ID ପ୍ରବେଶ କରନ୍ତୁ",
+        "confirm": "କର୍ମଚାରୀ ଡିଲିଟ୍ କରନ୍ତୁ",
+        "deleting": "ଡିଲିଟ୍ ହେଉଛି..."
+      },
+      "messages": {
+        "deleteSuccess": "କର୍ମଚାରୀ ସଫଳତାର ସହିତ ଡିଲିଟ୍ ହୋଇଛି",
+        "deleteError": "କର୍ମଚାରୀ ଡିଲିଟ୍ କରିବାରେ ବିଫଳ",
+        "loadError": "କର୍ମଚାରୀ ଲୋଡ୍ କରିବାରେ ବିଫଳ"
+      },
+      "common": {
+        "cancel": "ବାତିଲ୍ କରନ୍ତୁ",
+        "back": "ପଛକୁ"
+      },
+      "form": {
+        "createTitle": "ନୂତନ କର୍ମଚାରୀ ସୃଷ୍ଟି କରନ୍ତୁ",
+        "createDescription": "ସିଷ୍ଟମରେ ଏକ ନୂତନ କର୍ମଚାରୀ ଯୋଡନ୍ତୁ",
+        "editTitle": "କର୍ମଚାରୀ ସମ୍ପାଦନ କରନ୍ତୁ",
+        "editDescription": "କର୍ମଚାରୀ ସୂଚନା ଅପଡେଟ୍ କରନ୍ତୁ",
+        "personalInfo": "ବ୍ୟକ୍ତିଗତ ସୂଚନା",
+        "addressInfo": "ଠିକଣା ସୂଚନା",
+        "professionalDetails": "ବୃତ୍ତିଗତ ବିବରଣୀ",
+        "status": "ସ୍ଥିତି",
+        "photo": {
+          "upload": "ଅପଲୋଡ୍",
+          "maxSize": "ସର୍ବାଧିକ 500KB"
+        },
+        "employeeId": {
+          "label": "କର୍ମଚାରୀ ID (ବୈକଳ୍ପିକ)",
+          "placeholder": "ଅଟୋ-ଜେନେରେସନ୍ ପାଇଁ ଖାଲି ଛାଡିଦିଅନ୍ତୁ",
+          "description": "ଯଦି ଖାଲି ଛାଡି ଦିଆଯାଏ, ତେବେ ଏକ ID ସ୍ୱୟଂଚାଳିତ ଭାବରେ ସୃଷ୍ଟି ହେବ"
+        },
+        "firstName": "ପ୍ରଥମ ନାମ *",
+        "middleName": "ମଧ୍ୟ ନାମ",
+        "lastName": "ଶେଷ ନାମ *",
+        "email": "ଇମେଲ୍ *",
+        "phone": "ଫୋନ୍ *",
+        "dob": "ଜନ୍ମ ତାରିଖ *",
+        "pickDob": "ଜନ୍ମ ତାରିଖ ବାଛନ୍ତୁ",
+        "joiningDate": "ଯୋଗଦାନ ତାରିଖ *",
+        "pickJoiningDate": "ଯୋଗଦାନ ତାରିଖ ବାଛନ୍ତୁ",
+        "address": "ଠିକଣା *",
+        "city": "ସହର *",
+        "state": "ରାଜ୍ୟ *",
+        "country": "ଦେଶ *",
+        "pinCode": "ପିନ୍ କୋଡ୍ *",
+        "employeeType": {
+          "label": "କର୍ମଚାରୀ ପ୍ରକାର *",
+          "placeholder": "କର୍ମଚାରୀ ପ୍ରକାର ଚୟନ କରନ୍ତୁ"
+        },
+        "departments": {
+          "label": "ବିଭାଗଗୁଡିକ",
+          "placeholder": "ବିଭାଗ ଚୟନ କରନ୍ତୁ",
+          "search": "ବିଭାଗ ଖୋଜନ୍ତୁ...",
+          "notFound": "କୌଣସି ବିଭାଗ ମିଳିଲା ନାହିଁ |",
+          "selected": "{{count}} ଚୟନ କରାଯାଇଛି"
+        },
+        "qualification": {
+          "label": "ଯୋଗ୍ୟତା *",
+          "placeholder": "ଯୋଗ୍ୟତା ଟାଇପ୍ କରନ୍ତୁ (ଉଦାହରଣ ସ୍ୱରୂପ, MBBS, MD)",
+          "description": "ପସନ୍ଦ ଅନୁଯାୟୀ କମା କିମ୍ବା ଖାଲି ସ୍ଥାନ ଦ୍ୱାରା ଅଲଗା ହୋଇଥିବା ଯୋଗ୍ୟତା ପ୍ରବେଶ କରନ୍ତୁ |"
+        },
+        "experience": {
+          "label": "ଅଭିଜ୍ଞତା *",
+          "years": "ବର୍ଷ",
+          "months": "ମାସ"
+        },
+        "activeStatus": {
+          "label": "ସକ୍ରିୟ ସ୍ଥିତି",
+          "description": "କର୍ମଚାରୀ ଆକ୍ସେସ୍ ସକ୍ଷମ କିମ୍ବା ଅକ୍ଷମ କରନ୍ତୁ"
+        },
+        "assignedFacilities": {
+          "label": "ନ୍ୟସ୍ତ ସୁବିଧା",
+          "description": "ସୁବିଧାଗୁଡିକ ଚୟନ କରନ୍ତୁ ଯାହାକୁ ଏହି କର୍ମଚାରୀ ଆକ୍ସେସ୍ ପାଇବେ |"
+        },
+        "buttons": {
+          "creating": "ସୃଷ୍ଟି ହେଉଛି...",
+          "create": "କର୍ମଚାରୀ ସୃଷ୍ଟି କରନ୍ତୁ",
+          "updating": "ଅପଡେଟ୍ ହେଉଛି...",
+          "update": "କର୍ମଚାରୀ ଅପଡେଟ୍ କରନ୍ତୁ"
+        },
+        "validation": {
+          "firstNameRequired": "ପ୍ରଥମ ନାମ ଆବଶ୍ୟକ",
+          "lastNameRequired": "ଶେଷ ନାମ ଆବଶ୍ୟକ",
+          "emailInvalid": "ବୈଧ ଇମେଲ୍ ଆବଶ୍ୟକ",
+          "phoneInvalid": "ବୈଧ ଫୋନ୍ ନମ୍ବର ଆବଶ୍ୟକ",
+          "qualificationRequired": "ଯୋଗ୍ୟତା ଆବଶ୍ୟକ",
+          "joiningDateRequired": "ଯୋଗଦାନ ତାରିଖ ଆବଶ୍ୟକ",
+          "dobRequired": "ଜନ୍ମ ତାରିଖ ଆବଶ୍ୟକ",
+          "addressRequired": "ଠିକଣା ଆବଶ୍ୟକ",
+          "countryRequired": "ଦେଶ ଆବଶ୍ୟକ",
+          "cityRequired": "ସହର ଆବଶ୍ୟକ",
+          "stateRequired": "ରାଜ୍ୟ ଆବଶ୍ୟକ",
+          "pinCodeInvalid": "ବୈଧ ପିନ୍ କୋଡ୍ ଆବଶ୍ୟକ",
+          "experienceRequired": "ଅଭିଜ୍ଞତା ବର୍ଷ ଆବଶ୍ୟକ",
+          "facilitiesRequired": "ଅତିକମରେ ଗୋଟିଏ ସୁବିଧା ଚୟନ କରନ୍ତୁ",
+          "imageType": "ଦୟାକରି ଏକ ଇମେଜ୍ ଫାଇଲ୍ ଅପଲୋଡ୍ କରନ୍ତୁ",
+          "imageSize": "ଇମେଜ୍ ଆକାର 500KB ରୁ କମ୍ ହେବା ଉଚିତ୍",
+          "facilitySelect": "କୌଣସି ସୁବିଧା ଚୟନ କରାଯାଇ ନାହିଁ | ଦୟାକରି ପ୍ରଥମେ ଏକ ସୁବିଧା ଚୟନ କରନ୍ତୁ |",
+          "facilityDetails": "ସୁବିଧା ବିବରଣୀ ମିଳିଲା ନାହିଁ |",
+          "noChanges": "କୌଣସି ପରିବର୍ତ୍ତନ ଚିହ୍ନଟ ହୋଇନାହିଁ",
+          "updateSuccess": "କର୍ମଚାରୀ ସଫଳତାର ସହିତ ଅପଡେଟ୍ ହୋଇଛି",
+          "createSuccess": "କର୍ମଚାରୀ ସଫଳତାର ସହିତ ସୃଷ୍ଟି ହୋଇଛି",
+          "failUpdate": "କର୍ମଚାରୀ ଅପଡେଟ୍ କରିବାରେ ବିଫଳ",
+          "failCreate": "କର୍ମଚାରୀ ସୃଷ୍ଟି କରିବାରେ ବିଫଳ",
+          "imageProcessError": "ପ୍ରତିଛବି ପ୍ରକ୍ରିୟାକରଣ କରିବାରେ ବିଫଳ"
+        }
+      }
+    },
+    "payerManagement": {
+      "enums": {
+        "PayerType": {
+          "SELF_PAY": "ନିଜେ ଦେୟ",
+          "INSURANCE": "ବୀମା",
+          "TPA": "ଟିପିଏ",
+          "CORPORATE": "କର୍ପୋରେଟ୍",
+          "GOVERNMENT": "ସରକାର",
+          "NGO": "ଏନଜିଓ"
+        },
+        "PayerCategory": {
+          "PRIVATE": "ଘରୋଇ",
+          "PUBLIC": "ସାର୍ବଜନୀନ",
+          "GOVERNMENT": "ସରକାର",
+          "INTERNATIONAL": "ଆନ୍ତର୍ଜାତୀୟ"
+        },
+        "ClaimSubmissionMode": {
+          "E-CLAIM": "ଇ-କ୍ଲେମ୍",
+          "MANUAL": "ମାନୁଆଲ୍",
+          "EDI": "ଇଡିଆଇ",
+          "API": "ଏପିଆଇ"
+        },
+        "RemittanceMode": {
+          "NEFT": "ଏନଇଏଫଟି",
+          "RTGS": "ଆରଟିଜିଏସ",
+          "CHEQUE": "ଚେକ୍",
+          "CASH": "ନଗଦ",
+          "UPI": "ୟୁପିଆଇ",
+          "ONLINE": "ଅନଲାଇନ୍"
+        }
+      },
+      "list": {
+        "title": "ଦେୟଦାତା ପରିଚାଳନା",
+        "description": "ବୀମା ଦେୟଦାତା ଏବଂ କର୍ପୋରେଟ୍ ଆକାଉଣ୍ଟଗୁଡିକ ପରିଚାଳନା କରନ୍ତୁ",
+        "createButton": "ଦେୟଦାତା ସୃଷ୍ଟି କରନ୍ତୁ",
+        "cardTitle": "ଦେୟଦାତା",
+        "foundCount": "{{count}} ଟି ଦେୟଦାତା ମିଳିଲା",
+        "foundCount_plural": "{{count}} ଟି ଦେୟଦାତା ମିଳିଲା",
+        "searchPlaceholder": "ନାମ, କୋଡ୍, ପ୍ରକାର କିମ୍ବା ଆଇଡି ଦ୍ୱାରା ଖୋଜନ୍ତୁ...",
+        "filterButton": "ଫିଲ୍ଟର୍",
+        "active": "ସକ୍ରିୟ",
+        "inactive": "ନିଷ୍କ୍ରିୟ",
+        "table": {
+          "default": "ଡିଫଲ୍ଟ",
+          "payerId": "ଦେୟଦାତା ଆଇଡି",
+          "payerCode": "ଦେୟଦାତା କୋଡ୍",
+          "payerName": "ଦେୟଦାତା ନାମ",
+          "type": "ପ୍ରକାର",
+          "category": "ବର୍ଗ",
+          "contact": "ଯୋଗାଯୋଗ",
+          "created": "ସୃଷ୍ଟି ହେଲା",
+          "status": "ସ୍ଥିତି"
+        },
+        "noPayers": "କୌଣସି ଦେୟଦାତା ଉପଲବ୍ଧ ନାହିଁ",
+        "noPayersFound": "ଆପଣଙ୍କ ସନ୍ଧାନ ସହିତ ମେଳ ଖାଉଥିବା କୌଣସି ଦେୟଦାତା ମିଳିଲା ନାହିଁ",
+        "messages": {
+          "defaultUpdated": "ଡିଫଲ୍ଟ ଦେୟଦାତା ସଫଳତାର ସହିତ ଅପଡେଟ୍ ହୋଇଛି",
+          "failedDefault": "ଡିଫଲ୍ଟ ଦେୟଦାତା ସେଟ୍ କରିବାରେ ବିଫଳ",
+          "failedLoad": "ଦେୟଦାତା ଲୋଡ୍ କରିବାରେ ବିଫଳ"
+        }
+      },
+      "create": {
+        "createTitle": "ଦେୟଦାତା ସୃଷ୍ଟି କରନ୍ତୁ",
+        "createDescription": "ସିଷ୍ଟମରେ ଏକ ନୂତନ ଦେୟଦାତା ଯୋଡନ୍ତୁ",
+        "editTitle": "ଦେୟଦାତା ସମ୍ପାଦନ କରନ୍ତୁ",
+        "viewTitle": "ଦେୟଦାତା ଦେଖନ୍ତୁ",
+        "editDescription": "ଦେୟଦାତା ସୂଚନା ଅପଡେଟ୍ କରନ୍ତୁ",
+        "viewDescription": "ଦେୟଦାତା ସୂଚନା ଦେଖୁଛନ୍ତି",
+        "editButton": "ଦେୟଦାତା ସମ୍ପାଦନ କରନ୍ତୁ",
+        "validation": {
+          "nameRequired": "ଦେୟଦାତା ନାମ ଆବଶ୍ୟକ",
+          "codeRequired": "ଦେୟଦାତା କୋଡ୍ ଆବଶ୍ୟକ",
+          "categoryInvalid": "ଅବୈଧ ଦେୟଦାତା ବର୍ଗ",
+          "submissionModeInvalid": "ଅବୈଧ ଦାବି ଉପସ୍ଥାପନା ମୋଡ୍",
+          "saveSuccess": "ଦେୟଦାତା ସଫଳତାର ସହିତ ସୃଷ୍ଟି ହୋଇଛି",
+          "updateSuccess": "ଦେୟଦାତା ସଫଳତାର ସହିତ ଅପଡେଟ୍ ହୋଇଛି",
+          "fail": "ଦେୟଦାତା ସେଭ୍ କରିବାରେ ବିଫଳ",
+          "loadDetailsFail": "ଦେୟଦାତା ବିବରଣୀ ଲୋଡ୍ କରିବାରେ ବିଫଳ",
+          "loadServicesFail": "ସେବା ଲୋଡ୍ କରିବାରେ ବିଫଳ",
+          "requiredFields": "ଦୟାକରି ସମସ୍ତ ଆବଶ୍ୟକ କ୍ଷେତ୍ର ପୂରଣ କରନ୍ତୁ",
+          "ruleUpdateSuccess": "ସେବା ନିୟମ ସଫଳତାର ସହିତ ଅପଡେଟ୍ ହୋଇଛି",
+          "ruleCreateSuccess": "ସେବା ନିୟମ ସଫଳତାର ସହିତ ସୃଷ୍ଟି ହୋଇଛି",
+          "ruleActionFail": "ସେବା ନିୟମକୁ {{action}} କରିବାରେ ବିଫଳ"
+        },
+        "tabs": {
+          "overview": "ସମୀକ୍ଷା",
+          "serviceRules": "ସେବା ନିୟମ"
+        },
+        "form": {
+          "payerName": "ଦେୟଦାତା ନାମ",
+          "payerCode": "ଦେୟଦାତା କୋଡ୍",
+          "payerType": "ଦେୟଦାତା ପ୍ରକାର",
+          "category": "ବର୍ଗ",
+          "operationalSettings": "ପରିଚାଳନା ସେଟିଙ୍ଗସ୍",
+          "supportsCashless": "କ୍ୟାସଲେସ୍ ସମର୍ଥନ",
+          "supportsReimbursement": "ପୁନଃପୂରଣ ସମର୍ଥନ",
+          "preauthRequired": "ପ୍ରି-ଅଥ୍ ଆବଶ୍ୟକ",
+          "financials": "ଦାବି ଏବଂ ଆର୍ଥିକ",
+          "claimMode": "ଦାବି ଉପସ୍ଥାପନା ମୋଡ୍",
+          "ediId": "EDI ଦେୟଦାତା ଆଇଡି",
+          "paymentTerms": "ଦେୟ ସର୍ତ୍ତାବଳୀ (ଦିନ)",
+          "remittanceMode": "ପ୍ରେରଣ ମୋଡ୍",
+          "clearinghouse": "କ୍ଲିୟରିଂହାଉସ୍ ଆବଶ୍ୟକ",
+          "contactInfo": "ଯୋଗାଯୋଗ ସୂଚନା",
+          "contactPhone": "ଯୋଗାଯୋଗ ଫୋନ୍",
+          "contactEmail": "ଯୋଗାଯୋଗ ଇମେଲ୍",
+          "notes": "ଟିପ୍ପଣୀ",
+          "active": "ସକ୍ରିୟ ଦେୟଦାତା",
+          "inactiveNote": "ନିଷ୍କ୍ରିୟ ଦେୟଦାତାଙ୍କୁ ନୂତନ ପଞ୍ଜିକରଣ ପାଇଁ ଚୟନ କରାଯାଇପାରିବ ନାହିଁ",
+          "upload": "ଅପଲୋଡ୍ କରନ୍ତୁ",
+          "readOnly": "କେବଳ ପଢିବା ପାଇଁ"
+        }
+      },
+      "serviceRules": {
+        "title": "ସେବା ନିୟମ କନଫିଗରେସନ୍",
+        "description": "ସେବାଗୁଡିକ ପାଇଁ ନିର୍ଦ୍ଦିଷ୍ଟ ଗ୍ରହଣୀୟତା ଏବଂ ଦେୟ ନିୟମ ପରିଚାଳନା କରନ୍ତୁ",
+        "addButton": "ସେବା ନିୟମ ଯୋଡନ୍ତୁ",
+        "addFirst": " ପ୍ରଥମ ନିୟମ ଯୋଡନ୍ତୁ",
+        "noRules": "କୌଣସି ସେବା ନିୟମ ବ୍ୟାଖ୍ୟା କରାଯାଇ ନାହିଁ",
+        "noRulesDesc": "ସେବାଗୁଡିକ ପାଇଁ ନିର୍ଦ୍ଦିଷ୍ଟ କଭରେଜ୍ ବ୍ୟାଖ୍ୟା କରିବାକୁ ନିୟମ ସୃଷ୍ଟି କରନ୍ତୁ",
+        "table": {
+          "code": "ସେବା କୋଡ୍",
+          "admissibility": "ଗ୍ରହଣୀୟତା",
+          "coverage": "କଭରେଜ୍",
+          "preauth": "ପ୍ରି-ଅଥ୍",
+          "effective": "ଏହି ତାରିଖରୁ କାର୍ଯ୍ୟକାରୀ",
+          "status": "ସ୍ଥିତି",
+          "statusActive": "ସକ୍ରିୟ",
+          "statusInactive": "ନିଷ୍କ୍ରିୟ",
+          "preauthRequired": "ଆବଶ୍ୟକ",
+          "preauthNo": "ନା"
+        },
+        "validation": {
+          "required": "ଦୟାକରି ସମସ୍ତ ଆବଶ୍ୟକ କ୍ଷେତ୍ର ପୂରଣ କରନ୍ତୁ",
+          "updateSuccess": "ସେବା ନିୟମ ସଫଳତାର ସହିତ ଅପଡେଟ୍ ହୋଇଛି",
+          "createSuccess": "ସେବା ନିୟମ ସଫଳତାର ସହିତ ସୃଷ୍ଟି ହୋଇଛି",
+          "fail": "ସେବା ନିୟମ ଅପଡେଟ୍/ସୃଷ୍ଟି କରିବାରେ ବିଫଳ"
+        }
+      }
+    },
+    "tariffManagement": {
+      "list": {
+        "title": "ଟାରିଫ୍ ପରିଚାଳନା",
+        "description": "ସେବା ମୂଲ୍ୟ ଏବଂ ଟାରିଫ୍ ପରିଚାଳନା କରନ୍ତୁ",
+        "createButton": "ଟାରିଫ୍ ସୃଷ୍ଟି କରନ୍ତୁ",
+        "cardTitle": "ଟାରିଫ୍",
+        "cardDescription": "ସମସ୍ତ ଉପଲବ୍ଧ ଟାରିଫ୍ ଏବଂ ସେବାଗୁଡ଼ିକର ତାଲିକା",
+        "cardDesc": "ସମସ୍ତ ଉପଲବ୍ଧ ଟାରିଫ୍ ଏବଂ ସେବାଗୁଡ଼ିକର ତାଲିକା",
+        "searchPlaceholder": "ଟାରିଫ୍ ଖୋଜନ୍ତୁ...",
+        "filterButton": "ଫିଲ୍ଟର୍",
+        "table": {
+          "code": "କୋଡ୍",
+          "planName": "ଯୋଜନା ନାମ",
+          "name": "ଯୋଜନା ନାମ",
+          "type": "ପ୍ରକାର",
+          "effectiveFrom": "ଏହି ତାରିଖରୁ ପ୍ରଭାବୀ",
+          "effective": "ଏହି ତାରିଖରୁ ପ୍ରଭାବୀ",
+          "priority": "ଅଗ୍ରାଧିକାର",
+          "status": "ସ୍ଥିତି",
+          "actions": "କାର୍ଯ୍ୟ"
+        },
+        "noTariffs": "କୌଣସି ଟାରିଫ୍ ମିଳିଲା ନାହିଁ",
+        "loadFail": "ଟାରିଫ୍ ଲୋଡ୍ କରିବାରେ ବିଫଳ"
+      },
+      "create": {
+        "createTitle": "ଟାରିଫ୍ ସୃଷ୍ଟି କରନ୍ତୁ",
+        "viewTitle": "ଟାରିଫ୍ ଦେଖନ୍ତୁ",
+        "editTitle": "ଟାରିଫ୍ ସମ୍ପାଦନ କରନ୍ତୁ",
+        "manageDesc": "{{name}} ପାଇଁ ଟାରିଫ୍ ବିବରଣୀ ପରିଚାଳନା କରନ୍ତୁ",
+        "editPlan": "ଯୋଜନା ସୂଚନା ସମ୍ପାଦନ କରନ୍ତୁ",
+        "cancelEdit": "ସମ୍ପାଦନ ରଦ୍ଦ କରନ୍ତୁ",
+        "updateOverview": "ସମୀକ୍ଷା ଅପଡେଟ୍ କରନ୍ତୁ",
+        "successUpdate": "ଟାରିଫ୍ ସଫଳତାର ସହିତ ଅପଡେଟ୍ ହୋଇଛି",
+        "successCreate": "ଟାରିଫ୍ ସଫଳତାର ସହିତ ସୃଷ୍ଟି ହୋଇଛି",
+        "fail": "ଟାରିଫ୍ ସେଭ୍ କରିବାରେ ବିଫଳ",
+        "tabs": {
+          "overview": "ସମୀକ୍ଷା",
+          "rates": "ଟାରିଫ୍ ହାର (ମୂଲ୍ୟ)",
+          "rules": "ଟାରିଫ୍ ନିୟମ (ନୀତି)"
+        },
+        "form": {
+          "planName": "ଯୋଜନା ନାମ",
+          "planCode": "ଯୋଜନା କୋଡ୍",
+          "payer": "ଦେୟଦାତା",
+          "planType": "ଯୋଜନା ପ୍ରକାର",
+          "priority": "ଅଗ୍ରାଧିକାର",
+          "roundingRule": "ରାଉଣ୍ଡିଂ ନିୟମ",
+          "taxInclusive": "ଟିକସ ଅନ୍ତର୍ଭୁକ୍ତ",
+          "effectiveFrom": "ଏହି ତାରିଖରୁ ପ୍ରଭାବୀ",
+          "effectiveTo": "ଏହି ତାରିଖ ପର୍ଯ୍ୟନ୍ତ ପ୍ରଭାବୀ",
+          "active": "ସକ୍ରିୟ",
+          "notes": "ଟିପ୍ପଣୀ",
+          "selectPayer": "ଦେୟଦାତା ଚୟନ କରନ୍ତୁ",
+          "pickDate": "ତାରିଖ ଚୟନ କରନ୍ତୁ"
+        },
+        "rates": {
+          "title": "ଟାରିଫ୍ ହାର (ମୂଲ୍ୟ)",
+          "description": "ସେବା ପାଇଁ ମୂଲ୍ୟ ନିର୍ଦ୍ଧାରଣ କରନ୍ତୁ।",
+          "addButton": "ମୂଲ୍ୟ ଯୋଡନ୍ତୁ",
+          "noRates": "କୌଣସି ହାର ମିଳିଲା ନାହିଁ।",
+          "table": {
+            "services": "ସେବାଗୁଡିକ",
+            "price": "ମୂଲ୍ୟ",
+            "rateType": "ହାର ପ୍ରକାର",
+            "effective": "ପ୍ରଭାବୀ"
+          },
+          "dialog": {
+            "editTitle": "ମୂଲ୍ୟ ସମ୍ପାଦନ କରନ୍ତୁ",
+            "addTitle": "ଟାରିଫ୍ ମୂଲ୍ୟ ଯୋଡନ୍ତୁ",
+            "description": "ଏହି ଟାରିଫ୍ ଅଧୀନରେ ସେବା ପାଇଁ ମୂଲ୍ୟ ନିର୍ଦ୍ଧାରଣ କରନ୍ତୁ।",
+            "serviceSelection": "ସେବା ଚୟନ",
+            "filterType": "ପ୍ରକାର ଫିଲ୍ଟର୍ କରନ୍ତୁ",
+            "allTypes": "ସମସ୍ତ ପ୍ରକାର",
+            "filterSubType": "ଉପ-ପ୍ରକାର ଫିଲ୍ଟର୍ କରନ୍ତୁ",
+            "allSubTypes": "ସମସ୍ତ ଉପ-ପ୍ରକାର",
+            "searchService": "ସେବା ଖୋଜନ୍ତୁ...",
+            "rateType": "ହାର ପ୍ରକାର",
+            "basePrice": "ମୂଳ ମୂଲ୍ୟ",
+            "gst": "GST %",
+            "effectiveFrom": "ଏହି ତାରିଖରୁ ପ୍ରଭାବୀ",
+            "notes": "ଟିପ୍ପଣୀ",
+            "saveButton": "ମୂଲ୍ୟ ସେଭ୍ କରନ୍ତୁ"
+          },
+          "validation": {
+            "required": "ଦୟାକରି ନିଶ୍ଚିତ କରନ୍ତୁ ଯେ ସେବା କୋଡ୍ ଏବଂ ମୂଳ ମୂଲ୍ୟ ସେଟ୍ ହୋଇଛି",
+            "successUpdate": "ମୂଲ୍ୟ/ହାର ଅପଡେଟ୍ ହୋଇଛି",
+            "successCreate": "ମୂଲ୍ୟ/ହାର ସୃଷ୍ଟି ହୋଇଛି"
+          }
+        },
+        "rules": {
+          "title": "ଟାରିଫ୍ ନିୟମ (ନୀତି)",
+          "description": "ନୀତି ନିୟମ ପରିଚାଳନା କରନ୍ତୁ (କଭରେଜ୍, କଟୌତି, ରାଉଣ୍ଡିଂ)।",
+          "addButton": "ନୀତି ଯୋଡନ୍ତୁ",
+          "noRules": "କୌଣସି ନୀତି ମିଳିଲା ନାହିଁ।",
+          "table": {
+            "ruleName": "ନିୟମ ନାମ",
+            "type": "ପ୍ରକାର",
+            "modifier": "ସଂଶୋଧକ",
+            "priority": "ଅଗ୍ରାଧିକାର",
+            "effective": "ପ୍ରଭାବୀ",
+            "status": "ସ୍ଥିତି"
+          },
+          "dialog": {
+            "addTitle": "ନୀତି ଯୋଡନ୍ତୁ",
+            "editTitle": "ନୀତି ସମ୍ପାଦନ କରନ୍ତୁ",
+            "description": "ଆର୍ଥିକ ସୀମା ଏବଂ ନିୟମ ବିନ୍ୟାସ କରନ୍ତୁ।",
+            "ruleName": "ନିୟମ ନାମ",
+            "ruleType": "ନିୟମ ପ୍ରକାର",
+            "modifierType": "ସଂଶୋଧକ ପ୍ରକାର",
+            "value": "ମୂଲ୍ୟ",
+            "priority": "ଅଗ୍ରାଧିକାର",
+            "cumulative": "ସଞ୍ଚୟୀ?",
+            "effectiveFrom": "ଏହି ତାରିଖରୁ ପ୍ରଭାବୀ",
+            "effectiveTo": "ଏହି ତାରିଖ ପର୍ଯ୍ୟନ୍ତ ପ୍ରଭାବୀ",
+            "notes": "ଟିପ୍ପଣୀ",
+            "saveButton": "ନୀତି ସେଭ୍ କରନ୍ତୁ"
+          },
+          "validation": {
+            "successUpdate": "ନୀତି/ନିୟମ ଅପଡେଟ୍ ହୋଇଛି",
+            "successCreate": "ନୀତି/ନିୟମ ସୃଷ୍ଟି ହୋଇଛି"
+          }
+        }
+      }
+    },
+    "serviceOrders": {
+    "enums": {
+        "ServiceType": {
+            "PHARMACY": "ଫାର୍ମାସି",
+            "LABORATORY": "ପରୀକ୍ଷାଗାର",
+            "RADIOLOGY": "ରେଡିଓଲୋଜି",
+            "CONSULTATION": "ପରାମର୍ଶ",
+            "PROCEDURE": "ପ୍ରକ୍ରିୟା",
+            "SURGERY": "ଅସ୍ତ୍ରୋପଚାର",
+            "INPATIENT_SERVICES": "ଇନପେସେଣ୍ଟ ସେବା",
+            "NURSING_SERVICES": "ନର୍ସିଂ ସେବା",
+            "OPERATION_THEATRE": "ଅପରେସନ୍ ଥିଏଟର",
+            "ICU_SERVICES": "ଆଇସିୟୁ ସେବା",
+            "EMERGENCY": "ଜରୁରୀକାଳୀନ",
+            "AMBULANCE": "ଆମ୍ବୁଲାନ୍ସ",
+            "PHYSIOTHERAPY": "ଫିଜିଓଥେରାପି",
+            "DIALYSIS": "ଡାୟାଲିସିସ୍",
+            "IMMUNIZATION": "ଟୀକାକରଣ",
+            "PACKAGES": "ପ୍ୟାକେଜ୍",
+            "TELEMEDICINE": "ଟେଲିମେଡିସିନ୍",
+            "DENTAL": "ଦନ୍ତ ଚିକିତ୍ସା",
+            "OPHTHALMOLOGY": "ଚକ୍ଷୁ ବିଜ୍ଞାନ",
+            "MEDICAL_DEVICES": "ମେଡିକାଲ୍ ଉପକରଣ",
+            "CONSUMABLES": "କଞ୍ଜ୍ୟୁମେବଲ୍ସ"
+        },
+        "ServiceSubType": {
+            "DRUG": "ଔଷଧ",
+            "INJECTION": "ଇଞ୍ଜେକ୍ସନ",
+            "DRESSING": "ଡ୍ରେସିଂ",
+            "CATHETERIZATION": "କ୍ୟାଥେଟରାଇଜେସନ",
+            "IV_LINE": "ଆଇଭି ଲାଇନ",
+            "CONSUMABLE": "କଞ୍ଜ୍ୟୁମେବଲ୍",
+            "BIOCHEMISTRY": "ବାୟୋକେମିଷ୍ଟ୍ରି",
+            "HEMATOLOGY": "ହେମାଟୋଲୋଜି",
+            "MICROBIOLOGY": "ମାଇକ୍ରୋବାୟୋଲୋଜି",
+            "SEROLOGY": "ସେରୋଲୋଜି",
+            "HISTOPATHOLOGY": "ହିଷ୍ଟୋପାଥୋଲୋଜି",
+            "CLINICAL_PATHOLOGY": "କ୍ଲିନିକାଲ୍ ପାଥୋଲୋଜି",
+            "X_RAY": "ଏକ୍ସ-ରେ",
+            "CT_SCAN": "ସିଟି ସ୍କାନ",
+            "MRI": "ଏମଆରଆଇ",
+            "ULTRASOUND": "ଅଲଟ୍ରାସାଉଣ୍ଡ",
+            "MAMMOGRAPHY": "ମାମୋଗ୍ରାଫି",
+            "DOPPLER": "ଡପଲର",
+            "NEW_CONSULTATION": "ନୂତନ ପରାମର୍ଶ",
+            "FOLLOW_UP_CONSULTATION": "ଫଲୋ-ଅପ୍ ପରାମର୍ଶ",
+            "TELECONSULTATION": "ଟେଲି-ପରାମର୍ଶ",
+            "SPECIALIST_CONSULTATION": "ବିଶେଷଜ୍ଞ ପରାମର୍ଶ",
+            "EMERGENCY_CONSULTATION": "ଜରୁରୀକାଳୀନ ପରାମର୍ଶ",
+            "VIDEO_CONSULTATION": "ଭିଡିଓ ପରାମର୍ଶ",
+            "SECOND_OPINION": "ଦ୍ୱିତୀୟ ମତ",
+            "EYE_CONSULTATION": "ଚକ୍ଷୁ ପରାମର୍ଶ",
+            "MINOR_PROCEDURE": "ଛୋଟ ପ୍ରକ୍ରିୟା",
+            "MAJOR_PROCEDURE": "ବଡ ପ୍ରକ୍ରିୟା",
+            "DAY_CARE_PROCEDURE": "ଡେ କେୟାର ପ୍ରକ୍ରିୟା",
+            "ENDOSCOPY": "ଏଣ୍ଡୋସ୍କୋପି",
+            "EMERGENCY_PROCEDURE": "ଜରୁରୀକାଳୀନ ପ୍ରକ୍ରିୟା",
+            "CRITICAL_CARE_PROCEDURES": "କ୍ରିଟିକାଲ୍ କେୟାର ପ୍ରକ୍ରିୟା",
+            "GENERAL_SURGERY": "ସାଧାରଣ ଅସ୍ତ୍ରୋପଚାର",
+            "ORTHOPEDIC_SURGERY": "ଅସ୍ଥି ଅସ୍ତ୍ରୋପଚାର",
+            "CARDIAC_SURGERY": "ହୃଦ୍ ଅସ୍ତ୍ରୋପଚାର",
+            "NEURO_SURGERY": "ନ୍ୟୁରୋ ଅସ୍ତ୍ରୋପଚାର",
+            "ENT_SURGERY": "ଇଏନଟି ଅସ୍ତ୍ରୋପଚାର",
+            "GENERAL_WARD": "ସାଧାରଣ ୱାର୍ଡ",
+            "SEMI_PRIVATE_ROOM": "ସେମି ପ୍ରାଇଭେଟ ରୁମ୍",
+            "PRIVATE_ROOM": "ପ୍ରାଇଭେଟ ରୁମ୍",
+            "ICU_BED": "ଆଇସିୟୁ ବେଡ୍",
+            "NICU_PICU_BED": "ଏନଆଇସିୟୁ/ପିଆଇସିୟୁ ବେଡ୍",
+            "OT_CHARGES": "ଓଟି ଦେୟ",
+            "ANESTHESIA_CHARGES": "ଆନେସ୍ଥେସିଆ ଦେୟ",
+            "EQUIPMENT_CHARGES": "ଉପକରଣ ଦେୟ",
+            "VENTILATOR_CHARGES": "ଭେଣ୍ଟିଲେଟର ଦେୟ",
+            "MONITOR_CHARGES": "ମନିଟର ଦେୟ",
+            "OBSERVATION_CHARGES": "ପର୍ଯ୍ୟବେକ୍ଷଣ ଦେୟ",
+            "BASIC_LIFE_SUPPORT": "ମୌଳିକ ଜୀବନ ସହାୟତା",
+            "ADVANCED_LIFE_SUPPORT": "ଉନ୍ନତ ଜୀବନ ସହାୟତା",
+            "PATIENT_TRANSFER": "ରୋଗୀ ସ୍ଥାନାନ୍ତର",
+            "PHYSIOTHERAPY_SESSION": "ଫିଜିଓଥେରାପି ଅଧିବେଶନ",
+            "REHABILITATION_PROGRAM": "ଥଇଥାନ କାର୍ଯ୍ୟକ୍ରମ",
+            "HEMODIALYSIS": "ହେମୋଡାୟାଲିସିସ୍",
+            "PERITONEAL_DIALYSIS": "ପେରିଟୋନିଆଲ୍ ଡାୟାଲିସିସ୍",
+            "CHILD_VACCINATION": "ଶିଶୁ ଟୀକାକରଣ",
+            "ADULT_VACCINATION": "ବୟସ୍କ ଟୀକାକରଣ",
+            "HEALTH_CHECK_PACKAGE": "ସ୍ୱାସ୍ଥ୍ୟ ପରୀକ୍ଷା ପ୍ୟାକେଜ୍",
+            "SURGICAL_PACKAGE": "ସର୍ଜିକାଲ୍ ପ୍ୟାକେଜ୍",
+            "CLEANING_AND_SCALING": "ସଫା କରିବା ଏବଂ ସ୍କେଲିଂ",
+            "ROOT_CANAL": "ରୁଟ୍ କେନାଲ୍",
+            "EXTRACTION": "ବାହାର କରିବା",
+            "IMPLANT": "ଇମ୍ପ୍ଲାଣ୍ଟ"
+        }
+    },
+    "title": "ସେବା ଅର୍ଡର",
+    "subtitle": "ସେବା ଅର୍ଡର ଏବଂ ଅନୁରୋଧ ପରିଚାଳନା ଏବଂ ଟ୍ରାକ୍ କରନ୍ତୁ",
+    "servicesList": "ସେବାଗୁଡିକ",
+    "addService": "ସେବା ଯୋଡନ୍ତୁ",
+    "searchPlaceholder": "ସେବା ନାମ, କୋଡ୍, କିମ୍ବା ବିବରଣୀ ଦ୍ୱାରା ଖୋଜନ୍ତୁ...",
+    "clearFilters": "ଫିଲ୍ଟର୍ ସଫା କରନ୍ତୁ",
+    "serviceType": "ସେବା ପ୍ରକାର",
+    "allTypes": "ସମସ୍ତ ପ୍ରକାର",
+    "serviceSubType": "ସେବା ଉପ-ପ୍ରକାର",
+    "allSubTypes": "ସମସ୍ତ ଉପ-ପ୍ରକାର",
+    "selectTypeFirst": "ପ୍ରଥମେ ସେବା ପ୍ରକାର ଚୟନ କରନ୍ତୁ",
+    "status": "ସ୍ଥିତି",
+    "allStatus": "ସମସ୍ତ ସ୍ଥିତି",
+    "active": "ସକ୍ରିୟ",
+    "inactive": "ନିଷ୍କ୍ରିୟ",
+    "loading": "ସେବା ଲୋଡ୍ ହେଉଛି...",
+    "loadingOptions": "ଲୋଡ୍ ହେଉଛି...",
+    "noServices": "କୌଣସି ସେବା ମିଳିଲା ନାହିଁ |",
+    "adjustFilters": "ଆପଣଙ୍କର ଫିଲ୍ଟର୍ ସଜାଡିବାକୁ ଚେଷ୍ଟା କରନ୍ତୁ |",
+    "clickToAdd": "ଗୋଟିଏ ସୃଷ୍ଟି କରିବାକୁ \"ସେବା ଯୋଡନ୍ତୁ\" କ୍ଲିକ୍ କରନ୍ତୁ |",
+    "table": {
+      "code": "ସେବା କୋଡ୍",
+      "name": "ସେବା ନାମ",
+      "type": "ପ୍ରକାର",
+      "subType": "ଉପ ପ୍ରକାର",
+      "department": "ବିଭାଗ",
+      "price": "ମୂଲ୍ୟ",
+      "duration": "ଅବଧି",
+      "status": "ସ୍ଥିତି",
+      "min": "ମିନିଟ୍"
+    },
+    "showing": "{{total}} ସେବା ମଧ୍ୟରୁ {{start}} ରୁ {{end}} ଦେଖାଉଛି",
+    "details": {
+        "loading": "ସେବା ବିବରଣୀ ଲୋଡ୍ ହେଉଛି...",
+        "failedToLoad": "ସେବା ଲୋଡ୍ କରିବାରେ ବିଫଳ",
+        "loadErrorMsg": "ସେବା ବିବରଣୀ ଲୋଡ୍ କରିବାରେ ଏକ ସମସ୍ୟା ଥିଲା | ଦୟାକରି ଆପଣଙ୍କର ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |",
+        "backToServices": "ସେବାକୁ ଫେରନ୍ତୁ",
+        "tryAgain": "ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ",
+        "notFound": "ସେବା ମିଳିଲା ନାହିଁ",
+        "notFoundMsg": "ଆପଣ ଖୋଜୁଥିବା ସେବା ବିଦ୍ୟମାନ ନାହିଁ |",
+        "serviceCode": "ସେବା କୋଡ୍",
+        "editService": "ସେବା ସମ୍ପାଦନ କରନ୍ତୁ",
+        "tabs": {
+            "details": "ସେବା ବିବରଣୀ",
+            "pricing": "ମୂଲ୍ୟ ଏବଂ ବିଲିଂ",
+            "clinical": "କ୍ଲିନିକାଲ୍ ସୂଚନା"
+        },
+        "basicInfo": "ମୌଳିକ ସୂଚନା",
+        "serviceName": "ସେବା ନାମ",
+        "description": "ବିବରଣୀ",
+        "careSetting": "ଯତ୍ନ ସେଟିଂ",
+        "operationalDetails": "କାର୍ଯ୍ୟକ୍ଷମ ବିବରଣୀ",
+        "appointmentRequired": "ନିଯୁକ୍ତି ଆବଶ୍ୟକ",
+        "yes": "ହଁ",
+        "no": "ନା",
+        "codeSystem": "କୋଡ୍ ସିଷ୍ଟମ୍",
+        "notSpecified": "ଉଲ୍ଲେଖ କରାଯାଇ ନାହିଁ",
+        "minutes": "ମିନିଟ୍",
+        "pricingInfo": "ମୂଲ୍ୟ ସୂଚନା",
+        "basePrice": "ମୂଳ ମୂଲ୍ୟ",
+        "currency": "ମୁଦ୍ରା",
+        "chargeType": "ଚାର୍ଜ ପ୍ରକାର",
+        "unitOfMeasure": "ମାପର ଏକକ",
+        "taxCategory": "ଟିକସ ବର୍ଗ",
+        "payerAdmissibility": "ଦେୟଦାତା ଗ୍ରହଣୀୟତା",
+        "pharmaceuticalInfo": "ଔଷଧ ସୂଚନା",
+        "doseForm": "ଡୋଜ୍ ଫର୍ମ",
+        "strength": "ଶକ୍ତି",
+        "routeOfAdmin": "ପରିଚାଳନା ପଥ",
+        "packSize": "ପ୍ୟାକ୍ ଆକାର",
+        "systemInfo": "ସିଷ୍ଟମ୍ ସୂଚନା",
+        "createdAt": "ସୃଷ୍ଟି ହେଲା",
+        "lastUpdated": "ଶେଷ ଅପଡେଟ୍",
+        "serviceId": "ସେବା ଆଇଡି",
+        "deletedStatus": "ବିଲୋପ ସ୍ଥିତି",
+        "deleted": "ଡିଲିଟ୍ ହୋଇଛି",
+        "notDeleted": "ଡିଲିଟ୍ ହୋଇନାହିଁ"
+    }
+  },
+  "auditLogs": {
+    "title": "ଅଡିଟ୍ ଲଗ୍",
+    "description": "ସମସ୍ତ ସିଷ୍ଟମ୍ କାର୍ଯ୍ୟକଳାପ ଏବଂ ସୁରକ୍ଷା ଇଭେଣ୍ଟଗୁଡିକ ଟ୍ରାକ୍ ଏବଂ ମନିଟର କରନ୍ତୁ |",
+    "refresh": "ରିଫ୍ରେସ କରନ୍ତୁ",
+    "summary": {
+      "totalActions": "ସମୁଦାୟ କାର୍ଯ୍ୟ",
+      "recordedInSystem": "ସିଷ୍ଟମରେ ରେକର୍ଡ ହୋଇଛି",
+      "sensitiveEvents": "ସମ୍ବେଦନଶୀଳ ଇଭେଣ୍ଟଗୁଡିକ",
+      "requiresAttention": "ଧ୍ୟାନ ଆବଶ୍ୟକ କରେ",
+      "keyActivities": "ମୁଖ୍ୟ କାର୍ଯ୍ୟକଳାପ",
+      "create": "ସୃଷ୍ଟି କରନ୍ତୁ",
+      "update": "ଅପଡେଟ୍",
+      "delete": "ଡିଲିଟ୍"
+    },
+    "filters": {
+      "title": "ଫିଲ୍ଟର୍",
+      "action": "କାର୍ଯ୍ୟ",
+      "allActions": "ସମସ୍ତ କାର୍ଯ୍ୟ",
+      "module": "ମଡ୍ୟୁଲ୍",
+      "allModules": "ସମସ୍ତ ମଡ୍ୟୁଲ୍",
+      "userLabel": "ଉପଭୋକ୍ତା ଆଇଡି/ନାମ",
+      "searchUserPlaceholder": "ଉପଭୋକ୍ତା ଖୋଜନ୍ତୁ...",
+      "sensitiveOnly": "କେବଳ ସମ୍ବେଦନଶୀଳ",
+      "all": "ସମସ୍ତ",
+      "yes": "ହଁ",
+      "no": "ନା",
+      "apply": "ପ୍ରୟୋଗ କରନ୍ତୁ",
+      "clear": "ସଫା କରନ୍ତୁ"
+    },
+    "table": {
+      "timestamp": "ଟାଇମ୍ ଷ୍ଟାମ୍ପ",
+      "userRole": "ଉପଭୋକ୍ତା / ଭୂମିକା",
+      "method": "ପଦ୍ଧତି",
+      "action": "କାର୍ଯ୍ୟ",
+      "resourcePath": "ଉତ୍ସ / ପଥ",
+      "view": "ଦେଖନ୍ତୁ",
+      "loading": "ଲଗ୍ ଲୋଡ୍ ହେଉଛି...",
+      "noLogsFound": "ମାନଦଣ୍ଡ ସହିତ ମେଳ ଖାଉଥିବା କୌଣସି ଲଗ୍ ମିଳିଲା ନାହିଁ |"
+    },
+    "details": {
+      "title": "ଅଡିଟ୍ ଲଗ୍ ବିବରଣୀ",
+      "transactionId": "କାରବାର ଆଇଡି",
+      "timestamp": "ଟାଇମ୍ ଷ୍ଟାମ୍ପ",
+      "userId": "ଉପଭୋକ୍ତା ଆଇଡି",
+      "roles": "ଭୂମିକା",
+      "facilityId": "ସୁବିଧା ଆଇଡି",
+      "method": "ପଦ୍ଧତି",
+      "action": "କାର୍ଯ୍ୟ",
+      "module": "ମଡ୍ୟୁଲ୍",
+      "ipAddress": "IP ଠିକଣା",
+      "apiPath": "API ପଥ",
+      "userAgent": "ଉପଭୋକ୍ତା ଏଜେଣ୍ଟ",
+      "sensitiveFlag": "ଏହାକୁ ଏକ ସମ୍ବେଦନଶୀଳ ଅପରେସନ୍ ଭାବରେ ଚିହ୍ନିତ କରାଯାଇଥିଲା |",
+      "changes": "ପରିବର୍ତ୍ତନ"
+    },
+    "pagination": {
+      "showing": "{{total}} ମଧ୍ୟରୁ {{start}} ରୁ {{end}} ଏଣ୍ଟ୍ରି ଦେଖାଉଛି"
+    },
+    "actions": {
+        "create": "ସୃଷ୍ଟି କରନ୍ତୁ",
+        "update": "ଅପଡେଟ୍",
+        "delete": "ଡିଲିଟ୍",
+        "read": "ପଢନ୍ତୁ",
+        "login": "ଲଗ୍ ଇନ୍",
+        "logout": "ଲଗ୍ ଆଉଟ୍"
+    }
+  }
+}

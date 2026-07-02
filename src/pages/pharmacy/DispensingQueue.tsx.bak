@@ -1,0 +1,672 @@
+import React, { useState, useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
+import {
+  Search, ScanBarcode, ArrowLeft, ShoppingCart, User, AlertCircle, CheckCircle2,
+  Stethoscope, Info, ArrowRightLeft, ShieldCheck, Activity, Pill, Plus, Clock
+} from 'lucide-react';
+import { toast } from 'sonner';
+import { Card, CardContent, CardHeader, CardTitle, CardFooter } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
+import { Badge } from '@/components/ui/badge';
+import { ScrollArea } from '@/components/ui/scroll-area';
+import { Separator } from '@/components/ui/separator';
+import {
+  Dialog, DialogContent, DialogTitle, DialogHeader, DialogDescription, DialogFooter
+} from '@/components/ui/dialog';
+import { Label } from '@/components/ui/label';
+
+import { pharmacyApi } from '@/api/modules/pharmacy';
+import { patientApi } from '@/api/modules/patient';
+import { PharmacySalesMedicine, PharmacySalesMedicineBatch } from '@/types/pharmacy';
+
+// --- FEFO UTILITIES ---
+const getDaysToExpiry = (expiryDate?: string | null) => {
+  if (!expiryDate) return Infinity;
+  const exp = new Date(expiryDate);
+  const now = new Date();
+  const diffTime = exp.getTime() - now.getTime();
+  return Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+};
+
+const getExpiryStatus = (days: number) => {
+  if (days <= 90) return 'CRITICAL';
+  if (days <= 180) return 'MODERATE';
+  return 'HEALTHY';
+};
+
+const getExpiryVisuals = (status: string) => {
+  switch (status) {
+    case 'CRITICAL':
+      return { bg: 'bg-red-50', border: 'border-red-400', text: 'text-red-700', icon: AlertCircle, label: 'Critical Expiry' };
+    case 'MODERATE':
+      return { bg: 'bg-amber-50', border: 'border-amber-400', text: 'text-amber-700', icon: Clock, label: 'Moderate Shelf Life' };
+    default:
+      return { bg: 'bg-emerald-50', border: 'border-emerald-300', text: 'text-emerald-700', icon: CheckCircle2, label: 'Fresh Stock' };
+  }
+};
+
+const sortBatchesFEFO = (batches: PharmacySalesMedicineBatch[]) => {
+  return [...batches].sort((a, b) => {
+    const daysA = getDaysToExpiry(a.expiryDate);
+    const daysB = getDaysToExpiry(b.expiryDate);
+    if (daysA !== daysB) return daysA - daysB; // Nearest expiry first
+    return (b.availableSaleUnits || 0) - (a.availableSaleUnits || 0); // Highest stock second
+  });
+};
+
+const processMedicinesFEFO = (meds: PharmacySalesMedicine[]) => {
+  return meds.map(med => ({
+    ...med,
+    batches: med.batches ? sortBatchesFEFO(med.batches) : []
+  })).sort((a, b) => {
+    const aTop = a.batches && a.batches.length > 0 ? getDaysToExpiry(a.batches[0].expiryDate) : Infinity;
+    const bTop = b.batches && b.batches.length > 0 ? getDaysToExpiry(b.batches[0].expiryDate) : Infinity;
+    return aTop - bTop;
+  });
+};
+// -----------------------
+
+const DispensingQueue = () => {
+  const navigate = useNavigate();
+
+  // Patient State
+  const [patientLookupQuery, setPatientLookupQuery] = useState('');
+  const [patientResults, setPatientResults] = useState<any[]>([]);
+  const [searchingPatients, setSearchingPatients] = useState(false);
+  const [linkedPatient, setLinkedPatient] = useState<any | null>(null);
+  const [isPatientDialogOpen, setIsPatientDialogOpen] = useState(false);
+
+  const [patientName, setPatientName] = useState('');
+  const [patientPhone, setPatientPhone] = useState('');
+  const [patientAddress, setPatientAddress] = useState('');
+  const [doctorName, setDoctorName] = useState('Self / Outside Doctor');
+
+  // Medicine Search State
+  const [medQuery, setMedQuery] = useState('');
+  const [medResults, setMedResults] = useState<PharmacySalesMedicine[]>([]);
+  const [searchingMeds, setSearchingMeds] = useState(false);
+  const [selectedMed, setSelectedMed] = useState<PharmacySalesMedicine | null>(null);
+
+  // Alternatives State
+  const [alternatives, setAlternatives] = useState<PharmacySalesMedicine[]>([]);
+  const [searchingAlts, setSearchingAlts] = useState(false);
+
+  // Cart State
+  const [cart, setCart] = useState<any[]>([]);
+  const [creatingCart, setCreatingCart] = useState(false);
+
+  // Debounced Patient Search
+  useEffect(() => {
+    const trimmed = patientLookupQuery.trim();
+    if (trimmed.length < 2) {
+      setPatientResults([]);
+      return;
+    }
+    const timer = setTimeout(async () => {
+      setSearchingPatients(true);
+      try {
+        const response: any = await patientApi.getAllPatients({ prefix: trimmed, limit: 10 });
+        const rows = response?.data?.data || response?.data?.rows || response?.rows || [];
+        setPatientResults(rows);
+      } catch (err) {
+        console.error('Failed to search patients', err);
+        setPatientResults([]);
+      } finally {
+        setSearchingPatients(false);
+      }
+    }, 500);
+    return () => clearTimeout(timer);
+  }, [patientLookupQuery]);
+
+  // Debounced Medicine Search
+  useEffect(() => {
+    const trimmed = medQuery.trim();
+    if (trimmed.length < 2) {
+      setMedResults([]);
+      return;
+    }
+    const timer = setTimeout(async () => {
+      setSearchingMeds(true);
+      try {
+        const response = await pharmacyApi.searchSalesMedicines(trimmed);
+        setMedResults(processMedicinesFEFO(response.data || []));
+      } catch (err) {
+        console.error('Failed to search medicines', err);
+        setMedResults([]);
+      } finally {
+        setSearchingMeds(false);
+      }
+    }, 500);
+    return () => clearTimeout(timer);
+  }, [medQuery]);
+
+  // Fetch Alternatives when Medicine Selected
+  useEffect(() => {
+    if (!selectedMed) {
+      setAlternatives([]);
+      return;
+    }
+    const fetchAlts = async () => {
+      setSearchingAlts(true);
+      try {
+        const response = await pharmacyApi.getSalesMedicineAlternatives(selectedMed.medicineId);
+        // exclude self and process FEFO
+        const filtered = (response.data || []).filter(m => m.medicineId !== selectedMed.medicineId);
+        setAlternatives(processMedicinesFEFO(filtered));
+      } catch (err) {
+        console.error('Failed to fetch alternatives', err);
+        setAlternatives([]);
+      } finally {
+        setSearchingAlts(false);
+      }
+    };
+    void fetchAlts();
+  }, [selectedMed]);
+
+  const handlePatientSelect = (p: any) => {
+    setLinkedPatient(p);
+    setPatientName([p.firstName, p.middleName, p.lastName].filter(Boolean).join(' '));
+    setPatientPhone(p.phone || '');
+    setPatientAddress(p.address || '');
+    if (p.primaryDoctor) setDoctorName(p.primaryDoctor);
+    setPatientLookupQuery('');
+    setPatientResults([]);
+  };
+
+  const addToCart = (med: PharmacySalesMedicine, batch?: PharmacySalesMedicineBatch) => {
+    const activeBatch = batch || (med.batches && med.batches.length > 0 ? med.batches[0] : null);
+
+    if (!activeBatch) {
+      toast.error('No batch available for this medicine');
+      return;
+    }
+
+    // FEFO Warning Check
+    if (med.batches && med.batches.length > 0) {
+      const fefoBatch = med.batches[0]; // Already sorted
+      if (activeBatch.batchId !== fefoBatch.batchId) {
+        const selectedDays = getDaysToExpiry(activeBatch.expiryDate);
+        const fefoDays = getDaysToExpiry(fefoBatch.expiryDate);
+        if (selectedDays > fefoDays) {
+          toast.warning('Older batch available. Consider dispensing the FEFO batch first.');
+        }
+      }
+    }
+
+    const existing = cart.find(item => item.medicineId === med.medicineId && item.batchId === activeBatch.batchId);
+
+    if (existing) {
+      if (existing.qty + 1 > (activeBatch.availableSaleUnits || 0)) {
+        toast.error('Cannot exceed available stock');
+        return;
+      }
+      setCart(cart.map(item =>
+        (item.medicineId === med.medicineId && item.batchId === activeBatch.batchId)
+          ? { ...item, qty: item.qty + 1 }
+          : item
+      ));
+    } else {
+      const days = getDaysToExpiry(activeBatch.expiryDate);
+      const status = getExpiryStatus(days);
+      const visuals = getExpiryVisuals(status);
+
+      setCart([...cart, {
+        medicineId: med.medicineId,
+        medicineName: med.medicineName,
+        batchId: activeBatch.batchId,
+        batchNumber: activeBatch.batchId,
+        expiryDate: activeBatch.expiryDate,
+        daysToExpiry: days,
+        expiryStatus: status,
+        expiryVisuals: visuals,
+        qty: 1,
+        saleUnit: med.saleUnit || 'UNIT',
+        mrp: activeBatch.mrp || 0,
+        availableStock: activeBatch.availableSaleUnits || 0,
+        discount: 0
+      }]);
+    }
+    toast.success('Added to cart');
+  };
+
+  const updateQty = (idx: number, delta: number) => {
+    const newCart = [...cart];
+    const item = newCart[idx];
+    const nextQty = Math.max(1, item.qty + delta);
+
+    if (nextQty > item.availableStock) {
+      toast.error('Cannot exceed available stock');
+      return;
+    }
+    item.qty = nextQty;
+    setCart(newCart);
+  };
+
+  const removeFromCart = (idx: number) => {
+    setCart(cart.filter((_, i) => i !== idx));
+  };
+
+  const handleProceedToBilling = async () => {
+    if (cart.length === 0) return;
+    const finalName = linkedPatient ? [linkedPatient.firstName, linkedPatient.middleName, linkedPatient.lastName].filter(Boolean).join(' ') : patientName.trim();
+    if (!finalName) {
+      toast.error('Patient name is required');
+      setIsPatientDialogOpen(true);
+      return;
+    }
+
+    setCreatingCart(true);
+    try {
+      const payload = {
+        patientName: finalName,
+        patientPhone: patientPhone || '0000000000',
+        patientAddress: patientAddress,
+        doctorName: doctorName,
+        registrationId: linkedPatient?.registrationId,
+        items: cart.map(c => ({
+          medicineId: c.medicineId,
+          medicineName: c.medicineName,
+          batchId: c.batchId,
+          quantity: c.qty,
+          saleUnit: c.saleUnit,
+          mrp: c.mrp,
+          discountPercent: 0,
+          discountAmt: 0,
+          netAmount: c.mrp * c.qty
+        }))
+      };
+
+      const res = await pharmacyApi.createCartOrder(payload);
+      toast.success('Cart created successfully!');
+      navigate(`/pharmacy/billing?cartId=${res.cartId}`);
+    } catch (err: any) {
+      console.error('Create cart error', err);
+      toast.error(err.response?.data?.message || 'Failed to create cart');
+    } finally {
+      setCreatingCart(false);
+    }
+  };
+
+  return (
+    <div className="h-screen flex flex-col bg-slate-50 overflow-hidden">
+
+      {/* 1. TOP HEADER */}
+      <header className="bg-white border-b border-slate-200 px-4 py-3 flex-shrink-0 z-10 flex items-center justify-between shadow-sm">
+        <div className="flex items-center gap-3">
+          <Button variant="ghost" size="icon" onClick={() => navigate('/pharmacy')} className="text-slate-500 hover:bg-slate-100 rounded-full h-8 w-8">
+            <ArrowLeft size={18} />
+          </Button>
+          <div className="flex items-center gap-2">
+            <div className="h-8 w-8 bg-teal-600 rounded flex items-center justify-center text-white shadow-sm">
+              <Pill size={18} />
+            </div>
+            <div>
+              <h1 className="text-lg font-bold text-slate-800 leading-tight">Pharmacy Dispensing Workspace</h1>
+              {/* <p className="text-[10px] text-slate-500 font-medium uppercase tracking-wider">Expiry-Aware FEFO Dispensing</p> */}
+            </div>
+          </div>
+        </div>
+
+        <div className="flex items-center gap-4">
+          <Badge className="bg-teal-50 text-teal-700 border-teal-200 gap-1">
+            <Activity size={12} /> FEFO Mode Active
+          </Badge>
+        </div>
+      </header>
+
+      {/* 2. MAIN WORKSPACE */}
+      <div className="flex-1 flex overflow-hidden p-4 gap-4 max-w-[1800px] mx-auto w-full">
+
+        {/* LEFT COLUMN: Search & Results (65%) */}
+        <div className="flex flex-col w-[65%] gap-4 h-full">
+
+          <div className="grid grid-cols-3 gap-4 flex-shrink-0">
+            {/* Search Area */}
+            <Card className="col-span-2 shadow-sm border-slate-200/60 overflow-hidden flex flex-col">
+              <div className="p-4 bg-white border-b border-slate-100 flex-1 flex flex-col justify-center">
+                <div className="flex items-center gap-2 mb-2">
+                  <div className="relative flex-1 shadow-sm">
+                    <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" size={18} />
+                    <Input
+                      placeholder="Search medicine by name or generic..."
+                      value={medQuery}
+                      onChange={(e) => setMedQuery(e.target.value)}
+                      className="pl-9 h-11 border-slate-200 text-sm font-medium focus-visible:ring-teal-500"
+                    />
+                    {searchingMeds && <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-slate-400">Searching...</span>}
+                  </div>
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  <Badge variant="secondary" className="bg-slate-800 text-white cursor-pointer hover:bg-slate-700">All Inventory</Badge>
+                  <Badge variant="outline" className="bg-white text-slate-600 cursor-pointer hover:bg-slate-50">Fast Movers</Badge>
+                </div>
+              </div>
+            </Card>
+
+            {/* Patient Info Card */}
+            <Card className="col-span-1 shadow-sm border-slate-200/60 bg-gradient-to-br from-emerald-50 to-white relative overflow-hidden">
+              <div className="absolute top-0 left-0 w-1 h-full bg-emerald-500"></div>
+              <CardContent className="p-3 h-full flex flex-col justify-center">
+                {linkedPatient || patientName ? (
+                  <div className="cursor-pointer" onClick={() => setIsPatientDialogOpen(true)}>
+                    <div className="flex justify-between items-start mb-1">
+                      <div>
+                        <h3 className="font-bold text-slate-800 flex items-center gap-2 text-sm leading-tight">
+                          <User size={14} className="text-emerald-600" />
+                          {linkedPatient ? [linkedPatient.firstName, linkedPatient.middleName, linkedPatient.lastName].filter(Boolean).join(' ') : patientName}
+                        </h3>
+                        <p className="text-[10px] font-mono text-slate-500 mt-0.5">{linkedPatient?.registrationId || 'Walk-in'} • {patientPhone}</p>
+                      </div>
+                      <Badge variant="outline" className="bg-white text-emerald-700 border-emerald-200 text-[9px] px-1.5 py-0">Edit</Badge>
+                    </div>
+                    <Separator className="my-1.5 bg-emerald-100/50" />
+                    <div className="space-y-1 text-[10px] text-slate-600">
+                      <div className="flex items-center gap-1.5"><Stethoscope size={10} className="text-slate-400" /> <span className="font-medium text-slate-800 truncate">{doctorName}</span></div>
+                    </div>
+                  </div>
+                ) : (
+                  <div className="h-full flex flex-col items-center justify-center text-center p-2 cursor-pointer hover:bg-slate-50/50 rounded-lg transition-colors" onClick={() => setIsPatientDialogOpen(true)}>
+                    <User size={24} className="text-emerald-300 mb-2" />
+                    <p className="text-sm font-bold text-emerald-700">Select Patient</p>
+                    <p className="text-[10px] text-slate-500">Link patient or enter details</p>
+                  </div>
+                )}
+              </CardContent>
+            </Card>
+          </div>
+
+          {/* Results & Alternatives Split */}
+          <div className="flex-1 grid grid-cols-2 gap-4 min-h-0">
+            {/* Search Results */}
+            <Card className="shadow-sm border-slate-200/60 flex flex-col h-full overflow-hidden bg-white">
+              <CardHeader className="py-2.5 px-4 border-b border-slate-100 bg-slate-50/50">
+                <CardTitle className="text-xs text-slate-800 uppercase font-bold tracking-wider">Search Results</CardTitle>
+              </CardHeader>
+              <ScrollArea className="flex-1 p-3">
+                {medResults.length === 0 && !searchingMeds && medQuery.length >= 2 ? (
+                  <div className="p-4 text-center text-sm text-slate-500">No medicines found.</div>
+                ) : (
+                  <div className="space-y-3">
+                    {medResults.map((med) => (
+                      <div
+                        key={med.medicineId}
+                        className={`p-0 border rounded-xl overflow-hidden transition-all shadow-sm ${selectedMed?.medicineId === med.medicineId ? 'border-teal-500 ring-1 ring-teal-500' : 'border-slate-200 hover:border-teal-300'}`}
+                        onClick={() => setSelectedMed(med)}
+                      >
+                        <div className={`p-3 cursor-pointer ${selectedMed?.medicineId === med.medicineId ? 'bg-teal-50/30' : 'bg-white hover:bg-slate-50/50'}`}>
+                          <div className="flex justify-between items-start mb-1">
+                            <div>
+                              <h4 className="font-bold text-slate-800 text-sm leading-tight">{med.medicineName}</h4>
+                              <p className="text-[10px] text-slate-500">{med.genericName || 'N/A'} • {med.manufacturer || 'N/A'}</p>
+                            </div>
+                            <div className="text-right">
+                              <Badge variant="outline" className={med.availableSaleUnits && med.availableSaleUnits > 0 ? "text-emerald-700 bg-emerald-50 border-emerald-200" : "text-red-700 bg-red-50 border-red-200"}>
+                                {med.availableSaleUnits || 0} {med.saleUnit}s
+                              </Badge>
+                            </div>
+                          </div>
+                        </div>
+
+                        {selectedMed?.medicineId === med.medicineId && med.batches && med.batches.length > 0 && (
+                          <div className="bg-slate-50 border-t border-slate-200 p-3 space-y-2">
+                            <p className="text-[10px] font-bold text-slate-500 uppercase tracking-wider mb-2">Available Batches (FEFO Sorted)</p>
+                            {med.batches.map((batch, idx) => {
+                              const days = getDaysToExpiry(batch.expiryDate);
+                              const status = getExpiryStatus(days);
+                              const visuals = getExpiryVisuals(status);
+                              const isLowStock = (batch.availableSaleUnits || 0) < 10;
+                              const isRecommended = idx === 0;
+
+                              return (
+                                <div key={batch.batchId} className={`relative overflow-hidden rounded-lg border ${isRecommended ? 'border-teal-400 ring-1 ring-teal-400 shadow-sm' : visuals.border} bg-white transition-all`}>
+                                  {isRecommended && (
+                                    <div className="absolute top-0 left-0 w-1 h-full bg-teal-500"></div>
+                                  )}
+                                  <div className="p-2.5 pl-3">
+                                    <div className="flex justify-between items-start">
+                                      <div>
+                                        <div className="flex items-center gap-2">
+                                          <span className="font-mono text-xs font-bold text-slate-800">{batch.batchId}</span>
+                                          {isRecommended && <Badge className="bg-teal-100 text-teal-800 hover:bg-teal-100 border-teal-200 text-[9px] h-4 px-1.5">Dispense First</Badge>}
+                                        </div>
+                                        <div className="flex items-center gap-2 mt-1">
+                                          <span className={`text-[10px] font-medium px-1.5 py-0.5 rounded ${visuals.bg} ${visuals.text} border ${visuals.border} flex items-center gap-1`} title={visuals.label}>
+                                            <visuals.icon size={10} />
+                                            {days === Infinity ? 'No Expiry' : `${days} days left`}
+                                          </span>
+                                          <span className="text-[10px] text-slate-500">Rack {med.rackLocation || 'General'}</span>
+                                        </div>
+                                      </div>
+                                      <div className="flex flex-col items-end gap-1.5">
+                                        <span className="font-bold text-slate-800 text-xs">₹{batch.mrp?.toFixed(2)}</span>
+                                        <Button size="sm" onClick={(e) => { e.stopPropagation(); addToCart(med, batch); }} className="h-6 text-[10px] px-3 bg-emerald-600 hover:bg-emerald-700 shadow-sm">Add</Button>
+                                      </div>
+                                    </div>
+
+                                    {status === 'CRITICAL' && isLowStock && (
+                                      <div className="mt-2 text-[9px] flex items-center gap-1 p-1 bg-red-50 text-red-700 border border-red-100 rounded">
+                                        <AlertCircle size={10} /> <strong>Warning:</strong> Low Stock + Critical Expiry
+                                      </div>
+                                    )}
+                                  </div>
+                                </div>
+                              );
+                            })}
+                          </div>
+                        )}
+                        {selectedMed?.medicineId === med.medicineId && (!med.batches || med.batches.length === 0) && (
+                          <div className="p-3 bg-red-50 border-t border-red-100 text-xs text-red-600 font-medium flex items-center gap-2">
+                            <AlertCircle size={14} /> Out of stock
+                          </div>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </ScrollArea>
+            </Card>
+
+            {/* Alternatives Panel */}
+            <Card className="shadow-sm border-slate-200/60 flex flex-col h-full overflow-hidden bg-slate-50/50">
+              <CardHeader className="py-2.5 px-4 border-b border-slate-100 bg-white">
+                <CardTitle className="text-xs text-slate-800 flex items-center gap-2 uppercase font-bold tracking-wider">
+                  <ArrowRightLeft size={14} className="text-emerald-500" />
+                  Alternative Suggestions
+                </CardTitle>
+              </CardHeader>
+              <ScrollArea className="flex-1 p-3">
+                {!selectedMed ? (
+                  <div className="h-full flex flex-col items-center justify-center text-slate-400 p-6 text-center space-y-2 mt-10">
+                    <Info size={24} className="text-slate-300" />
+                    <p className="text-sm font-medium">Select a medicine to view alternatives</p>
+                    <p className="text-xs">We automatically suggest generic substitutes and better stock matches.</p>
+                  </div>
+                ) : searchingAlts ? (
+                  <div className="p-4 text-center text-sm text-slate-500">Finding alternatives...</div>
+                ) : alternatives.length === 0 ? (
+                  <div className="p-4 text-center text-sm text-slate-500">No alternatives found.</div>
+                ) : (
+                  <div className="space-y-3">
+                    {alternatives.map((alt) => {
+                      const topBatch = alt.batches && alt.batches.length > 0 ? alt.batches[0] : null;
+                      const days = topBatch ? getDaysToExpiry(topBatch.expiryDate) : Infinity;
+                      const status = getExpiryStatus(days);
+                      const visuals = getExpiryVisuals(status);
+
+                      return (
+                        <div key={alt.medicineId} className="p-3 bg-white border border-emerald-100 rounded-xl shadow-sm hover:border-emerald-300 transition-colors">
+                          <div className="flex justify-between items-start mb-1">
+                            <div>
+                              <h4 className="font-bold text-emerald-900 text-sm leading-tight">{alt.medicineName}</h4>
+                              <p className="text-[10px] text-slate-500">{alt.manufacturer || 'N/A'}</p>
+                            </div>
+                            <div className="text-right">
+                              <Badge variant="outline" className="text-emerald-700 bg-emerald-50 border-emerald-200 text-[10px]">
+                                {alt.availableSaleUnits || 0} avail
+                              </Badge>
+                            </div>
+                          </div>
+                          {topBatch && (
+                            <div className={`mt-2 flex items-center justify-between p-1.5 rounded bg-slate-50 border border-slate-100`}>
+                              <div className="flex flex-col">
+                                <span className={`text-[9px] font-bold ${visuals.text} flex items-center gap-1`}>
+                                  <visuals.icon size={10} /> {days === Infinity ? 'No Expiry' : `${days} days left`}
+                                </span>
+                                <span className="text-[10px] font-mono text-slate-500 mt-0.5">{topBatch.batchId}</span>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <span className="font-bold text-slate-800 text-xs">₹{topBatch.mrp?.toFixed(2)}</span>
+                                <Button onClick={() => addToCart(alt, topBatch)} variant="outline" size="sm" className="h-6 text-[10px] px-2 border-emerald-200 text-emerald-700 hover:bg-emerald-50">Sub & Add</Button>
+                              </div>
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </ScrollArea>
+            </Card>
+          </div>
+        </div>
+
+        {/* RIGHT COLUMN: Dispensing Cart (35%) */}
+        <Card className="flex flex-col w-[35%] h-full shadow-lg border-slate-200 overflow-hidden relative bg-white">
+          <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-teal-500 to-emerald-500"></div>
+
+          <CardHeader className="py-4 border-b border-slate-100 bg-white">
+            <div className="flex items-center justify-between">
+              <CardTitle className="text-base flex items-center gap-2 text-slate-800">
+                <ShoppingCart className="text-teal-600" size={18} />
+                Dispensing Cart
+              </CardTitle>
+              <Badge className="bg-slate-100 text-slate-700 hover:bg-slate-200">{cart.length} Items</Badge>
+            </div>
+          </CardHeader>
+
+          <ScrollArea className="flex-1 bg-slate-50/50 p-3">
+            {cart.length === 0 ? (
+              <div className="h-full flex flex-col items-center justify-center text-slate-400 space-y-3 mt-32">
+                <ShoppingCart size={32} className="text-slate-200" />
+                <p className="text-sm font-medium">Cart is empty</p>
+                <p className="text-xs text-center px-8">Add medicines from the catalog or alternative suggestions.</p>
+              </div>
+            ) : (
+              <div className="space-y-3">
+                {cart.map((item, idx) => (
+                  <div key={idx} className={`bg-white p-3 rounded-lg border ${item.expiryVisuals?.border || 'border-slate-200'} shadow-sm flex flex-col gap-2 relative group hover:shadow transition-all`}>
+                    <div className="flex justify-between items-start pr-6">
+                      <div>
+                        <p className="font-bold text-sm text-slate-800 leading-tight">{item.medicineName}</p>
+                        <div className="flex items-center gap-2 mt-1">
+                          <span className="text-[10px] text-slate-500 font-mono">{item.batchId}</span>
+                          {item.expiryVisuals && (
+                            <span className={`text-[9px] font-medium px-1 py-0.5 rounded ${item.expiryVisuals.bg} ${item.expiryVisuals.text} flex items-center gap-1`} title={item.expiryVisuals.label}>
+                              <item.expiryVisuals.icon size={8} /> {item.daysToExpiry === Infinity ? 'No Exp' : `${item.daysToExpiry}d`}
+                            </span>
+                          )}
+                        </div>
+                      </div>
+                      <div className="text-right">
+                        <p className="font-bold text-emerald-700 text-sm">₹{(item.mrp * item.qty).toFixed(2)}</p>
+                      </div>
+                    </div>
+                    <div className="flex items-center justify-between mt-1">
+                      <div className="flex items-center gap-1 bg-slate-50 border border-slate-200 rounded p-0.5">
+                        <Button variant="ghost" size="icon" className="h-6 w-6 rounded hover:bg-white text-slate-600" onClick={() => updateQty(idx, -1)}><span className="text-lg leading-none">-</span></Button>
+                        <span className="w-8 text-center text-xs font-bold text-slate-700">{item.qty}</span>
+                        <Button variant="ghost" size="icon" className="h-6 w-6 rounded hover:bg-white text-slate-600" onClick={() => updateQty(idx, 1)}><span className="text-lg leading-none">+</span></Button>
+                      </div>
+                      <span className="text-[9px] text-slate-400 font-medium">Stock: {item.availableStock}</span>
+                    </div>
+                    <Button variant="ghost" size="icon" onClick={() => removeFromCart(idx)} className="absolute top-2 right-2 h-6 w-6 text-slate-300 hover:text-red-600 hover:bg-red-50 rounded opacity-0 group-hover:opacity-100 transition-opacity">
+                      &times;
+                    </Button>
+                  </div>
+                ))}
+              </div>
+            )}
+          </ScrollArea>
+
+          <CardFooter className="flex flex-col p-4 bg-white border-t border-slate-100 shadow-[0_-4px_10px_rgba(0,0,0,0.02)]">
+            <div className="w-full flex justify-between items-center mb-4 px-1">
+              <span className="text-sm font-bold text-slate-500">Cart Total</span>
+              <span className="text-2xl font-black text-slate-800">₹{cart.reduce((a, b) => a + (b.mrp * b.qty), 0).toFixed(2)}</span>
+            </div>
+            <Button
+              onClick={handleProceedToBilling}
+              disabled={cart.length === 0 || creatingCart}
+              className="w-full h-12 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition-all"
+            >
+              {creatingCart ? 'Creating...' : 'Proceed To Billing'} <ArrowRightLeft size={16} className="ml-2" />
+            </Button>
+          </CardFooter>
+        </Card>
+
+      </div>
+
+      {/* Patient Dialog */}
+      <Dialog open={isPatientDialogOpen} onOpenChange={setIsPatientDialogOpen}>
+        <DialogContent className="sm:max-w-[500px]">
+          <DialogHeader>
+            <DialogTitle>Patient Details</DialogTitle>
+            <DialogDescription>Search for an existing patient or enter details for a walk-in.</DialogDescription>
+          </DialogHeader>
+          <div className="space-y-4 py-4">
+            <div className="space-y-2">
+              <Label>Search Existing Patient</Label>
+              <div className="relative">
+                <Search className="absolute left-3 top-3 h-4 w-4 text-slate-400" />
+                <Input
+                  placeholder="Search by name or phone..."
+                  className="pl-9 focus-visible:ring-indigo-500"
+                  value={patientLookupQuery}
+                  onChange={(e) => setPatientLookupQuery(e.target.value)}
+                />
+              </div>
+              {patientResults.length > 0 && (
+                <div className="mt-2 border rounded-md max-h-40 overflow-y-auto">
+                  {patientResults.map(p => (
+                    <div key={p._id || p.registrationId} className="p-2 border-b hover:bg-slate-50 cursor-pointer text-sm flex justify-between items-center" onClick={() => handlePatientSelect(p)}>
+                      <div>
+                        <div className="font-semibold">{[p.firstName, p.middleName, p.lastName].filter(Boolean).join(' ')}</div>
+                        <div className="text-xs text-slate-500">{p.phone}</div>
+                      </div>
+                      {p.registrationId && <Badge variant="outline">{p.registrationId}</Badge>}
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+            <Separator />
+            <div className="grid grid-cols-2 gap-4">
+              <div className="space-y-2">
+                <Label>Patient Name <span className="text-red-500">*</span></Label>
+                <Input value={patientName} onChange={e => setPatientName(e.target.value)} className="focus-visible:ring-indigo-500" />
+              </div>
+              <div className="space-y-2">
+                <Label>Phone</Label>
+                <Input value={patientPhone} onChange={e => setPatientPhone(e.target.value)} className="focus-visible:ring-indigo-500" />
+              </div>
+            </div>
+            <div className="space-y-2">
+              <Label>Doctor</Label>
+              <Input value={doctorName} onChange={e => setDoctorName(e.target.value)} className="focus-visible:ring-indigo-500" />
+            </div>
+            {linkedPatient && (
+              <Button variant="outline" className="w-full text-red-600 hover:bg-red-50 hover:text-red-700" onClick={() => { setLinkedPatient(null); setPatientName(''); setPatientPhone(''); }}>
+                Clear Linked Patient
+              </Button>
+            )}
+          </div>
+          <DialogFooter>
+            <Button className="bg-emerald-600 hover:bg-emerald-700 text-white" onClick={() => setIsPatientDialogOpen(false)}>Done</Button>
+          </DialogFooter>
+        </DialogContent>
+      </Dialog>
+    </div>
+  );
+};
+
+export default DispensingQueue;

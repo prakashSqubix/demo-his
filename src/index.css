@@ -1,0 +1,174 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Healthcare Blue/Teal Professional Palette */
+    --background: 210 20% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    /* Primary: Medical Blue (trust, professionalism) */
+    --primary: 205 87% 45%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 205 87% 40%;
+    --primary-light: 205 87% 95%;
+
+    /* Secondary: Teal (clinical, clean) */
+    --secondary: 180 45% 50%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 180 45% 45%;
+    --secondary-light: 180 45% 95%;
+
+    /* Muted: Neutral grays */
+    --muted: 210 15% 94%;
+    --muted-foreground: 215 15% 45%;
+
+    /* Accent: Healthcare Teal */
+    --accent: 174 62% 47%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Success: Medical Green */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 142 71% 95%;
+
+    /* Warning: Amber */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --warning-light: 38 92% 95%;
+
+    /* Destructive/Error: Medical Red */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-light: 0 72% 95%;
+
+    /* Info: Light Blue */
+    --info: 199 89% 48%;
+    --info-foreground: 0 0% 100%;
+    --info-light: 199 89% 95%;
+
+    /* Borders & Inputs */
+    --border: 210 15% 88%;
+    --input: 210 15% 88%;
+    --ring: 205 87% 45%;
+
+    /* Radius for modern medical UI */
+    --radius: 0.5rem;
+
+    /* Sidebar: Professional Navy/Gray */
+    --sidebar-background: 215 25% 15%;
+    --sidebar-foreground: 210 20% 95%;
+    --sidebar-primary: 205 87% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 20% 20%;
+    --sidebar-accent-foreground: 210 20% 95%;
+    --sidebar-border: 215 20% 25%;
+    --sidebar-ring: 205 87% 45%;
+
+    /* Status Colors for Patient Records */
+    --status-critical: 0 72% 51%;
+    --status-urgent: 28 87% 55%;
+    --status-stable: 142 71% 45%;
+    --status-discharged: 215 15% 55%;
+
+    /* Chart & Data Visualization */
+    --chart-1: 205 87% 45%;
+    --chart-2: 174 62% 47%;
+    --chart-3: 142 71% 45%;
+    --chart-4: 38 92% 50%;
+    --chart-5: 0 72% 51%;
+  }
+
+  .dark {
+    /* Dark mode for healthcare (night shift friendly) */
+    --background: 215 28% 12%;
+    --foreground: 210 20% 95%;
+
+    --card: 215 25% 15%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 215 25% 15%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 205 87% 55%;
+    --primary-foreground: 215 25% 10%;
+    --primary-hover: 205 87% 60%;
+    --primary-light: 205 87% 20%;
+
+    --secondary: 180 45% 55%;
+    --secondary-foreground: 215 25% 10%;
+    --secondary-hover: 180 45% 60%;
+    --secondary-light: 180 45% 20%;
+
+    --muted: 215 20% 20%;
+    --muted-foreground: 215 15% 65%;
+
+    --accent: 174 62% 55%;
+    --accent-foreground: 215 25% 10%;
+
+    --success: 142 71% 50%;
+    --success-foreground: 215 25% 10%;
+    --success-light: 142 71% 20%;
+
+    --warning: 38 92% 55%;
+    --warning-foreground: 215 25% 10%;
+    --warning-light: 38 92% 20%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-light: 0 72% 20%;
+
+    --info: 199 89% 55%;
+    --info-foreground: 215 25% 10%;
+    --info-light: 199 89% 20%;
+
+    --border: 215 20% 25%;
+    --input: 215 20% 25%;
+    --ring: 205 87% 55%;
+
+    --sidebar-background: 215 30% 10%;
+    --sidebar-foreground: 210 20% 90%;
+    --sidebar-primary: 205 87% 55%;
+    --sidebar-primary-foreground: 215 25% 10%;
+    --sidebar-accent: 215 25% 18%;
+    --sidebar-accent-foreground: 210 20% 90%;
+    --sidebar-border: 215 20% 20%;
+    --sidebar-ring: 205 87% 55%;
+
+    --status-critical: 0 72% 60%;
+    --status-urgent: 28 87% 60%;
+    --status-stable: 142 71% 55%;
+    --status-discharged: 215 15% 60%;
+
+    --chart-1: 205 87% 55%;
+    --chart-2: 174 62% 55%;
+    --chart-3: 142 71% 55%;
+    --chart-4: 38 92% 60%;
+    --chart-5: 0 72% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply overflow-x-hidden;
+  }
+
+  body {
+    @apply bg-background text-foreground overflow-x-hidden;
+  }
+}
